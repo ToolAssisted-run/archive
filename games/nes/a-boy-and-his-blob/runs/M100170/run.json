@@ -1,0 +1,51 @@
+{
+ "id": "M100170",
+ "game": "nes/a-boy-and-his-blob",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 70.567,
+ "movie": {
+  "file": "M100170.fm2",
+  "format": "fm2",
+  "sha1": "12b69901b54714c8ad40683137a80f429d0d80db",
+  "frames": 4241,
+  "rerecords": 10110,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.7.0",
+  "files": [
+   {
+    "name": "Boy and His Blob - Trouble on Blobolonia, A (U).nes",
+    "sha1": "74e43903d7b7a8d6b17e53f2774a4b2d26a2ea9a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/5kCXMW3BZcI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-28",
+ "submitted": "2026-11-28T17:23:53Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2200,
+  "url": "https://forum.toolassisted.run/t/2200"
+ }
+}
