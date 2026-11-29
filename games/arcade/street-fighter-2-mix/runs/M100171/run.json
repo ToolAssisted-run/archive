@@ -1,0 +1,53 @@
+{
+ "id": "M100171",
+ "game": "arcade/street-fighter-2-mix",
+ "category": {
+  "goal": "playthrough",
+  "sub": "sheng-long"
+ },
+ "authors": [
+  {
+   "user": "Dark_Noob"
+  }
+ ],
+ "tools": [],
+ "duration": 776.606,
+ "movie": {
+  "file": "M100171.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "ce3e8d44282c65524448ce4fc9a5fc241fbd864b",
+  "frames": 46309,
+  "rerecords": 5891,
+  "start": "power-on",
+  "fps": 59.63
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera 7bc0d3554 (Core: FBNeo 081712da)",
+  "files": [
+   {
+    "name": "sf2mix.zip",
+    "sha1": "c25750c733169ed300066dbbfc22e4c9a4661090"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/0x9oTkNiH_I"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-29",
+ "submitted": "2026-11-29T23:39:26Z",
+ "submittedBy": "Dark_Noob",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2202,
+  "url": "https://forum.toolassisted.run/t/2202"
+ }
+}
