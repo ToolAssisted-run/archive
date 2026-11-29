@@ -12842,6 +12842,17 @@
    "date": "2026-11-28",
    "at": "2026-11-28T09:15:21Z",
    "reason": "typo in title"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/street-fighter-2-mix:playthrough/sheng-long",
+   "field": "added",
+   "from": "",
+   "to": "Sheng Long",
+   "by": "Dark_Noob",
+   "date": "2026-11-29",
+   "at": "2026-11-29T23:18:02Z",
+   "reason": "Created it."
   }
  ]
 }

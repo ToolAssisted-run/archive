@@ -7,7 +7,13 @@
     {
      "key": "playthrough",
      "label": "Playthrough",
-     "rule": "Complete the game with specifics characters"
+     "rule": "Complete the game with specifics characters",
+     "subcategories": [
+      {
+       "key": "sheng-long",
+       "label": "Sheng Long"
+      }
+     ]
     }
    ]
   }
