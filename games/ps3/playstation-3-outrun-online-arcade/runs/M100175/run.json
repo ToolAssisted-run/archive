@@ -1,0 +1,38 @@
+{
+ "id": "M100175",
+ "game": "ps3/playstation-3-outrun-online-arcade",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "ULTX"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 945.0,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Nightly-2026-11-27 (Core: rpcs3-8c3951282a51eaa76487360102a434e2013fdb42-x86_64.chimeraCore)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=gQCPEauAudM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-30",
+ "submitted": "2026-11-30T15:39:00Z",
+ "submittedBy": "ULTX",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2210,
+  "url": "https://forum.toolassisted.run/t/2210"
+ }
+}
