@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "all-championship-races",
+     "label": "all Championship races",
+     "rule": "Win all 20 races in Championship as fast as possible."
+    }
+   ]
+  }
+ ]
+}
