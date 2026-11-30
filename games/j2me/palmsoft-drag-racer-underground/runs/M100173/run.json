@@ -1,0 +1,56 @@
+{
+ "id": "M100173",
+ "game": "j2me/palmsoft-drag-racer-underground",
+ "category": {
+  "goal": "all-championship-races"
+ },
+ "authors": [
+  {
+   "user": "WSDguy2014"
+  }
+ ],
+ "tools": [],
+ "duration": 191.833,
+ "movie": {
+  "file": "M100173.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "961b00145deb53a004d5cc88b19670b32be99dff",
+  "frames": 11510,
+  "rerecords": 694,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera c8ee037ff 2026-11-02 12:27 CET (Core: FreeJ2ME-Plus 603fa997)",
+  "files": [
+   {
+    "name": "DragRacerU (PalmSoft) (1.0.0) (CLDC-1.1, MIDP-2.0) (DragRacerK750MIDlet) (9b8bff0cabc30182813f9224ff590785d2ff8df51e14cd625dc294d0018f3bf8).jar",
+    "sha1": "a6eb61ddbb6b72329e99228618ecef8763d77018"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Y5sghsC_Bd0"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/DragRacerU__PalmSoft__-_Extended_movie_for_encode.chimeraProject",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-11-26",
+ "submitted": "2026-11-30T00:58:13Z",
+ "submittedBy": "WSDguy2014",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2205,
+  "url": "https://forum.toolassisted.run/t/2205"
+ }
+}
