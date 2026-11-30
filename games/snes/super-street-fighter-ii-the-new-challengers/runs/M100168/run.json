@@ -3,7 +3,7 @@
  "game": "snes/super-street-fighter-ii-the-new-challengers",
  "category": {
   "goal": "playthrough",
-  "sub": "guile"
+  "sub": "fei-long"
  },
  "authors": [
   {
@@ -32,7 +32,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "confirmed"
+  "verified": "none"
  },
  "encodes": [
   {
@@ -61,7 +61,14 @@
    "user": "toca",
    "date": "2026-11-28",
    "at": "2026-11-28T09:20:21Z",
-   "expert": true
+   "expert": true,
+   "invalidated": {
+    "by": "toca",
+    "date": "2026-11-30",
+    "at": "2026-11-30T08:29:09Z",
+    "cause": "edit",
+    "reason": "the goal changed after this verification"
+   }
   }
  ],
  "reproductions": [

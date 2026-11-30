@@ -12886,6 +12886,28 @@
    "date": "2026-11-30",
    "at": "2026-11-30T08:28:34Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100168",
+   "field": "goal",
+   "from": "playthrough/guile",
+   "to": "playthrough/fei-long",
+   "by": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:29:09Z",
+   "reason": "subcategory"
+  },
+  {
+   "kind": "run",
+   "key": "M100168",
+   "field": "acts voided",
+   "from": "verifications",
+   "to": "by the change of goal",
+   "by": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:29:09Z",
+   "reason": "subcategory"
   }
  ]
 }
