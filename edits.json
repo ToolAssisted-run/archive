@@ -12875,6 +12875,17 @@
    "date": "2026-11-30",
    "at": "2026-11-30T08:28:12Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-the-new-challengers:playthrough/fei-long",
+   "field": "added",
+   "from": "",
+   "to": "Fei Long",
+   "by": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:28:34Z",
+   "reason": "Created it."
   }
  ]
 }
