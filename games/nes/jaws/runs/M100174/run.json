@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -63,6 +63,16 @@
    "user": "Dimon12321",
    "date": "2026-11-30",
    "at": "2026-11-30T08:37:35Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:58:04Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.7.0",
+   "notes": "SHA1 hash of \"Jaws (USA).nes\": C102DA80B2DED9364EBD707DF14CBC3BD40BD65A"
   }
  ]
 }
