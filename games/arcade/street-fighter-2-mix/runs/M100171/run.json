@@ -33,7 +33,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -58,6 +58,14 @@
    "screenshot": "reproductions/1-toca.jpg",
    "emulator": "Chimera (Nightly 2026-10-23, 7bc0d355) + FBNeo (Nightly 2026-11-19, 081712da)",
    "notes": "SHA1 hash of \"sf2mix.zip\": C25750C733169ED300066DBBFC22E4C9A4661090"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T09:07:58Z",
+   "expert": true
   }
  ]
 }
