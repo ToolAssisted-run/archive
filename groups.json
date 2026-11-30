@@ -734,6 +734,7 @@
    "key": "street-fighter",
    "title": "Street Fighter",
    "games": [
+    "arcade/street-fighter-2-mix",
     "arcade/street-fighter-ii-the-world-warrior",
     "arcade/street-fighter-ii-turbo-hyper-fighting",
     "arcade/super-street-fighter-ii-turbo",
