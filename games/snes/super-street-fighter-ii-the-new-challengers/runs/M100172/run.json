@@ -2,7 +2,8 @@
  "id": "M100172",
  "game": "snes/super-street-fighter-ii-the-new-challengers",
  "category": {
-  "goal": "playthrough"
+  "goal": "playthrough",
+  "sub": "guile"
  },
  "authors": [
   {

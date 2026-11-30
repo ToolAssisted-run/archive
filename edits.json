@@ -12864,6 +12864,17 @@
    "date": "2026-11-30",
    "at": "2026-11-30T07:50:00Z",
    "reason": "Changed from the group form: arcade/street-fighter-2-mix moved in"
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-the-new-challengers:playthrough/guile",
+   "field": "added",
+   "from": "",
+   "to": "Guile",
+   "by": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:28:12Z",
+   "reason": "Created it."
   }
  ]
 }
