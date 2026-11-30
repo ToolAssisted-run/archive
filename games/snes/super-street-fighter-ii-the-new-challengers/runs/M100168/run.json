@@ -32,7 +32,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -69,6 +69,12 @@
     "cause": "edit",
     "reason": "the goal changed after this verification"
    }
+  },
+  {
+   "user": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:30:08Z",
+   "expert": true
   }
  ],
  "reproductions": [
