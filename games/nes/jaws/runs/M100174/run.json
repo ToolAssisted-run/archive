@@ -1,0 +1,51 @@
+{
+ "id": "M100174",
+ "game": "nes/jaws",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 177.491,
+ "movie": {
+  "file": "M100174.fm2",
+  "format": "fm2",
+  "sha1": "43e2abcfaac5a1485951ebce1f99bc0731bb2096",
+  "frames": 10667,
+  "rerecords": 10003,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.7.0",
+  "files": [
+   {
+    "name": "Jaws (U) [!].nes",
+    "sha1": "52d1645037756d76a656ea358e88209aefbd1bd6"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/WpoW_PPLBvc"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-29",
+ "submitted": "2026-11-30T04:47:34Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2207,
+  "url": "https://forum.toolassisted.run/t/2207"
+ }
+}
