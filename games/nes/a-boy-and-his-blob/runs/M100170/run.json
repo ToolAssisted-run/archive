@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -79,6 +79,16 @@
    "date": "2026-11-30",
    "at": "2026-11-30T08:59:44Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T09:00:03Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.7.0",
+   "notes": "SHA1 hash of \"David Crane's A Boy and His Blob - Trouble on Blobolonia (USA).nes\": 05987A8A7E237A7DA88FCC83AB795A4A9325EEEE"
   }
  ]
 }
