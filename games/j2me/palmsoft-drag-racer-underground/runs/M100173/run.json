@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -58,6 +58,16 @@
    "user": "Dimon12321",
    "date": "2026-11-30",
    "at": "2026-11-30T08:39:33Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-11-30",
+   "at": "2026-11-30T08:53:53Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-11-02, c8ee037f) +  FreeJ2ME-Plus (Nightly 2026-10-31, 603fa997)",
+   "notes": "SHA1 hashes:\r\n- \"DragRacerU (PalmSoft) (1.0.0) (CLDC-1.1, MIDP-2.0) (308F928A).jar\": A6EB61DDBB6B72329E99228618ECEF8763D77018\r\n- \"Beatnik Editor.sf2\": 580AAD26D62FE4062C1F0C039A41C67C936351FF"
   }
  ]
 }
