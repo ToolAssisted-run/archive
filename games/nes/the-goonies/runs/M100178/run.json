@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -47,5 +47,15 @@
  "forum": {
   "topicId": 2216,
   "url": "https://forum.toolassisted.run/t/2216"
- }
+ },
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:07:30Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.7.0",
+   "notes": "SHA1 hash of \"Goonies (Japan).nes\": 78E80A5BDF23FEB5F287FDA15A9BFFA4431FC7BA"
+  }
+ ]
 }
