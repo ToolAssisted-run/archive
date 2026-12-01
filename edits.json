@@ -13051,6 +13051,28 @@
    "date": "2026-12-01",
    "at": "2026-12-01T22:01:54Z",
    "reason": "Changed from the group form: snes/super-street-fighter-ii-the-new-challengers-easy-move-hack moved in"
+  },
+  {
+   "kind": "run",
+   "key": "M100172",
+   "field": "game/category",
+   "from": "snes/super-street-fighter-ii-the-new-challengers:playthrough/guile",
+   "to": "snes/super-street-fighter-ii-the-new-challengers-easy-move-hack:guile",
+   "by": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:02:09Z",
+   "reason": "moved to hack"
+  },
+  {
+   "kind": "run",
+   "key": "M100172",
+   "field": "acts voided",
+   "from": "verifications",
+   "to": "by the change of game/category",
+   "by": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:02:09Z",
+   "reason": "moved to hack"
   }
  ]
 }

@@ -1,9 +1,8 @@
 {
  "id": "M100172",
- "game": "snes/super-street-fighter-ii-the-new-challengers",
+ "game": "snes/super-street-fighter-ii-the-new-challengers-easy-move-hack",
  "category": {
-  "goal": "playthrough",
-  "sub": "guile"
+  "goal": "guile"
  },
  "authors": [
   {
@@ -32,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "confirmed"
+  "verified": "none"
  },
  "encodes": [
   {
@@ -54,7 +53,14 @@
    "user": "toca",
    "date": "2026-11-30",
    "at": "2026-11-30T13:41:09Z",
-   "expert": true
+   "expert": true,
+   "invalidated": {
+    "by": "toca",
+    "date": "2026-12-01",
+    "at": "2026-12-01T22:02:09Z",
+    "cause": "edit",
+    "reason": "the goal changed after this verification"
+   }
   }
  ],
  "likes": [],
