@@ -1,0 +1,46 @@
+{
+ "id": "M100176",
+ "game": "arcade/super-street-fighter-ii-the-new-challengers",
+ "category": {
+  "goal": "playthrough"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "duration": 903.795,
+ "movie": {
+  "file": "M100176.bk2",
+  "format": "bk2",
+  "sha1": "73cc89a28739388e5b5ae5aadee3e986cda0c5b8",
+  "frames": 53900,
+  "rerecords": 1068,
+  "start": "power-on",
+  "fps": 59.63740458015267
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/lcSGL799Z7s"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-30",
+ "submitted": "2026-12-01T00:04:41Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2212,
+  "url": "https://forum.toolassisted.run/t/2212"
+ }
+}
