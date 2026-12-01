@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -82,6 +82,16 @@
    "date": "2026-12-01",
    "at": "2026-12-01T08:42:42Z",
    "post": 4
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:05:41Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "Get \"Super Street Fighter II - The New Challengers (Japan).sfc\" with SHA1: F68769887C299609A7CB7F43F3273B3E3146F56F and apply the Easy Move hack/patch (2180) specified by the author in the comments. The patched file then has SHA1 794886A5EF94466636B97CBBA6141FA2E29C2EAE and syncs"
   }
  ]
 }
