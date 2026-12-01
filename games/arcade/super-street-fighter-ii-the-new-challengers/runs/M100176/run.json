@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -55,6 +55,16 @@
    "date": "2026-12-01",
    "at": "2026-12-01T08:15:21Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T08:17:49Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA-1 hash of the original ssf2j.zip I obtained: B3DA1109A1892B0C6A703873335845B30697DD84. However, it was missing ssf2j.key and dl-1425.bin. I obtained the former from a smaller split ROM set and the latter from qsound_hle.zip, then added both files directly to ssf2j.zip (final SHA1: 17FD44F1C873DFB457C1E903E4C859EA41B8E252)"
   }
  ]
 }
