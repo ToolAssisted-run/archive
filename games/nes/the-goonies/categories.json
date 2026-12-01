@@ -8,6 +8,11 @@
      "key": "all-items",
      "label": "all items",
      "rule": "Imported from TASVideos as \"all items\"; rules to be formalized by the game's experts."
+    },
+    {
+     "key": "fastest-completion",
+     "label": "fastest completion",
+     "rule": "Complete the game as fast as possible."
     }
    ]
   }

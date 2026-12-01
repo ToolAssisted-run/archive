@@ -13029,6 +13029,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T15:11:55Z",
    "reason": "need to add warps category, since it needs to be distinguished from the warpless movie"
+  },
+  {
+   "kind": "category",
+   "key": "nes/the-goonies:fastest-completion",
+   "field": "added",
+   "from": "",
+   "to": "fastest completion",
+   "by": "Arc",
+   "date": "2026-12-01",
+   "at": "2026-12-01T20:33:00Z",
+   "reason": "Created it."
   }
  ]
 }
