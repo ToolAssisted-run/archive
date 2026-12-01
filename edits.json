@@ -13073,6 +13073,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T22:02:09Z",
    "reason": "moved to hack"
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-the-new-challengers:playthrough/guile",
+   "field": "removed",
+   "from": "Guile",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:02:48Z",
+   "reason": "moved run therein"
   }
  ]
 }
