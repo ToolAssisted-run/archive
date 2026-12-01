@@ -215,7 +215,10 @@
    "evidence": "I have some runs published on TASVideos, most recently RE for Wii playing as Chris",
    "date": "2026-12-01",
    "at": "2026-12-01T20:05:44Z",
-   "status": "open"
+   "status": "approved",
+   "decidedBy": "eien86",
+   "decidedAt": "2026-12-01",
+   "note": ""
   }
  ]
 }
