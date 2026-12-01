@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -61,6 +61,12 @@
     "cause": "edit",
     "reason": "the goal changed after this verification"
    }
+  },
+  {
+   "user": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:03:06Z",
+   "expert": true
   }
  ],
  "likes": [],
