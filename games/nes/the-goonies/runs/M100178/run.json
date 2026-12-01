@@ -1,0 +1,51 @@
+{
+ "id": "M100178",
+ "game": "nes/the-goonies",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 146.842,
+ "movie": {
+  "file": "M100178.fm2",
+  "format": "fm2",
+  "sha1": "0ed595c1f6a4af25a68566f8310781c70efb96e7",
+  "frames": 8825,
+  "rerecords": 4788,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.7.0",
+  "files": [
+   {
+    "name": "Goonies, The (J).nes",
+    "sha1": "78e80a5bdf23feb5f287fda15a9bffa4431fc7ba"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Xi-Cdo2SjIA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-01",
+ "submitted": "2026-12-01T21:10:19Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2216,
+  "url": "https://forum.toolassisted.run/t/2216"
+ }
+}
