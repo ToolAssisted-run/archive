@@ -22,7 +22,13 @@
  },
  "thumbnail": "thumb.jpg",
  "contract": {
-  "emulator": "BizHawk 2.11.1"
+  "emulator": "BizHawk 2.11.1 (Core: MAME)",
+  "files": [
+   {
+    "name": "ssf2j.zip",
+    "sha1": "d32867677b05ae2ab40d34781d7259ee45cbc4c8"
+   }
+  ]
  },
  "status": {
   "reproduced": "none",
