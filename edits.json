@@ -12996,6 +12996,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T07:54:05Z",
    "reason": "Changed from the group form: arcade/super-street-fighter-ii-the-new-challengers moved in"
+  },
+  {
+   "kind": "category",
+   "key": "nes/castlevania:baseline",
+   "field": "rule",
+   "from": "Complete the game as fast as possible.",
+   "to": "Complete the game as fast as possible, showing the end credits. The last non-null input is what counts towards the final timing.",
+   "by": "eien86",
+   "date": "2026-12-01",
+   "at": "2026-12-01T15:11:54Z",
+   "reason": "need to add warps category, since it needs to be distinguished from the warpless movie"
   }
  ]
 }
