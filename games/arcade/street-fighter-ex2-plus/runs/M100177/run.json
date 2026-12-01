@@ -1,0 +1,43 @@
+{
+ "id": "M100177",
+ "game": "arcade/street-fighter-ex2-plus",
+ "category": {
+  "goal": "playthrough"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 564.0,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: MAME)",
+  "files": [
+   {
+    "name": "sfex2pj.zip",
+    "sha1": "bc9520b362aafd50274aeb7ad3c1ff01479b0399"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/cDxe8KX0yfg"
+  }
+ ],
+ "attachments": [],
+ "submitted": "2026-12-01T00:24:57Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2214,
+  "url": "https://forum.toolassisted.run/t/2214"
+ }
+}
