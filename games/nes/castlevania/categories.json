@@ -13,6 +13,11 @@
        "key": "warpless",
        "label": "warpless",
        "rule": "It is not allowed to use any tricks or glitches that skips any of the stages"
+      },
+      {
+       "key": "warps",
+       "label": "warps",
+       "rule": "You may use glitches or tricks that skips stages"
       }
      ]
     },
