@@ -7,7 +7,14 @@
     {
      "key": "baseline",
      "label": "fastest completion",
-     "rule": "Complete the game as fast as possible, showing the end credits. The last non-null input is what counts towards the final timing."
+     "rule": "Complete the game as fast as possible, showing the end credits. The last non-null input is what counts towards the final timing.",
+     "subcategories": [
+      {
+       "key": "warpless",
+       "label": "warpless",
+       "rule": "It is not allowed to use any tricks or glitches that skips any of the stages"
+      }
+     ]
     },
     {
      "key": "pacifist-minimalist",

@@ -13007,6 +13007,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T15:11:54Z",
    "reason": "need to add warps category, since it needs to be distinguished from the warpless movie"
+  },
+  {
+   "kind": "category",
+   "key": "nes/castlevania:baseline/warpless",
+   "field": "added",
+   "from": "",
+   "to": "warpless",
+   "by": "eien86",
+   "date": "2026-12-01",
+   "at": "2026-12-01T15:11:54Z",
+   "reason": "need to add warps category, since it needs to be distinguished from the warpless movie"
   }
  ]
 }

@@ -2,7 +2,8 @@
  "id": "M4342",
  "game": "nes/castlevania",
  "category": {
-  "goal": "baseline"
+  "goal": "baseline",
+  "sub": "warpless"
  },
  "authors": [
   {
