@@ -12952,6 +12952,28 @@
    "date": "2026-12-01",
    "at": "2026-12-01T00:14:27Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100172",
+   "field": "files",
+   "from": "Super Street Fighter II - The New Challengers (Japan).sfc 794886a5ef94466636b97cbba6141fa2e29c2eae; Super Street Fighter II - The New Challengers (Japan).sfc 794886a5ef94466636b97cbba6141fa2e29c2eae",
+   "to": "Super Street Fighter II - The New Challengers (Japan).sfc 794886a5ef94466636b97cbba6141fa2e29c2eae",
+   "by": "jpgtg19",
+   "date": "2026-12-01",
+   "at": "2026-12-01T00:16:33Z",
+   "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100172",
+   "field": "movie",
+   "from": "M100172.bk2 (sha1 08a610a43b85)",
+   "to": "",
+   "by": "jpgtg19",
+   "date": "2026-12-01",
+   "at": "2026-12-01T00:16:33Z",
+   "reason": "The author's own revision."
   }
  ]
 }
