@@ -8,6 +8,11 @@
      "key": "playthrough",
      "label": "playthrough",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "chun-li",
+     "label": "Chun Li",
+     "rule": "play as chun li"
     }
    ]
   }

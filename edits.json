@@ -12974,6 +12974,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T00:16:33Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "arcade/street-fighter-ex2-plus:chun-li",
+   "field": "added",
+   "from": "",
+   "to": "Chun Li",
+   "by": "jpgtg19",
+   "date": "2026-12-01",
+   "at": "2026-12-01T00:23:18Z",
+   "reason": "Created it."
   }
  ]
 }
