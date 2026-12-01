@@ -13040,6 +13040,17 @@
    "date": "2026-12-01",
    "at": "2026-12-01T20:33:00Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "group",
+   "key": "street-fighter",
+   "field": "games",
+   "from": "arcade/street-fighter-2-mix, arcade/street-fighter-ii-the-world-warrior, arcade/street-fighter-ii-turbo-hyper-fighting, arcade/super-street-fighter-ii-the-new-challengers, arcade/super-street-fighter-ii-turbo, arcade/x-men-vs-street-fighter, nintendo-switch/ultra-street-fighter-ii-the-final-challeng",
+   "to": "arcade/street-fighter-2-mix, arcade/street-fighter-ii-the-world-warrior, arcade/street-fighter-ii-turbo-hyper-fighting, arcade/super-street-fighter-ii-the-new-challengers, arcade/super-street-fighter-ii-turbo, arcade/x-men-vs-street-fighter, nintendo-switch/ultra-street-fighter-ii-the-final-challeng",
+   "by": "toca",
+   "date": "2026-12-01",
+   "at": "2026-12-01T22:01:54Z",
+   "reason": "Changed from the group form: snes/super-street-fighter-ii-the-new-challengers-easy-move-hack moved in"
   }
  ]
 }
