@@ -1,0 +1,52 @@
+{
+ "id": "M111",
+ "game": "nes/mega-man",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M111.fmv",
+  "format": "fmv",
+  "frames": 66062,
+  "fps": 60.0,
+  "rerecords": 42566,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Rockman (J) [!].nes",
+    "sha1": "ea93f3f2fd561c1cee59ad51cfcb10f3dd83766f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/111M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=tkkJ12Ccpak"
+  }
+ ],
+ "submitted": "2004-07-06T18:54:47",
+ "attachments": [],
+ "forum": {
+  "topicId": 2230,
+  "url": "https://forum.toolassisted.run/t/2230"
+ }
+}

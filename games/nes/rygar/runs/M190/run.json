@@ -1,0 +1,52 @@
+{
+ "id": "M190",
+ "game": "nes/rygar",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M190.fmv",
+  "format": "fmv",
+  "frames": 33189,
+  "fps": 50.0,
+  "rerecords": 15066,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Rygar (E) [!].nes",
+    "sha1": "8cfef634a4402c858d73fc426817386be9be8f65"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/190M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=DZnNi3KWt0M"
+  }
+ ],
+ "submitted": "2004-09-14T19:38:35",
+ "attachments": [],
+ "forum": {
+  "topicId": 2231,
+  "url": "https://forum.toolassisted.run/t/2231"
+ }
+}

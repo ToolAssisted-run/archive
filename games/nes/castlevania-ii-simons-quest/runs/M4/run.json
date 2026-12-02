@@ -1,0 +1,52 @@
+{
+ "id": "M4",
+ "game": "nes/castlevania-ii-simons-quest",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M4.fmv",
+  "format": "fmv",
+  "frames": 139980,
+  "fps": 60.0,
+  "rerecords": 9015,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Castlevania II - Simon's Quest (E) [!].nes",
+    "sha1": "609129abf15cab23f456eb51009b8e592528299f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/4M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=5sIkwhhB4v4"
+  }
+ ],
+ "submitted": "2004-03-05T22:00:00",
+ "attachments": [],
+ "forum": {
+  "topicId": 2226,
+  "url": "https://forum.toolassisted.run/t/2226"
+ }
+}
