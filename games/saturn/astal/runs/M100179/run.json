@@ -24,7 +24,7 @@
   "emulator": "BizHawk 2.1.0"
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -48,6 +48,16 @@
    "date": "2026-12-02",
    "at": "2026-12-02T20:36:56Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-02",
+   "at": "2026-12-02T20:36:57Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.1.0",
+   "notes": "SHA1 hash of \"Astal (USA) (1S).7z\": 3CADA9F20BD29BB1DB4C10AA0CE494626FBF8208"
   }
  ]
 }
