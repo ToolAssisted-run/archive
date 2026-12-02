@@ -1,0 +1,46 @@
+{
+ "id": "M100180",
+ "game": "gba/super-street-fighter-ii-turbo-revival",
+ "category": {
+  "goal": "playthrough",
+  "sub": "guile"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "duration": 678.013,
+ "movie": {
+  "file": "M100180.bk2",
+  "format": "bk2",
+  "sha1": "bd748fb574c3a8e40ce55656f0494dea292f90c2",
+  "frames": 40496,
+  "rerecords": 1442,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: mGBA)"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/NEo_YRl1CGU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-01",
+ "submitted": "2026-12-02T01:05:41Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2221,
+  "url": "https://forum.toolassisted.run/t/2221"
+ }
+}
