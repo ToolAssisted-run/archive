@@ -13117,6 +13117,17 @@
    "date": "2026-12-02",
    "at": "2026-12-02T00:13:48Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "gba/super-street-fighter-ii-turbo-revival:playthrough/guile",
+   "field": "added",
+   "from": "",
+   "to": "Guile",
+   "by": "jpgtg19",
+   "date": "2026-12-02",
+   "at": "2026-12-02T01:03:32Z",
+   "reason": "Created it."
   }
  ]
 }
