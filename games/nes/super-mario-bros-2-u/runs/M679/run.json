@@ -1,0 +1,52 @@
+{
+ "id": "M679",
+ "game": "nes/super-mario-bros-2-u",
+ "category": {
+  "goal": "warps-luigi-only"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M679.fmv",
+  "format": "fmv",
+  "frames": 41775,
+  "fps": 60.0,
+  "rerecords": 3436,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Super Mario Bros. 2 (U) (PRG0) [!].nes",
+    "sha1": "7df0f595b074f587c6a1d8f47e031f045d540dae"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/679M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=Z_o2nZO_3KA"
+  }
+ ],
+ "submitted": "2004-01-01T02:12:06",
+ "attachments": [],
+ "forum": {
+  "topicId": 2255,
+  "url": "https://forum.toolassisted.run/t/2255"
+ }
+}

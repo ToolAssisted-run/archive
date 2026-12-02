@@ -1,0 +1,52 @@
+{
+ "id": "M665",
+ "game": "nes/super-mario-bros",
+ "category": {
+  "goal": "warps"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M665.fmv",
+  "format": "fmv",
+  "frames": 18939,
+  "fps": 60.0,
+  "rerecords": 480,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Super Mario Bros. (JU) (PRG0) [!].nes",
+    "sha1": "ea343f4e445a9050d4b4fbac2c77d0693b1d0922"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/665M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=gqP58o_Vk-U"
+  }
+ ],
+ "submitted": "2003-12-06T21:47:24",
+ "attachments": [],
+ "forum": {
+  "topicId": 2248,
+  "url": "https://forum.toolassisted.run/t/2248"
+ }
+}

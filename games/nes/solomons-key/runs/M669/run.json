@@ -1,0 +1,52 @@
+{
+ "id": "M669",
+ "game": "nes/solomons-key",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M669.fmv",
+  "format": "fmv",
+  "frames": 84264,
+  "fps": 60.0,
+  "rerecords": 17762,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Solomon's Key (U) [!]",
+    "sha1": "18102689fd35c7d531a5e6241b06b748accab2f6"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/669M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=qQvSiwRoicQ"
+  }
+ ],
+ "submitted": "2004-02-15T22:23:23",
+ "attachments": [],
+ "forum": {
+  "topicId": 2249,
+  "url": "https://forum.toolassisted.run/t/2249"
+ }
+}
