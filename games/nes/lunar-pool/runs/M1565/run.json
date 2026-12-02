@@ -1,0 +1,51 @@
+{
+ "id": "M1565",
+ "game": "nes/lunar-pool",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M1565.fcm",
+  "format": "fcm",
+  "frames": 85792,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEU 0.98.15",
+  "files": [
+   {
+    "name": "Lunar Ball (J).nes",
+    "sha1": "aa5c574a4743991a3523dfd78a39d782bede262a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/1565M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=4mAW5ASyFrU"
+  }
+ ],
+ "submitted": "2010-07-08T04:04:09",
+ "attachments": [],
+ "forum": {
+  "topicId": 2260,
+  "url": "https://forum.toolassisted.run/t/2260"
+ }
+}

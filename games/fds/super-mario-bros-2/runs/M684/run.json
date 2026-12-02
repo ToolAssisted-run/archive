@@ -1,0 +1,52 @@
+{
+ "id": "M684",
+ "game": "fds/super-mario-bros-2",
+ "category": {
+  "goal": "warps-mario"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M684.fmv",
+  "format": "fmv",
+  "frames": 30657,
+  "fps": 60.0,
+  "rerecords": 3813,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Super Mario Bros. 2.fds",
+    "sha1": "3b8c8998b4887d6dd676965943d69a320738ab9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/684M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=zwx4sXSmKo8"
+  }
+ ],
+ "submitted": "2004-02-01T22:56:49",
+ "attachments": [],
+ "forum": {
+  "topicId": 2257,
+  "url": "https://forum.toolassisted.run/t/2257"
+ }
+}
