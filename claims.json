@@ -226,7 +226,10 @@
    "evidence": "Ask me on Discord.",
    "date": "2026-12-02",
    "at": "2026-12-02T19:47:42Z",
-   "status": "open"
+   "status": "approved",
+   "decidedBy": "eien86",
+   "decidedAt": "2026-12-02",
+   "note": ""
   }
  ]
 }
