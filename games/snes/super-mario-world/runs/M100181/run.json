@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -52,6 +52,16 @@
    "user": "KusogeMan",
    "date": "2026-12-02",
    "at": "2026-12-02T20:16:37Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-02",
+   "at": "2026-12-02T20:16:50Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Super.Mario.World.1.smc\": 553CF42F35ACF63028A369608742BB5B913C103F"
   }
  ]
 }
