@@ -26,7 +26,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -42,5 +42,13 @@
  "forum": {
   "topicId": 2221,
   "url": "https://forum.toolassisted.run/t/2221"
- }
+ },
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-02",
+   "at": "2026-12-02T20:21:48Z",
+   "expert": true
+  }
+ ]
 }
