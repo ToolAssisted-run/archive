@@ -1,0 +1,52 @@
+{
+ "id": "M653",
+ "game": "nes/super-mario-bros-2-u",
+ "category": {
+  "goal": "warps"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M653.fmv",
+  "format": "fmv",
+  "frames": 36336,
+  "fps": 60.0,
+  "rerecords": 7244,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Super Mario Bros. 2 (U) (PRG0) [!].nes",
+    "sha1": "7df0f595b074f587c6a1d8f47e031f045d540dae"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/653M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=SiFa5_8cAjU"
+  }
+ ],
+ "submitted": "2004-02-29T22:34:57",
+ "attachments": [],
+ "forum": {
+  "topicId": 2244,
+  "url": "https://forum.toolassisted.run/t/2244"
+ }
+}

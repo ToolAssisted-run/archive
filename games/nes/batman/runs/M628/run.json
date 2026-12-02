@@ -1,0 +1,52 @@
+{
+ "id": "M628",
+ "game": "nes/batman",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M628.fmv",
+  "format": "fmv",
+  "frames": 41364,
+  "fps": 60.0,
+  "rerecords": 7641,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Famtasia 5.1",
+  "files": [
+   {
+    "name": "Batman (U).nes",
+    "sha1": "73b33e67e3c9e1116f9fcb021b10bb1171b8696a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/628M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=GEjir9UAOAk"
+  }
+ ],
+ "submitted": "2004-04-10T17:57:00",
+ "attachments": [],
+ "forum": {
+  "topicId": 2240,
+  "url": "https://forum.toolassisted.run/t/2240"
+ }
+}

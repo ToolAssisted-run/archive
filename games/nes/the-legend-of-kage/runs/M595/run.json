@@ -1,0 +1,51 @@
+{
+ "id": "M595",
+ "game": "nes/the-legend-of-kage",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M595.fcm",
+  "format": "fcm",
+  "frames": 20218,
+  "rerecords": 4627,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEU 0.98.12",
+  "files": [
+   {
+    "name": "Kage no Densetsu (J).nes",
+    "sha1": "de68e4b558a21df2828a75eaaa58f261eac4cf01"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/595M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=ZwLCFWhKLTo"
+  }
+ ],
+ "submitted": "2006-09-10T17:50:41",
+ "attachments": [],
+ "forum": {
+  "topicId": 2239,
+  "url": "https://forum.toolassisted.run/t/2239"
+ }
+}
