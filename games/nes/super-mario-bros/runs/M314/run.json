@@ -1,0 +1,52 @@
+{
+ "id": "M314",
+ "game": "nes/super-mario-bros",
+ "category": {
+  "goal": "warps-walkathon"
+ },
+ "authors": [
+  {
+   "user": "Bisqwit"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M314.fcm",
+  "format": "fcm",
+  "frames": 25335,
+  "fps": 60.0,
+  "rerecords": 32317,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEU 0.98.12",
+  "files": [
+   {
+    "name": "Super Mario Bros. (JU) (PRG0) [!].nes",
+    "sha1": "ea343f4e445a9050d4b4fbac2c77d0693b1d0922"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/314M",
+  "importedBy": "Bisqwit",
+  "importedAt": "2026-12-02"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=npD4oquxECg"
+  }
+ ],
+ "submitted": "2005-04-01T10:40:00",
+ "attachments": [],
+ "forum": {
+  "topicId": 2235,
+  "url": "https://forum.toolassisted.run/t/2235"
+ }
+}
