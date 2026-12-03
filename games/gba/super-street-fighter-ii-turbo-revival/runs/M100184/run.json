@@ -1,0 +1,52 @@
+{
+ "id": "M100184",
+ "game": "gba/super-street-fighter-ii-turbo-revival",
+ "category": {
+  "goal": "playthrough",
+  "sub": "deejay"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "duration": 658.943,
+ "movie": {
+  "file": "M100184.bk2",
+  "format": "bk2",
+  "sha1": "bb3fde6c7370ed1b478936ab544ed5ab27da1a6f",
+  "frames": 39357,
+  "rerecords": 1102,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: mGBA)",
+  "files": [
+   {
+    "name": "Super Street Fighter II X - Revival (Japan).gba",
+    "sha1": "9b1bb641e9804f472444fd35c32f34140a6c12dc"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/wMOsNzdAnmY"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-03",
+ "submitted": "2026-12-03T20:50:54Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2264,
+  "url": "https://forum.toolassisted.run/t/2264"
+ }
+}
