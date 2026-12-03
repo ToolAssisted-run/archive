@@ -25,7 +25,7 @@
   "emulator": "BizHawk 2.11 (Core: MAME)"
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -48,6 +48,16 @@
    "date": "2026-12-03",
    "at": "2026-12-03T07:48:38Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-03",
+   "at": "2026-12-03T07:48:41Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11",
+   "notes": "SHA1 hash of the original \"sfa2.zip\" (Street Fighter Alpha 2 Euro 960229) I obtained: 5987990D7A925583CA4D3C18CA8BCCCD8F82010D. However, it was missing dl-1425.bin which I obtained qsound_hle.zip and added to sfa2.zip (final SHA1: A619B5DA7D77A25C668F4F9000A9365312185ADE)"
   }
  ]
 }
