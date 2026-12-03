@@ -1,0 +1,45 @@
+{
+ "id": "M100182",
+ "game": "arcade/street-fighter-alpha-2",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Swordless_Raxx"
+  }
+ ],
+ "tools": [],
+ "duration": 518.148,
+ "movie": {
+  "file": "M100182.bk2",
+  "format": "bk2",
+  "sha1": "e94edb102d9dd7a6222f5a1687168667e6e70bfc",
+  "frames": 30901,
+  "rerecords": 14240,
+  "start": "power-on",
+  "fps": 59.63740458015267
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11 (Core: MAME)"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/6Au-gqmo49A"
+  }
+ ],
+ "attachments": [],
+ "submitted": "2026-12-03T06:29:37Z",
+ "submittedBy": "Swordless_Raxx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2262,
+  "url": "https://forum.toolassisted.run/t/2262"
+ }
+}
