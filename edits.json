@@ -13139,6 +13139,17 @@
    "date": "2026-12-03",
    "at": "2026-12-03T07:31:45Z",
    "reason": "Changed from the group form: arcade/street-fighter-alpha-2 moved in"
+  },
+  {
+   "kind": "category",
+   "key": "gba/super-street-fighter-ii-turbo-revival:playthrough/deejay",
+   "field": "added",
+   "from": "",
+   "to": "Deejay",
+   "by": "jpgtg19",
+   "date": "2026-12-03",
+   "at": "2026-12-03T20:48:15Z",
+   "reason": "Created it."
   }
  ]
 }

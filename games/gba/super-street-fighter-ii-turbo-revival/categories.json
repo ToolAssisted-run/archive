@@ -12,6 +12,10 @@
       {
        "key": "guile",
        "label": "Guile"
+      },
+      {
+       "key": "deejay",
+       "label": "Deejay"
       }
      ]
     }
