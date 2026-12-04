@@ -13205,6 +13205,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T07:50:34Z",
    "reason": "match runs"
+  },
+  {
+   "kind": "run",
+   "key": "M100183",
+   "field": "goal",
+   "from": "outrun-mode",
+   "to": "heart-mode-all-routes-max-rank",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T07:51:43Z",
+   "reason": "adjusted category"
   }
  ]
 }
