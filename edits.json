@@ -13304,6 +13304,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T08:09:20Z",
    "reason": "category adjust"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/metal-slug-x:all-prisoners-all-secrets",
+   "field": "key",
+   "from": "all-prisoners-all-secrets",
+   "to": "all-secrets",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T08:09:20Z",
+   "reason": "category adjust"
   }
  ]
 }

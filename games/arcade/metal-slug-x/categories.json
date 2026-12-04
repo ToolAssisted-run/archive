@@ -16,7 +16,7 @@
      ]
     },
     {
-     "key": "all-prisoners-all-secrets",
+     "key": "all-secrets",
      "label": "All Secrets",
      "rule": "Complete the game as quickly as possible while getting all prisoners and all secrets"
     }
