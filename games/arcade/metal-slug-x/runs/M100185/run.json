@@ -2,7 +2,8 @@
  "id": "M100185",
  "game": "arcade/metal-slug-x",
  "category": {
-  "goal": "all-secrets"
+  "goal": "all-secrets",
+  "sub": "1-player"
  },
  "authors": [
   {

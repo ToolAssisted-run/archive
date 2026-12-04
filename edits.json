@@ -13315,6 +13315,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T08:09:20Z",
    "reason": "category adjust"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/metal-slug-x:all-secrets/1-player",
+   "field": "added",
+   "from": "",
+   "to": "1 player",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T08:12:21Z",
+   "reason": "1player subcat"
   }
  ]
 }
