@@ -13161,6 +13161,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T00:15:09Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "ps3/playstation-3-outrun-online-arcade:heart-mode-all-routes-max-rank",
+   "field": "added",
+   "from": "",
+   "to": "Heart Mode All Routes Max Rank",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T07:50:31Z",
+   "reason": "match runs"
   }
  ]
 }

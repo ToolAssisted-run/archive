@@ -8,6 +8,11 @@
      "key": "fastest-completion",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible"
+    },
+    {
+     "key": "heart-mode-all-routes-max-rank",
+     "label": "Heart Mode All Routes Max Rank",
+     "rule": "Complete all routes of the \"Heart Mode\" as fast as possible while getting max rank"
     }
    ]
   }
