@@ -5,7 +5,7 @@
    "name": "Category",
    "options": [
     {
-     "key": "fastest-completion",
+     "key": "outrun-mode",
      "label": "Outrun Mode",
      "rule": "Complete the \"Outrun mode\" as fast as possible"
     },

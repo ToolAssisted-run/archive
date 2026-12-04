@@ -13194,6 +13194,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T07:50:34Z",
    "reason": "match runs"
+  },
+  {
+   "kind": "category",
+   "key": "ps3/playstation-3-outrun-online-arcade:fastest-completion",
+   "field": "key",
+   "from": "fastest-completion",
+   "to": "outrun-mode",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T07:50:34Z",
+   "reason": "match runs"
   }
  ]
 }
