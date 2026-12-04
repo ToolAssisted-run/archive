@@ -1,0 +1,46 @@
+{
+ "id": "M100185",
+ "game": "arcade/metal-slug-x",
+ "category": {
+  "goal": "1-player"
+ },
+ "authors": [
+  {
+   "user": "Swordless_Raxx"
+  }
+ ],
+ "tools": [],
+ "duration": 1868.698,
+ "movie": {
+  "file": "M100185.bk2",
+  "format": "bk2",
+  "sha1": "3d6a2e0857a7f9de2f1fc48845b2669d66fba249",
+  "frames": 110600,
+  "rerecords": 28154,
+  "start": "power-on",
+  "fps": 59.1856060608428
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.9.1 (Core: MAME)"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/4zUR9yPl9o8?si=JnIR_e3RbnTiyGXI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2025-05-29",
+ "submitted": "2026-12-04T00:13:35Z",
+ "submittedBy": "Swordless_Raxx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2266,
+  "url": "https://forum.toolassisted.run/t/2266"
+ }
+}
