@@ -13249,6 +13249,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T08:02:03Z",
    "reason": "Adjust categories"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/metal-slug-x:1-player",
+   "field": "rule",
+   "from": "Imported from TASVideos as \"1 player\"; rules to be formalized by the game's experts.",
+   "to": "Complete the game as quickly as possible",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T08:02:04Z",
+   "reason": "Adjust categories"
   }
  ]
 }
