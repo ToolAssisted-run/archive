@@ -18,7 +18,7 @@
  },
  "status": {
   "reproduced": "not-applicable",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -76,6 +76,12 @@
     "cause": "edit",
     "reason": "the scoring changed after this verification"
    }
+  },
+  {
+   "user": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T07:53:21Z",
+   "expert": true
   }
  ],
  "comments": [
