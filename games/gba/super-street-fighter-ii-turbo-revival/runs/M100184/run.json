@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -48,5 +48,15 @@
  "forum": {
   "topicId": 2264,
   "url": "https://forum.toolassisted.run/t/2264"
- }
+ },
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T07:58:47Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Super Street Fighter II X - Revival (Japan).gba\": 9B1BB641E9804F472444FD35C32F34140A6C12DC"
+  }
+ ]
 }
