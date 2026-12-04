@@ -7,7 +7,13 @@
     {
      "key": "1-player",
      "label": "fastest completion",
-     "rule": "Complete the game as quickly as possible"
+     "rule": "Complete the game as quickly as possible",
+     "subcategories": [
+      {
+       "key": "1-player",
+       "label": "1 player"
+      }
+     ]
     },
     {
      "key": "all-prisoners-all-secrets",

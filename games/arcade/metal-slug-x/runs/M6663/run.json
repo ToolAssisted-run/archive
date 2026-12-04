@@ -2,7 +2,8 @@
  "id": "M6663",
  "game": "arcade/metal-slug-x",
  "category": {
-  "goal": "1-player"
+  "goal": "1-player",
+  "sub": "1-player"
  },
  "authors": [
   {

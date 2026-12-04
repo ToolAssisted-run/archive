@@ -13260,6 +13260,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T08:02:04Z",
    "reason": "Adjust categories"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/metal-slug-x:1-player/1-player",
+   "field": "added",
+   "from": "",
+   "to": "1 player",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T08:02:04Z",
+   "reason": "Adjust categories"
   }
  ]
 }
