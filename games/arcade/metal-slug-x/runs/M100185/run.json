@@ -2,8 +2,7 @@
  "id": "M100185",
  "game": "arcade/metal-slug-x",
  "category": {
-  "goal": "fastest-completion",
-  "sub": "1-player"
+  "goal": "all-prisoners-all-secrets"
  },
  "authors": [
   {

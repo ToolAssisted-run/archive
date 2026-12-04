@@ -13282,6 +13282,17 @@
    "date": "2026-12-04",
    "at": "2026-12-04T08:02:05Z",
    "reason": "Adjust categories"
+  },
+  {
+   "kind": "run",
+   "key": "M100185",
+   "field": "goal",
+   "from": "fastest-completion/1-player",
+   "to": "all-prisoners-all-secrets",
+   "by": "toca",
+   "date": "2026-12-04",
+   "at": "2026-12-04T08:03:10Z",
+   "reason": "moved to correct category"
   }
  ]
 }
