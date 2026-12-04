@@ -7,7 +7,14 @@
     {
      "key": "playthrough",
      "label": "Playthrough",
-     "rule": "Complete the game as fast as possible."
+     "rule": "Complete the game as fast as possible.",
+     "subcategories": [
+      {
+       "key": "ken",
+       "label": "Ken",
+       "rule": "Play as ken (Super Turbo)"
+      }
+     ]
     },
     {
      "key": "ken",
