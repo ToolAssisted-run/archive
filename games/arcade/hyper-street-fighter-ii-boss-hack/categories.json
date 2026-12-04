@@ -8,6 +8,11 @@
      "key": "playthrough",
      "label": "Playthrough",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "ken",
+     "label": "Ken",
+     "rule": "play as ken"
     }
    ]
   }
