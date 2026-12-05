@@ -1,0 +1,59 @@
+{
+ "id": "M100187",
+ "game": "nes/castlevania",
+ "category": {
+  "goal": "baseline",
+  "sub": "warps"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  },
+  {
+   "user": "sharkface"
+  },
+  {
+   "user": "Challenger"
+  }
+ ],
+ "tools": [],
+ "duration": 420.874,
+ "movie": {
+  "file": "M100187.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "e93efc1295c580681810e84df440bad6d2dba071",
+  "frames": 25294,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk 3d4f1038)"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/87lykyk1HSc"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/_fyJkHLUfao",
+   "title": "Comparison Movie",
+   "description": "Compared to https://tasvideos.org/10835S",
+   "thumbnail": "alt-8a523ef936ea.jpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-05",
+ "submitted": "2026-12-05T17:58:12Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2270,
+  "url": "https://forum.toolassisted.run/t/2270"
+ }
+}
