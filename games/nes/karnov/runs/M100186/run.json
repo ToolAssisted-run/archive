@@ -1,0 +1,51 @@
+{
+ "id": "M100186",
+ "game": "nes/karnov",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 515.867,
+ "movie": {
+  "file": "M100186.fm2",
+  "format": "fm2",
+  "sha1": "d559251d532e1ac309ea2778ea3397566394a6b9",
+  "frames": 31003,
+  "rerecords": 10064,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.0",
+  "files": [
+   {
+    "name": "Karnov (U).nes",
+    "sha1": "fd296fa8d67b23af852abb2b3b74eefcd38126b3"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/X1ABNW_FOkU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-04",
+ "submitted": "2026-12-05T06:23:00Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2269,
+  "url": "https://forum.toolassisted.run/t/2269"
+ }
+}
