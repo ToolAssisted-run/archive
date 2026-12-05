@@ -32,7 +32,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -93,6 +93,14 @@
    "date": "2026-12-05",
    "at": "2026-12-05T18:57:33Z",
    "post": 2
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-05",
+   "at": "2026-12-05T21:18:38Z",
+   "expert": true
   }
  ]
 }
