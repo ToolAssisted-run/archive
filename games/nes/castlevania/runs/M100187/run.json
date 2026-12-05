@@ -31,7 +31,7 @@
   "emulator": "Chimera (Core: QuickerNesHawk 3d4f1038)"
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -66,6 +66,15 @@
    "user": "PASRC",
    "date": "2026-12-05",
    "at": "2026-12-05T18:11:05Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-05",
+   "at": "2026-12-05T18:35:43Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "Chimera build: Commit b38633721 (2026-12-04 21:53 CET)/quickerneshawk-3d4f10383e73eefadf429982e965e7996b5a4a2e-aarch64.c"
   }
  ]
 }
