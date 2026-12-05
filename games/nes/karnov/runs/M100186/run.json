@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -53,6 +53,15 @@
    "user": "Dimon12321",
    "date": "2026-12-05",
    "at": "2026-12-05T11:55:06Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-05",
+   "at": "2026-12-05T12:05:12Z",
+   "expert": true,
+   "notes": "The author completes 9 stages and reaches \"Congratulations!!\" screen in the end"
   }
  ]
 }
