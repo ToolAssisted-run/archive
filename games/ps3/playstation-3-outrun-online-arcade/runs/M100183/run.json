@@ -18,7 +18,7 @@
  },
  "status": {
   "reproduced": "not-applicable",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -40,6 +40,14 @@
    "user": "Swordless_Raxx",
    "date": "2026-12-04",
    "at": "2026-12-04T23:20:28Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-06",
+   "at": "2026-12-06T08:12:41Z",
+   "expert": true
   }
  ]
 }
