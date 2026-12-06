@@ -1,0 +1,56 @@
+{
+ "id": "M100189",
+ "game": "fds/super-mario-bros-2",
+ "category": {
+  "goal": "warps-luigi"
+ },
+ "authors": [
+  {
+   "user": "HappyLee"
+  },
+  {
+   "user": "KFCMario"
+  },
+  {
+   "user": "NotThinkAnything"
+  }
+ ],
+ "tools": [],
+ "duration": 492.838,
+ "movie": {
+  "file": "M100189.bk2",
+  "format": "bk2",
+  "sha1": "62d086d16a302c6e9f30839f2c83019c0674c91d",
+  "frames": 29619,
+  "rerecords": 32541,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.10",
+  "files": [
+   {
+    "name": "Super Mario Bros. 2 (1986)(Nintendo).fds",
+    "sha1": "3b8c8998b4887d6dd676965943d69a320738ab9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/qVU1E438HMQ"
+  }
+ ],
+ "attachments": [],
+ "submitted": "2026-12-06T13:31:35Z",
+ "submittedBy": "HappyLee",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2275,
+  "url": "https://forum.toolassisted.run/t/2275"
+ }
+}
