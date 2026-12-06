@@ -1,0 +1,58 @@
+{
+ "id": "M100188",
+ "game": "psx/digimon-world-2",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "Glory_Seeker"
+  }
+ ],
+ "tools": [],
+ "duration": 35761.058,
+ "movie": {
+  "file": "M100188.bk2",
+  "format": "bk2",
+  "sha1": "2b9343d0b2fe8230bdad5aabccdee8ca5470aeb2",
+  "frames": 2154540,
+  "rerecords": 302373,
+  "start": "power-on",
+  "fps": 59.889367318833536
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1",
+  "files": [
+   {
+    "name": "DW2.bin",
+    "sha1": "d9cb009bc0006e901d8ab1365f764ab71da02115"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/sFXFRyXJFzc"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/B0OTTzgvRoc",
+   "title": "Twitch VOD with commentary",
+   "thumbnail": "alt-dd583dc4a5f0.jpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-29",
+ "submitted": "2026-12-06T12:47:43Z",
+ "submittedBy": "Glory_Seeker",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2274,
+  "url": "https://forum.toolassisted.run/t/2274"
+ }
+}
