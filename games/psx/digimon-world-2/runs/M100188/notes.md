@@ -1,5 +1,39 @@
 # DW2 Any% TAS RUN by Glory_Seeker
 
+## Technical information
+
+### Game information
+
+- Game: Digimon World 2 (USA)
+- Platform: PlayStation (PSX)
+- Region: NTSC-U
+- Disc serial: SLUS-01193
+- Game hash (BizHawk): 9490AFF1
+- Full disc CRC32: B0CD9681
+
+### Emulation settings
+
+- Emulator: BizHawk 2.11.1
+- Core: Nymashock
+- BIOS: PSX_3.0(A).bin (Version 3.0, 1996-11-18)
+- BIOS SHA-1: 0555C6FAE8906F3F09BAF5988F00E55F88E9F30B
+- Sync settings: Default Mednafen settings
+- Controller: Standard gamepad (Port 1)
+- Does not start from a savestate
+
+### Run information
+
+- Category: Any%
+- Rerecord count: 302373
+- Timing method: RTA
+- Start frame: 1663 (New Game selection)
+- End frame: 2145183 (Win screen after defeating GAIA 2)
+- RTA frame count: 2143520
+- Final RTA time: 9:56:01.058
+
+The RTA time was measured using LiveSplit during movie playback in BizHawk. A Lua script was used to automatically start and stop the timer at the specified frames, following the RTA timing boundaries. The movie includes one additional input after the timing endpoint to clear the results screen and show the credits.
+
+
 ## How does this run improve on the previous one?
 
 My previous run was my first TAS ever and, until now, the only Any% DW2 TAS. It was not intended to be the fastest possible run, but rather to see how much faster the game could be beaten compared to a normal playthrough. With that in mind, I went for favorable RNG outcomes that were quick to obtain and fast inputs, but not necessarily optimal ones. This time, however, the run is much more precise in its RNG choices. The use of Lua scripts enabled me to optimize the two main RNG-dependent aspects of the run: battles and layouts.
@@ -32,7 +66,7 @@ As mentioned before, this game does not have critical hits, but there is another
 
 Stat gains on level-up are calculated on the frame when the results screen (the one showing the EXP and Bits gained from the fight) appears, before any input is made on that screen. That means the input that controls stat gains is the last command given on the final turn of the fight, which also controls turn RNG (turn order, misses…), so a single input controls A LOT of variables. This makes the final turn especially challenging to optimize because the frame that gives perfect stat gains might produce a bad turn, and vice versa. It also raises a really hard question: how many frames can we afford to wait for the desired outcome while still saving time overall? With battle manipulation, we have a clear upper limit. It only makes sense to wait for an enemy to miss if the wait is shorter than the time saved by skipping the attack animation. Here, however, we don’t have such a benchmark. One extra point in ATK might let us clutch a dead skip in a boss fight 5 domains later, and we have no way of knowing that at the time of the level-up.
 
-With that in mind, I limited stat gain manipulation to ATK and SPD, since the other stats basically don’t matter in a TAS. Even with this restriction, it is hard to get perfect stat gains, especially when more than one Digimon levels up at once. And by hard, I mean that the desired outcome might not show up even after 1,000 frames of waiting. So, to avoid waiting too long, we still need to give up 1 or 2 points in stat gains. I actually tried to use these less-than-perfect gains to control the relative SPD of my final team, making it more likely that the Duo Scissor Claw and/or Stun Ray/Rotten Rainballs users would act before my main damage dealer. That means I almost always went for perfect ATK gains and slightly suboptimal SPD gains, distributed accordingly. As for how long I should wait, I still don’t have a clear answer. I basically checked a lot of possible outcomes (final turn + stat gains) and picked one that seemed good enough, but I can’t be certain whether I gained or lost time by doing this.
+With that in mind, I limited stat gain manipulation to ATK and SPD, since the other stats basically don’t matter in a TAS. Even with this restriction, it is hard to get perfect stat gains, especially when more than one Digimon levels up at once. And by hard, I mean that the desired outcome might not show up even after 1,000 frames of waiting. So, to avoid waiting too long, we still need to give up 1 or 2 points in stat gains. I actually tried to use these less-than-perfect gains to control the relative SPD of my final team, making it more likely that the Duo Scissor Claw and/or Stun Ray/RottenRainballs users would act before my main damage dealer. That means I almost always went for perfect ATK gains and slightly suboptimal SPD gains, distributed accordingly. As for how long I should wait, I still don’t have a clear answer. I basically checked a lot of possible outcomes (final turn + stat gains) and picked one that seemed good enough, but I can’t be certain whether I gained or lost time by doing this.
 
 ### Domain manipulation
 
@@ -168,7 +202,7 @@ Domain manipulation works in a similar way. The floor layout is determined by th
 - Trade Numemon for Megadramon
 - DNA
   - Woodmon + Nanimon;
-    - This will give us Rotten Rainballs, a good source of poison.
+    - This will give us RottenRainballs, a good source of poison.
   - D-Tyrannomon + Nanimon.
     - This will mitigate the problem with D-Tyrannomon stats.
 
@@ -227,7 +261,7 @@ Domain manipulation works in a similar way. The floor layout is determined by th
 - Defeat Damien
   - Damien’s fight is really hard to optimize, especially turn 1;
     - The ideal turn 1 would look like this:
-      - RedVegiemon before Bakemon (Rotten Rainballs on Bakemon);
+      - RedVegiemon before Bakemon (RottenRainballs on Bakemon);
     - Bakemon keeps Poison power (AoE poison);
     - Yanmamon after Bakemon (to make use of the poison right away);
     - P-Sukamon uses Panic Wave (faster than attacking), but the target either loses confusion or misses;
@@ -308,7 +342,7 @@ Domain manipulation works in a similar way. The floor layout is determined by th
     - This gives us a dedicated, fast Duo Scissor Claw user;
     - Also has Darkside Attack as a strong single-target attack.
   - RedVegiemon + SandYanmamon.
-    - This gives us a second support Okuwamon that has Stun Ray and Rotten Rainballs in addition to Duo Scissor Claw.
+    - This gives us a second support Okuwamon that has Stun Ray and RottenRainballs in addition to Duo Scissor Claw.
 - This is the final team
   - We want to get to Lv 22 as soon as possible, so we will be fighting wild encounters along the way to the bosses.
 
@@ -575,16 +609,3 @@ Domain manipulation works in a similar way. The floor layout is determined by th
     - I followed a specific route to get what I consider a strong final team, but that is not the only possible team;
     - I could have DNA’d Megadramon and Yanmamon earlier, for instance, but I would lose the extra levels on the resulting Digimon’s level cap.
 - All of these, with the exception of overall routing, are very minor changes that would save frames on the actions themselves, but there is no way to know how they would affect later battles. Maybe we would need to wait longer in a later battle to get favorable RNG, or maybe we could wait less and save even more frames.
-
-## Technical information
-
-- Game: Digimon World 2 (USA)
-- Disc serial: SLUS-01193
-- Disc CRC32: B0CD9681
-- Emulator: BizHawk 2.11.1
-- Core: Octoshock
-- Category: Any%
-- Timing method: RTA
-- Start frame: 1663
-- End frame: 2145183
-- Final RTA time: 9:56:01.058
