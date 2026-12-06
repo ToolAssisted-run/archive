@@ -575,3 +575,16 @@ Domain manipulation works in a similar way. The floor layout is determined by th
     - I followed a specific route to get what I consider a strong final team, but that is not the only possible team;
     - I could have DNA’d Megadramon and Yanmamon earlier, for instance, but I would lose the extra levels on the resulting Digimon’s level cap.
 - All of these, with the exception of overall routing, are very minor changes that would save frames on the actions themselves, but there is no way to know how they would affect later battles. Maybe we would need to wait longer in a later battle to get favorable RNG, or maybe we could wait less and save even more frames.
+
+## Technical information
+
+- Game: Digimon World 2 (USA)
+- Disc serial: SLUS-01193
+- Disc CRC32: B0CD9681
+- Emulator: BizHawk 2.11.1
+- Core: Octoshock
+- Category: Any%
+- Timing method: RTA
+- Start frame: 1663
+- End frame: 2145183
+- Final RTA time: 9:56:01.058
