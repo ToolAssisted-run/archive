@@ -13381,6 +13381,17 @@
    "date": "2026-12-07",
    "at": "2026-12-07T17:11:41Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100191",
+   "field": "goalDescription",
+   "from": "",
+   "to": "used and abused the capabilities of arbitrary code execution to write a full operating system inside Super Mario World",
+   "by": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:10:01Z",
+   "reason": "moved out of ace category because this is unranked"
   }
  ]
 }
