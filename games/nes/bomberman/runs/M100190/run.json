@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -67,6 +67,16 @@
    "date": "2026-12-07",
    "at": "2026-12-07T18:38:45Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:38:45Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-11-27, 1a7758ec) + quickerNES (Nightly 2026-11-28, 143c59f9)",
+   "notes": "SHA1 hash of \"Bomberman (USA).nes\": 12531701E633D2196C9A15F944B101A8205248E4"
   }
  ]
 }
