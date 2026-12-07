@@ -13414,6 +13414,17 @@
    "date": "2026-12-07",
    "at": "2026-12-07T18:10:36Z",
    "reason": "adjusted category"
+  },
+  {
+   "kind": "run",
+   "key": "M100191",
+   "field": "goalDescription",
+   "from": "used and abused the capabilities of arbitrary code execution to write a full operating system inside Super Mario World",
+   "to": "Arbitrary Code Execution (write a full operating system)",
+   "by": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:10:56Z",
+   "reason": "adjusted category"
   }
  ]
 }
