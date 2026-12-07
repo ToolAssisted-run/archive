@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -54,5 +54,15 @@
    "at": "2026-12-07T17:23:37Z"
   }
  ],
- "goalDescription": "Arbitrary Code Execution (write a full operating system)"
+ "goalDescription": "Arbitrary Code Execution (write a full operating system)",
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:34:00Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Super.Mario.World.1.smc\": 553CF42F35ACF63028A369608742BB5B913C103F"
+  }
+ ]
 }
