@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -60,6 +60,16 @@
    "user": "KusogeMan",
    "date": "2026-12-06",
    "at": "2026-12-06T21:25:52Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T10:00:14Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hashes:\r\n- \"Digimon World 2 (USA).cue\": D09208AD7E4D74F01FA3415E179D948172E464E6\r\n- \"Digimon World 2 (USA).bin\": D9CB009BC0006E901D8AB1365F764AB71DA02115"
   }
  ]
 }
