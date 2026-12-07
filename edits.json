@@ -13425,6 +13425,17 @@
    "date": "2026-12-07",
    "at": "2026-12-07T18:10:56Z",
    "reason": "adjusted category"
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-mario-world:arbitrary-code-execution",
+   "field": "removed",
+   "from": "arbitrary code execution",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:11:16Z",
+   "reason": "removed ace"
   }
  ]
 }
