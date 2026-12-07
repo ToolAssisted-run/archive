@@ -13370,6 +13370,17 @@
    "date": "2026-12-06",
    "at": "2026-12-06T13:08:14Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-mario-world:arbitrary-code-execution",
+   "field": "added",
+   "from": "",
+   "to": "arbitrary code execution",
+   "by": "png",
+   "date": "2026-12-07",
+   "at": "2026-12-07T17:11:41Z",
+   "reason": "Created it."
   }
  ]
 }

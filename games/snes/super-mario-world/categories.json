@@ -18,6 +18,11 @@
      "key": "game-end-glitch",
      "label": "game end glitch",
      "rule": "Glitch to the ending as fast as possible. Arbitrary code execution is allowed."
+    },
+    {
+     "key": "arbitrary-code-execution",
+     "label": "arbitrary code execution",
+     "rule": "Trigger **any type of ACE** (arbitrary code execution) in the game, from the simplest to the most difficult.\r\n\r\n- Any method that results in arbitrary code execution\r\n- Use glitches, setups and tool-assisted techniques for it"
     }
    ]
   }
