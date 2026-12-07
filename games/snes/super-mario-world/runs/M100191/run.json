@@ -2,7 +2,7 @@
  "id": "M100191",
  "game": "snes/super-mario-world",
  "category": {
-  "goal": "arbitrary-code-execution"
+  "goal": "unclassified"
  },
  "authors": [
   {
