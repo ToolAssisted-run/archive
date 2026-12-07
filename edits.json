@@ -13403,6 +13403,17 @@
    "date": "2026-12-07",
    "at": "2026-12-07T18:10:02Z",
    "reason": "moved out of ace category because this is unranked"
+  },
+  {
+   "kind": "run",
+   "key": "M100181",
+   "field": "goalDescription",
+   "from": "Arbitrary Code Execution",
+   "to": "Arbitrtary Code Execution (load a fully functional music player)",
+   "by": "toca",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:10:36Z",
+   "reason": "adjusted category"
   }
  ]
 }

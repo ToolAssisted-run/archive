@@ -19,7 +19,7 @@
   "start": "power-on"
  },
  "thumbnail": "thumb.jpg",
- "goalDescription": "Arbitrary Code Execution",
+ "goalDescription": "Arbitrtary Code Execution (load a fully functional music player)",
  "contract": {
   "emulator": "BizHawk 2.11 (Core: BSNESv115+)",
   "files": [
