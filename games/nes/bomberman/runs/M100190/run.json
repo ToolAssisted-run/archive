@@ -1,0 +1,57 @@
+{
+ "id": "M100190",
+ "game": "nes/bomberman",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 1270.424,
+ "movie": {
+  "file": "M100190.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "d8b5c2288e646367f5187261e75e5c3684361ac5",
+  "frames": 76351,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: quickerNES 143c59f9)",
+  "files": [
+   {
+    "name": "Bomberman (USA).nes",
+    "sha1": "12531701e633d2196c9a15f944b101a8205248e4"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/otyd7PyarYY"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Il0Ljswm2b4",
+   "title": "Comparison Video",
+   "description": "vs. Takanawa-san https://www.youtube.com/watch?v=3EjTKqNN8p8",
+   "thumbnail": "alt-35b2a735e900.jpg"
+  }
+ ],
+ "attachments": [],
+ "submitted": "2026-12-07T16:51:02Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2276,
+  "url": "https://forum.toolassisted.run/t/2276"
+ }
+}
