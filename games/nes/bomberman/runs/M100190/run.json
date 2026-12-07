@@ -77,6 +77,13 @@
    "screenshot": "reproductions/1-toca.jpg",
    "emulator": "Chimera (Nightly 2026-11-27, 1a7758ec) + quickerNES (Nightly 2026-11-28, 143c59f9)",
    "notes": "SHA1 hash of \"Bomberman (USA).nes\": 12531701E633D2196C9A15F944B101A8205248E4"
+  },
+  {
+   "user": "PASRC",
+   "date": "2026-12-07",
+   "at": "2026-12-07T18:49:14Z",
+   "screenshot": "reproductions/2-PASRC.png",
+   "emulator": "Chimera build: Commit e37cb8476 (2026-12-07 11:13 CET)/quickernes-143c59f9a278c303cbb5a34c2e345fdc1ea97877-aarch64"
   }
  ]
 }
