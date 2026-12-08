@@ -1,0 +1,74 @@
+{
+ "id": "M100192",
+ "game": "j2me/bookworm",
+ "category": {
+  "goal": "bookworm-supreme"
+ },
+ "authors": [
+  {
+   "user": "toca"
+  }
+ ],
+ "tools": [],
+ "duration": 303.567,
+ "movie": {
+  "file": "M100192.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "ed1a8ddf2fda7fdcb9e99d30cf81031e66b9f155",
+  "frames": 18214,
+  "rerecords": 27511,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Nightly 2026-12-04, 8f57bff6 (Core: FreeJ2ME (Nightly 2026-12-04, 8b5d5851))",
+  "files": [
+   {
+    "name": "Bookworm (PopCap) (1.0.0) (CLDC-1.0, MIDP-1.0) (FBC4B7E3).jar",
+    "sha1": "8d1fe07cccf2f93d3054b6ac5f77f21c1ae1da00"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=0diTn5XAKPw"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/5gKWUKn87ks",
+   "title": "Unedited encode",
+   "thumbnail": "alt-b7f498f6a715.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/bookworm.py",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/auto-input.lua",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/score-progression.lua",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/bookworm-words.zip",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-08",
+ "submitted": "2026-12-08T20:41:40Z",
+ "submittedBy": "toca",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2280,
+  "url": "https://forum.toolassisted.run/t/2280"
+ }
+}
