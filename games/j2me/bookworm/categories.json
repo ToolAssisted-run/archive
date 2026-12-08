@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "bookworm-supreme",
+     "label": "Bookworm Supreme",
+     "rule": "Reach the highest possible rank in this game (\"Bookworm Supreme\", end of level 36) as quickly as possible."
+    }
+   ]
+  }
+ ]
+}
