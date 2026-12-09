@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -63,6 +63,14 @@
    "screenshot": "reproductions/1-toca.jpg",
    "emulator": "Chimera (Nightly 2026-12-07, e37cb847) + DOSBox-X (Nightly 2026-11-28, b0ff679f)",
    "notes": "Get the DOS release, extract into a folder (the game files must be placed directly in the floppy root directory, without nested folders). Then in Chimera: Tools > Reproducible Media Maker > Select the folder with the game files, Format Floppy Disk, FAT12 (.img), and save as disk1.img. This .img file should have SHA1 hash 2048D870B62BC08E4BD66C8626C08EFCC74E67F1. While it's different from the original submission, the movie synced perfectly fine for me"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-09",
+   "at": "2026-12-09T08:13:49Z",
+   "expert": true
   }
  ]
 }
