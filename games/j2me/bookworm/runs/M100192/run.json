@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -93,6 +93,15 @@
    "at": "2026-12-09T19:18:01Z",
    "expert": true,
    "notes": "The author completes 36 levels"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-09",
+   "at": "2026-12-09T19:19:17Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "Chimera Nightly 2026-12-07 38522e1c (Core: FreeJ2ME (Nightly 2026-12-04, 8b5d5851))"
   }
  ]
 }
