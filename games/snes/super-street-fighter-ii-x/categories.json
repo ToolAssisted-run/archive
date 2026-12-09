@@ -7,7 +7,13 @@
     {
      "key": "playthrough",
      "label": "Playthrough",
-     "rule": "playthrough"
+     "rule": "playthrough",
+     "subcategories": [
+      {
+       "key": "cammy",
+       "label": "Cammy"
+      }
+     ]
     }
    ]
   }

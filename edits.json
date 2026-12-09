@@ -13436,6 +13436,17 @@
    "date": "2026-12-07",
    "at": "2026-12-07T18:11:16Z",
    "reason": "removed ace"
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-x:playthrough/cammy",
+   "field": "added",
+   "from": "",
+   "to": "Cammy",
+   "by": "jpgtg19",
+   "date": "2026-12-09",
+   "at": "2026-12-09T21:14:29Z",
+   "reason": "Created it."
   }
  ]
 }
