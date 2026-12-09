@@ -1,0 +1,58 @@
+{
+ "id": "M100193",
+ "game": "dos/grand-prix-circuit",
+ "category": {
+  "goal": "all-races"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 1048.78,
+ "movie": {
+  "file": "M100193.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "7e23b0f9d26ea79af7916de0e89d81b5071aa1bb",
+  "frames": 73447,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: DOSBox-X b0ff679f)",
+  "files": [
+   {
+    "name": "disk1.img",
+    "sha1": "963dada6aab318723b174b21aad86c90ca7b272a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/ROsfNf5p9v0"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Y2nkAoCJVJM",
+   "title": "Comparison Video",
+   "description": "Against my old movie",
+   "thumbnail": "alt-bd80f588a2e6.jpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-08",
+ "submitted": "2026-12-09T06:47:28Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2281,
+  "url": "https://forum.toolassisted.run/t/2281"
+ }
+}
