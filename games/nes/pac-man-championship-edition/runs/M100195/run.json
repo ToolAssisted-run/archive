@@ -1,0 +1,58 @@
+{
+ "id": "M100195",
+ "game": "nes/pac-man-championship-edition",
+ "category": {
+  "goal": "maximum-score-normal"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 310.123,
+ "movie": {
+  "file": "M100195.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "a1d1d510c752b9f4b7684c93538541644e7dc19a",
+  "frames": 18638,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: quickerNES 143c59f9)",
+  "files": [
+   {
+    "name": "championship.nes",
+    "sha1": "90ab4682c1cfbe78d9e32baff37600b0114f6e74"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/BeRIU4Uvrlc"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/wP4E-0EscgA",
+   "title": "Comparison Movie",
+   "description": "Compared to https://toolassisted.run/runs/M7061/",
+   "thumbnail": "alt-3580f39c209f.jpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-10",
+ "submitted": "2026-12-10T17:14:19Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2285,
+  "url": "https://forum.toolassisted.run/t/2285"
+ }
+}
