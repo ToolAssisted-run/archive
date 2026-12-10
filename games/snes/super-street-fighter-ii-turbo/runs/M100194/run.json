@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-10",
    "at": "2026-12-10T07:59:02Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-10",
+   "at": "2026-12-10T08:04:03Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1 (BSNESv115+)",
+   "notes": "SHA1 hashes of required files:\r\n- \"Super Street Fighter II (USA).sfc\": 8E67787988024503C4ADEADD5FE50A340AA860D7\r\n- R1chP1mp's \"Super.Street.Fighter.II.Turbo.v1.0.MSU-1.zip\": CCCF6A618A374C470216781E4B4E3B39AE162FC1\r\n\r\nHow to reproduce: \r\n- Unpack the MSU-1 zip file\r\n- Use Floating IPS (FLIPS) to apply `Super Street Fighter II Turbo v1.0 (MSU-1).bps` to `Super Street Fighter II (USA).sfc` and -- IMPORTANT -- name the output \"Super Street Fighter II Turbo (MSU-1).sfc\" (SHA1: 1B4DA09A09AAFCFCB81D28CFF27E6C12D81F16B9)\r\n- Save the patched ROM inside the `msu1` folder, then load it into Bizhawk"
   }
  ]
 }
