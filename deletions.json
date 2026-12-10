@@ -135,6 +135,15 @@
    "date": "2026-11-28",
    "at": "2026-11-28T09:12:50Z",
    "reason": "User created https://toolassisted.run/games/snes/super-street-fighter-ii-the-new-challengers/ afterwards, probably because of typo"
+  },
+  {
+   "kind": "game",
+   "key": "snes/super-street-fighter-ii-turbo",
+   "title": "Super Street Fighter II Turbo",
+   "by": "toca",
+   "date": "2026-12-10",
+   "at": "2026-12-10T07:13:11Z",
+   "reason": "created by accident? if not, just create it again"
   }
  ]
 }
