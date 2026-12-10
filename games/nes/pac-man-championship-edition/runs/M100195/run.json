@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "provisional"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -79,6 +79,12 @@
    "user": "PASRC",
    "date": "2026-12-10",
    "at": "2026-12-10T17:24:25Z"
+  },
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-10",
+   "at": "2026-12-10T19:05:53Z",
+   "expert": true
   }
  ]
 }
