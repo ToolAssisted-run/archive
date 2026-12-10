@@ -13458,6 +13458,17 @@
    "date": "2026-12-10",
    "at": "2026-12-10T01:31:06Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "group",
+   "key": "street-fighter",
+   "field": "games",
+   "from": "arcade/street-fighter-2-mix, arcade/street-fighter-alpha-2, arcade/street-fighter-ii-the-world-warrior, arcade/street-fighter-ii-turbo-hyper-fighting, arcade/super-street-fighter-ii-the-new-challengers, arcade/super-street-fighter-ii-turbo, arcade/x-men-vs-street-fighter, nintendo-switch/ultra-stree",
+   "to": "arcade/street-fighter-2-mix, arcade/street-fighter-alpha-2, arcade/street-fighter-ii-the-world-warrior, arcade/street-fighter-ii-turbo-hyper-fighting, arcade/super-street-fighter-ii-the-new-challengers, arcade/super-street-fighter-ii-turbo, arcade/x-men-vs-street-fighter, nintendo-switch/ultra-stree",
+   "by": "toca",
+   "date": "2026-12-10",
+   "at": "2026-12-10T07:15:50Z",
+   "reason": "Changed from the group form: snes/super-street-fighter-ii-x moved in"
   }
  ]
 }
