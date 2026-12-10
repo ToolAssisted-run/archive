@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -63,6 +63,15 @@
    "user": "Dimon12321",
    "date": "2026-12-10",
    "at": "2026-12-10T17:18:55Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-10",
+   "at": "2026-12-10T17:24:22Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "Chimera build: Commit d36d3e546 (2026-12-09 15:56 CET) Core and version: quickerNES 2026-11-28 06:56 CET (143c59f9)"
   }
  ]
 }
