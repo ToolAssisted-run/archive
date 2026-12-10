@@ -7,7 +7,16 @@
     {
      "key": "maximum-score-normal",
      "label": "maximum score, Normal",
-     "rule": "Score the maximum amount of points in Normal mode."
+     "rule": "Score the maximum amount of points in Normal mode.",
+     "metrics": [
+      {
+       "key": "score",
+       "label": "Score",
+       "type": "number",
+       "better": "higher",
+       "unit": "points"
+      }
+     ]
     },
     {
      "key": "maximum-score-extra",

@@ -13491,6 +13491,17 @@
    "date": "2026-12-10",
    "at": "2026-12-10T07:41:17Z",
    "reason": "Corrected title to match richpimp's 2026 SNES ROM hack (Super Street Fighter II Turbo) as evidenced by the title screen and hack documentation; Super Street Fighter II X is the Japanese title of the original arcade game -- no official SNES port exists"
+  },
+  {
+   "kind": "category",
+   "key": "nes/pac-man-championship-edition:maximum-score-normal",
+   "field": "metrics",
+   "from": "(classic: time)",
+   "to": "[{\"key\": \"score\", \"label\": \"Score\", \"type\": \"number\", \"better\": \"higher\", \"unit\": \"points\"}]",
+   "by": "eien86",
+   "date": "2026-12-10",
+   "at": "2026-12-10T17:15:35Z",
+   "reason": "better metric"
   }
  ]
 }
