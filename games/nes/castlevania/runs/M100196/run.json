@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -79,6 +79,16 @@
    "date": "2026-12-10",
    "at": "2026-12-10T19:56:12Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-10",
+   "at": "2026-12-10T19:56:48Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-09, d36d3e54) + quickerNESHawk (Nightly 2026-11-28, 3d4f1038)",
+   "notes": "SHA1 hash of \"Castlevania (U) (PRG0) [!].nes\": A31B8BD5B370A9103343C866F3C2B2998E889341"
   }
  ]
 }
