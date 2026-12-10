@@ -1,0 +1,64 @@
+{
+ "id": "M100196",
+ "game": "nes/castlevania",
+ "category": {
+  "goal": "baseline",
+  "sub": "warps"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 274.431,
+ "movie": {
+  "file": "M100196.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "5a34df642a3d79ff655518c5cf405bfbd76ceb44",
+  "frames": 16493,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk 3d4f1038)",
+  "files": [
+   {
+    "name": "Castlevania (U) (PRG0) [!].nes",
+    "sha1": "a31b8bd5b370a9103343c866f3c2b2998e889341"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/mFppQaFcnOc"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/OaFju59Sbho",
+   "title": "Comparison Video",
+   "description": "Compared to https://toolassisted.run/runs/M100187/",
+   "thumbnail": "alt-7efc985e2802.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/castlevania-warps-16493.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-10",
+ "submitted": "2026-12-10T19:07:37Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2286,
+  "url": "https://forum.toolassisted.run/t/2286"
+ }
+}
