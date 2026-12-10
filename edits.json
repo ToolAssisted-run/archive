@@ -13447,6 +13447,17 @@
    "date": "2026-12-09",
    "at": "2026-12-09T21:14:29Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-x:playthrough/ryu",
+   "field": "added",
+   "from": "",
+   "to": "Ryu",
+   "by": "jpgtg19",
+   "date": "2026-12-10",
+   "at": "2026-12-10T01:31:06Z",
+   "reason": "Created it."
   }
  ]
 }
