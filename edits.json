@@ -13469,6 +13469,17 @@
    "date": "2026-12-10",
    "at": "2026-12-10T07:15:50Z",
    "reason": "Changed from the group form: snes/super-street-fighter-ii-x moved in"
+  },
+  {
+   "kind": "game",
+   "key": "snes/super-street-fighter-ii-x",
+   "field": "title",
+   "from": "Super Street Fighter II X",
+   "to": "Super Street Fighter II Turbo",
+   "by": "toca",
+   "date": "2026-12-10",
+   "at": "2026-12-10T07:41:17Z",
+   "reason": "Corrected title to match richpimp's 2026 SNES ROM hack (Super Street Fighter II Turbo) as evidenced by the title screen and hack documentation; Super Street Fighter II X is the Japanese title of the original arcade game -- no official SNES port exists"
   }
  ]
 }
