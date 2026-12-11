@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -67,6 +67,16 @@
    "date": "2026-12-11",
    "at": "2026-12-11T19:48:28Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-11",
+   "at": "2026-12-11T19:48:57Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11",
+   "notes": "SHA1 hash of \"Romancing SaGa (J) (V1.0).smc\": D00960176AA980DBD7BFF4062E52B7450B9986DD"
   }
  ]
 }
