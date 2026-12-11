@@ -1,0 +1,51 @@
+{
+ "id": "M100197",
+ "game": "snes/romancing-saga",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "Ooooiwocha"
+  }
+ ],
+ "tools": [],
+ "duration": 120.834,
+ "movie": {
+  "file": "M100197.bk2",
+  "format": "bk2",
+  "sha1": "e51a6ae959320bd1fab78f2484b735cf229ca991",
+  "frames": 7262,
+  "rerecords": null,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11",
+  "files": [
+   {
+    "name": "Romancing SaGa (Japan).sfc",
+    "sha1": "d00960176aa980dbd7bff4062e52b7450b9986dd"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=D0-3-PNL-TI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-07",
+ "submitted": "2026-12-11T15:11:15Z",
+ "submittedBy": "Ooooiwocha",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2288,
+  "url": "https://forum.toolassisted.run/t/2288"
+ }
+}
