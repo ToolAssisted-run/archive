@@ -1,0 +1,76 @@
+{
+ "id": "M100199",
+ "game": "dos/syndicate",
+ "category": {
+  "goal": "100"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 3359.0,
+ "movie": {
+  "file": "M100199.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "c5fb7139263d7c9a12e50ae3539992e87bf56d91",
+  "frames": 52752,
+  "rerecords": 157,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: SyndicatFX aec6f026)",
+  "files": [
+   {
+    "name": "disk1.img",
+    "sha1": "c2b5600b01f907e5b8ed7bc9df84aa01dbbc373e"
+   },
+   {
+    "name": "disk2.img",
+    "sha1": "54c3cdf275f5e9b76d39757fdeb64ca9ff85b257"
+   },
+   {
+    "name": "disk3.img",
+    "sha1": "455586694dca3d2d53ccf4e154eb5136cf084f85"
+   },
+   {
+    "name": "disk4.img",
+    "sha1": "452b398e2c4c0149bc0dea8d2e12d41390dd9b14"
+   },
+   {
+    "name": "disk5.img",
+    "sha1": "5520001fc9da03492d0ab5ed09fd058c055dbf4f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/v8OdGlg56FM"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/installation.bk2",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/syndicate_install.xml",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-11",
+ "submitted": "2026-12-11T17:49:38Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2291,
+  "url": "https://forum.toolassisted.run/t/2291"
+ }
+}

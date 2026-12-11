@@ -1,0 +1,9 @@
+<BizHawk-XMLGame System="DOS" Name="syndicate">
+  <LoadAssets>
+    <Asset FileName="./disk1.img" />
+    <Asset FileName="./disk2.img" />
+    <Asset FileName="./disk3.img" />
+    <Asset FileName="./disk4.img" />
+    <Asset FileName="./disk5.img" />
+  </LoadAssets>
+</BizHawk-XMLGame>
