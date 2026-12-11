@@ -429,5 +429,11 @@
   "fps": 60.0,
   "createdBy": "ItsUnknownBR",
   "createdAt": "2026-12-11"
+ },
+ "naomi-arcade": {
+  "name": "NAOMI Arcade",
+  "fps": 60.0,
+  "createdBy": "ItsUnknownBR",
+  "createdAt": "2026-12-11"
  }
 }
