@@ -423,5 +423,11 @@
   "fps": 60.0,
   "createdBy": "cinderbr",
   "createdAt": "2026-11-21"
+ },
+ "sega-naomi": {
+  "name": "SEGA NAOMI",
+  "fps": 60.0,
+  "createdBy": "ItsUnknownBR",
+  "createdAt": "2026-12-11"
  }
 }
