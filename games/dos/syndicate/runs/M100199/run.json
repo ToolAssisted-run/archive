@@ -46,7 +46,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -78,6 +78,16 @@
    "user": "Dimon12321",
    "date": "2026-12-11",
    "at": "2026-12-11T18:37:07Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-11",
+   "at": "2026-12-11T20:15:20Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-10, efc71ad9) + SyndicatFX-core (Nightly 2026-12-03, aec6f026)",
+   "notes": "Reproduction steps:\r\n- Find, download, and extract \"Syndicate Plus (1994).zip\" (32.3MB, SHA1: 45BE2F578EB417B1052EBB074B6876FF196C7848)\r\n- Open Chimera with the specified SyndicatFX core\r\n- Config > Firmware > Scan Folder... and select the folder where all the files live that you just extracted. This should put \"SyndicatFX . 438 files . 438 on hand\" at the top\r\n\r\nThen just load the .chimeraproject file and play the movie\r\n\r\nP.S. The five floppy images, installation.bk2 and syndicate_install.xml provided with the submission are not required for this reproduction"
   }
  ]
 }
