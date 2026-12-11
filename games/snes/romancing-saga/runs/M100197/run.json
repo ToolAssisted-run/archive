@@ -36,7 +36,13 @@
  "encodes": [
   {
    "kind": "youtube",
-   "url": "https://www.youtube.com/watch?v=D0-3-PNL-TI"
+   "url": "https://youtu.be/D0-3-PNL-TI"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/JdVB60b0cww",
+   "title": "Commentary",
+   "thumbnail": "alt-ec8df25001a7.jpg"
   }
  ],
  "attachments": [],
