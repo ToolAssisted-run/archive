@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "200-laps",
+     "label": "200 Laps",
+     "rule": "Win the race, playing the actual 200 laps that the real race takes"
+    }
+   ]
+  }
+ ]
+}
