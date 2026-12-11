@@ -28,7 +28,7 @@
   }
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "provisional",
   "console": "none"
  },
@@ -50,6 +50,15 @@
    "user": "CloakTheLurker",
    "date": "2026-08-20",
    "at": "2026-08-20T19:27:44Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-11",
+   "at": "2026-12-11T00:24:01Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "Ubuntu 22.04.5 LTS/libTAS v1.4.6/One Step From Eden 1.8.2"
   }
  ]
 }
