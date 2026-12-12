@@ -1,0 +1,51 @@
+{
+ "id": "M100200",
+ "game": "dos/indianapolis-500",
+ "category": {
+  "goal": "200-laps"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 8065.0,
+ "movie": {
+  "file": "M100200.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "198f12861b8291e21b6b5290c3a609388bfe9e3f",
+  "frames": 564997,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: DOSBox-X 83f4813a)",
+  "files": [
+   {
+    "name": "Disk1.ima",
+    "sha1": "aa21e32da1c091a9302de80f1c4285fc085e353d"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/jiA31mX5fVA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-11",
+ "submitted": "2026-12-12T06:45:39Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2293,
+  "url": "https://forum.toolassisted.run/t/2293"
+ }
+}
