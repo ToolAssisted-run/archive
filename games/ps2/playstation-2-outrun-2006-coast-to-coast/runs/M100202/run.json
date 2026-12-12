@@ -1,0 +1,38 @@
+{
+ "id": "M100202",
+ "game": "ps2/playstation-2-outrun-2006-coast-to-coast",
+ "category": {
+  "goal": "all-flagman-1-challenges-to-aaa-rank"
+ },
+ "authors": [
+  {
+   "user": "ULTX"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 1295.0,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Nightly-2026-12-04 (Core: pcsx2-ffca221204092658ec89c876dc6cc8b79c244f04-x86_64.chimeraCore)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=0YdPv8av1iQ"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-09",
+ "submitted": "2026-12-12T15:43:05Z",
+ "submittedBy": "ULTX",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2297,
+  "url": "https://forum.toolassisted.run/t/2297"
+ }
+}
