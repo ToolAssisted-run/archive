@@ -1,0 +1,51 @@
+{
+ "id": "M100201",
+ "game": "nes/milons-secret-castle",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 316.512,
+ "movie": {
+  "file": "M100201.fm2",
+  "format": "fm2",
+  "sha1": "d6cba6e89001a61bbb4ac90ade8cbb1ba85d70e6",
+  "frames": 19022,
+  "rerecords": 10666,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.0",
+  "files": [
+   {
+    "name": "Meikyuu Kumikyoku (J).nes",
+    "sha1": "d85d129183593471a6ffa1c3b709f022c687f5fe"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/RWcnp2Ma4lk"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-11",
+ "submitted": "2026-12-12T15:25:34Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2295,
+  "url": "https://forum.toolassisted.run/t/2295"
+ }
+}
