@@ -8,6 +8,11 @@
      "key": "fastest-completion",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "all-flagman-1-challenges-to-aaa-rank",
+     "label": "All Flagman 1 challenges to AAA rank",
+     "rule": "To complete all Flagman 1 challenges to max rank"
     }
    ]
   }
