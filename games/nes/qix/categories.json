@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "level-10",
+     "label": "Level 10",
+     "rule": "Complete Level 10"
+    }
+   ]
+  }
+ ]
+}
