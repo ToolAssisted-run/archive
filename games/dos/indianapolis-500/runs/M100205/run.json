@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -78,6 +78,16 @@
    "at": "2026-12-13T10:48:39Z",
    "expert": true,
    "notes": "The main video doesn't tell if all cars have crashed. A lot of crashes happened off-screen. The \"Kill Cam\" one provides a better overview."
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T21:43:05Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-10, efc71ad9) + DOSBox-X (Nightly 2026-12-13, 8d0134d2)",
+   "notes": "SHA1 hashes:\r\n- disk1.ima: AA21E32DA1C091A9302DE80F1C4285FC085E353D [originally disk1.img from 003185_indianapolis_500.7z (SHA1 4E9071C4DA9D016F25217AD86B1A5E87F05AA411) -- can just be renamed from img to ima]\r\n- MT32_CONTROL.ROM: B083518FFFB7F66B03C23B7EB4F868E62DC5A987\r\n- MT32_PCM.ROM: F6B1EEBC4B2D200EC6D3D21D51325D5B48C60252"
   }
  ]
 }
