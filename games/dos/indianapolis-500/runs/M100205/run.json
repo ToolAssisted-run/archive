@@ -1,0 +1,66 @@
+{
+ "id": "M100205",
+ "game": "dos/indianapolis-500",
+ "category": {
+  "goal": "kill-all-opponents"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 74.0,
+ "movie": {
+  "file": "M100205.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "aff014a0257917ed01df101026b3cff8e22b70d8",
+  "frames": 4836,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence"
+ ],
+ "contract": {
+  "emulator": "Chimera (Core: DOSBox-X 83f4813a)",
+  "files": [
+   {
+    "name": "Disk1.ima",
+    "sha1": "aa21e32da1c091a9302de80f1c4285fc085e353d"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/wcNOqJD4LTk"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/HXJrk-QGCJY",
+   "title": "Kill Cam",
+   "description": "Director's cut of all crashes",
+   "thumbnail": "alt-77bfbb152cff.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/notes.md",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-13",
+ "submitted": "2026-12-13T08:03:26Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2301,
+  "url": "https://forum.toolassisted.run/t/2301"
+ }
+}
