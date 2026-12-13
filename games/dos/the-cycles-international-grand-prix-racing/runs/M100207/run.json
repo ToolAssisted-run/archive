@@ -1,0 +1,60 @@
+{
+ "id": "M100207",
+ "game": "dos/the-cycles-international-grand-prix-racing",
+ "category": {
+  "goal": "all-races"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 2737.0,
+ "movie": {
+  "file": "M100207.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "68849c9c3522caf6bd794a4ebad5f01c24a3dc1f",
+  "frames": 191166,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: DOSBox-X b0ff679f)",
+  "files": [
+   {
+    "name": "cycles.img",
+    "sha1": "632e6ecc9db5760e174553b4bb4c32fd9e441125"
+   },
+   {
+    "name": "cycles.conf",
+    "sha1": "ebf3bd13c8188a114c8a34288febd19033c66179"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=JoUrOOJIP1E"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/the-cycles-all-races-notes.md",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-13",
+ "submitted": "2026-12-13T13:40:00Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2304,
+  "url": "https://forum.toolassisted.run/t/2304"
+ }
+}
