@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -47,5 +47,15 @@
  "forum": {
   "topicId": 2298,
   "url": "https://forum.toolassisted.run/t/2298"
- }
+ },
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T18:56:59Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11",
+   "notes": "SHA1 hash of \"Super.Mario.World.1.smc\": 553CF42F35ACF63028A369608742BB5B913C103F"
+  }
+ ]
 }
