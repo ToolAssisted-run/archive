@@ -1,0 +1,54 @@
+{
+ "id": "M100206",
+ "game": "nes/swords-and-serpents",
+ "category": {
+  "goal": "password"
+ },
+ "authors": [
+  {
+   "user": "CoolHandMike"
+  }
+ ],
+ "tools": [],
+ "duration": 103.213,
+ "movie": {
+  "file": "M100206.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "a4a61b136f51657da2311bf483cef7e632f16b0c",
+  "frames": 6203,
+  "rerecords": 18681,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chimera 2026-12-10 (Core: Mesen)",
+  "files": [
+   {
+    "name": "Swords and Serpents (U) [!].nes",
+    "sha1": "cd7c6fe5a198412cb1b9762778c28ddb63c1ef3b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=azF08yRqthE"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-13",
+ "submitted": "2026-12-13T09:34:29Z",
+ "submittedBy": "CoolHandMike",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2302,
+  "url": "https://forum.toolassisted.run/t/2302"
+ }
+}
