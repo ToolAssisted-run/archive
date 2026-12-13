@@ -13623,6 +13623,17 @@
    "date": "2026-12-13",
    "at": "2026-12-13T07:54:59Z",
    "reason": "new category"
+  },
+  {
+   "kind": "game",
+   "key": "ps2/playstation-2-outrun-2006-coast-to-coast",
+   "field": "title",
+   "from": "PlayStation 2 \u00b7 Outrun 2006: Coast to Coast",
+   "to": "Outrun 2006: Coast to Coast",
+   "by": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T07:59:35Z",
+   "reason": "adjusted name (removed platform from it)"
   }
  ]
 }
