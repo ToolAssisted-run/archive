@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "all-races",
+     "label": "all races",
+     "rule": "Win all races, hardest difficulty, 1 lap"
+    }
+   ]
+  }
+ ]
+}
