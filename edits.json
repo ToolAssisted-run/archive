@@ -13689,6 +13689,17 @@
    "date": "2026-12-13",
    "at": "2026-12-13T11:15:51Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "ps2/outrun-2006-coast-to-coast:fastest-completion",
+   "field": "removed",
+   "from": "fastest completion",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T18:54:29Z",
+   "reason": "empty..."
   }
  ]
 }
