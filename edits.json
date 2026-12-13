@@ -13645,6 +13645,17 @@
    "date": "2026-12-13",
    "at": "2026-12-13T07:59:36Z",
    "reason": "adjusted name (removed platform from it)"
+  },
+  {
+   "kind": "run",
+   "key": "M100203",
+   "field": "goalDescription",
+   "from": "Arbitrary Code Execution",
+   "to": "Arbitrary Code Execution (write a full operating system)",
+   "by": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T08:01:12Z",
+   "reason": "clarified goal"
   }
  ]
 }
