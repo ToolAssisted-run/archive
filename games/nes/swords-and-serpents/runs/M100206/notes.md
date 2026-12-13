@@ -19,13 +19,13 @@ This run beats Swords and Serpents (NES) in [6203]{.frames fps=60.0988} frames, 
 
 These are the codes typed, in the order the movie enters them, 41 letters in all.
 
-| Code | Letters | Contents |
-| --- | --- | --- |
-| IAGO `QMMNXPZBTW` | 10 | Thief with SHIELD, HALBERD and HELMET (equipped). The thief class and these items are the teleport |
-| MASK `Z443IB` | 6 | Thief, no items |
-| AJAX `U334IB` | 6 | Thief, no items |
-| ERIN `AFFEARG?` | 8 | Thief, SILVER SWORD equipped |
-| Game code `RF9??2JPWAS` | 11 | Start point 3. Its first three letters aim square (1,7) at IAGO's record |
+| Password for | Code | Letters | Contents |
+| --- | --- | --- | --- |
+| IAGO | `QMMNXPZBTW` | 10 | Thief with SHIELD, HALBERD and HELMET (equipped). The thief class and these items are the teleport. |
+| MASK | `Z443IB` | 6 | Thief, no items. |
+| AJAX | `U334IB` | 6 | Thief, no items. |
+| ERIN | `AFFEARG?` | 8 | Thief, SILVER SWORD equipped. |
+| The game | `RF9??2JPWAS` | 11 | Start point 3. Its first three letters aim square (1,7) at IAGO's record. |
 
 ## What Happens, in Plain Language
 
