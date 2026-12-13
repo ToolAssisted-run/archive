@@ -13612,6 +13612,17 @@
    "date": "2026-12-12",
    "at": "2026-12-12T15:40:37Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "dos/indianapolis-500:kill-all-opponents",
+   "field": "added",
+   "from": "",
+   "to": "Kill all opponents",
+   "by": "eien86",
+   "date": "2026-12-13",
+   "at": "2026-12-13T07:54:59Z",
+   "reason": "new category"
   }
  ]
 }

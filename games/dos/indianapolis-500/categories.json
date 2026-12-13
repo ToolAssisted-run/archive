@@ -8,6 +8,11 @@
      "key": "200-laps",
      "label": "200 Laps",
      "rule": "Win the race, playing the actual 200 laps that the real race takes"
+    },
+    {
+     "key": "kill-all-opponents",
+     "label": "Kill all opponents",
+     "rule": "Have all opponents crash as soon as possible"
     }
    ]
   }
