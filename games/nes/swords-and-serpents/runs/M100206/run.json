@@ -42,7 +42,12 @@
    "url": "https://www.youtube.com/watch?v=azF08yRqthE"
   }
  ],
- "attachments": [],
+ "attachments": [
+  {
+   "file": "attachments/sscodes.py",
+   "role": "supplementary"
+  }
+ ],
  "completed": "2026-12-13",
  "submitted": "2026-12-13T09:34:29Z",
  "submittedBy": "CoolHandMike",
