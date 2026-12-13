@@ -110,7 +110,7 @@ ATTACH_MAX_TOTAL = 512 * 1024
 SHOT_MAX_EACH = 512 * 1024
 SHOT_MAX_TOTAL = 8 * 1024 * 1024
 THUMB_MAX = 256 * 1024
-# alternate encodes beside a run's main one: few, with short plain-text labels
+# alternate encodes beside a run's verification encode: few, with short plain-text labels
 ENCODE_ALT_MAX = 5
 ENCODE_TITLE_MAX = 60
 ENCODE_DESC_MAX = 300
@@ -481,13 +481,17 @@ def check_run(rdir, gdir, cats, valid_opts):
                 err(f'{rdir}: thumbnail {thumb!r} is not a real '
                     f'{tp.suffix.lower()} image')
 
-    # The first encode is the main one: its thumbnail is the run's, above,
-    # and it is the one a verifier judges. Any after it is an alternate,
-    # which may carry a title and a description for the run page's
-    # selector and the thumbnail shown there: a file of this run's own,
-    # a real image of modest size, like the run's.
+    # The first encode is the verification encode: its thumbnail is the
+    # run's, above, and it is the one a verifier judges. Any after it is an
+    # alternate, which may carry a title and a description for the run
+    # page's selector and the thumbnail shown there: a file of this run's
+    # own, a real image of modest size, like the run's. One alternate at
+    # most may be marked main: the run page opens on it and its thumbnail
+    # stands for the run, so it has one (until the run's content is
+    # removed); with none marked, the verification encode is the main one.
     alt_thumbs = set()
     encodes = r.get('encodes') or []
+    mains = 0
     for n, enc in enumerate(encodes if isinstance(encodes, list) else []):
         if not isinstance(enc, dict):
             continue
@@ -495,10 +499,20 @@ def check_run(rdir, gdir, cats, valid_opts):
             if field in enc and (not isinstance(enc[field], str) or not enc[field].strip()
                                  or len(enc[field]) > cap):
                 err(f'{rdir}: an encode\'s {field} is plain text of 1 to {cap} characters')
-        if n == 0 and any(k in enc for k in ('title', 'description', 'thumbnail')):
-            err(f'{rdir}: the first encode is the main one: it carries no title, '
-                f'description or thumbnail of its own (the run\'s are its)')
+        if n == 0 and any(k in enc for k in ('title', 'description', 'thumbnail', 'main')):
+            err(f'{rdir}: the first encode is the verification encode: it carries no '
+                f'title, description, thumbnail or main mark of its own (the run\'s '
+                f'thumbnail is its, and it is the main one unless an alternate is)')
             continue
+        if 'main' in enc:
+            if enc['main'] is not True:
+                err(f'{rdir}: an alternate encode\'s main mark is true or absent, '
+                    f'not {enc["main"]!r}')
+            else:
+                mains += 1
+                if not gone and not enc.get('thumbnail'):
+                    err(f'{rdir}: the alternate encode marked main has no thumbnail, '
+                        f'and its thumbnail stands for the run')
         at = enc.get('thumbnail')
         if at is None:
             continue
@@ -525,6 +539,8 @@ def check_run(rdir, gdir, cats, valid_opts):
     if len(encodes) - 1 > ENCODE_ALT_MAX and any(
             isinstance(e, dict) and e.get('title') for e in encodes[1:]):
         err(f'{rdir}: a run takes {ENCODE_ALT_MAX} alternate encodes at most')
+    if mains > 1:
+        err(f'{rdir}: one alternate encode at most is marked main, not {mains}')
 
     declared = {a['file'] for a in r.get('attachments', [])}
     rom_sha1 = ((r.get('contract') or {}).get('rom') or {}).get('sha1', '').lower()

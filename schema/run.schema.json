@@ -271,10 +271,13 @@
      "thumbnail": {
       "type": "string",
       "pattern": "^alt-[0-9a-f]{12}\\.(png|jpg|jpeg|webp)$"
+     },
+     "main": {
+      "const": true
      }
     }
    },
-   "description": "The first is the main encode: the run's thumbnail is its, and it is the one verified. Any after it is an alternate, which may carry a title, a description and the thumbnail the run page's selector shows for it."
+   "description": "The first is the verification encode: the run's thumbnail is its, and it is the one verified. Any after it is an alternate, which may carry a title, a description and the thumbnail the run page's selector shows for it. One alternate at most may be marked main: the run page opens on it and its thumbnail stands for the run; with none marked, the verification encode is the main one."
   },
   "forum": {
    "type": "object",
