@@ -46,7 +46,8 @@
    "url": "https://youtu.be/HXJrk-QGCJY",
    "title": "Kill Cam",
    "description": "Director's cut of all crashes",
-   "thumbnail": "alt-77bfbb152cff.jpg"
+   "thumbnail": "alt-77bfbb152cff.jpg",
+   "main": true
   }
  ],
  "attachments": [
