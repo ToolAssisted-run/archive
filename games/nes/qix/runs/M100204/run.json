@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-13",
    "at": "2026-12-13T19:00:23Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T19:00:41Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.0",
+   "notes": "SHA1 hash of \"QIX (USA).nes\": 924E3D57DBB145F366B062FAA27C27824F792E8A"
   }
  ]
 }
