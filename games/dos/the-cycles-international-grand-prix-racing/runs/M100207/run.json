@@ -34,7 +34,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -70,6 +70,16 @@
    "date": "2026-12-13",
    "at": "2026-12-13T22:08:04Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T22:08:05Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-07, e37cb847) + DOSBox-X (Nightly 2026-11-28, b0ff679f)",
+   "notes": "1. Recreating cycles.conf:\r\n\r\nCreate a plain text file with the following content:\r\n\r\n[autoexec]\r\nA:\r\nLOADFIX GPEGA\r\n\r\n\r\n(including a final newline!). Save it as cycles.conf (SHA1: EBF3BD13C8188A114C8A34288FEBD19033C66179)\r\n\r\n2. Recreating cycles.img:\r\n\r\n- Obtain and extract the game archive \"Cycles The - International Grand Prix Racing (1989).zip\" (SHA1: FA68035506CBDC3C32EB870FC8864E5A492C2034)\r\n- Delete GPCGA.EXE, GPEGA.EXE, and GPTDY.EXE\r\n- Rename GPCGA.EX_, GPEGA.EX_, and GPTDY.EX_ to  GPCGA.EXE, GPEGA.EXE, and GPTDY.EXE, respectively\r\n- Use Chimera's Reproducible Media Maker to package the folder with the game files into cycles.img, using the Floppy disk, FAT12 (.img) format\r\n\r\nFor me, cycles.img had SHA1 6609C402E545F79261185C578FB909D773A218D8; to verify that you have the correct version of the game, the SHA1 hash of GPEGA.EXE AFTER renaming should be 38FF7321D840FD12970F715100C53E2FCC36C190"
   }
  ]
 }
