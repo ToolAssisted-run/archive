@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -72,6 +72,16 @@
    "date": "2026-12-13",
    "at": "2026-12-13T18:53:21Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-13",
+   "at": "2026-12-13T18:53:43Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.0",
+   "notes": "SHA1 hash of \"Meikyuu Kumikyoku (J) [f1][o1].nes\": C4CC8280DC458AD0D486A152656CDF752624E786"
   }
  ]
 }
