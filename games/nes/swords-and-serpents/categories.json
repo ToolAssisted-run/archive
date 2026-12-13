@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "password",
+     "label": "password",
+     "rule": "This category uses passwords to try and get to the ending as quickly as possible."
+    }
+   ]
+  }
+ ]
+}
