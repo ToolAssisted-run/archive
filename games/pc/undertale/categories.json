@@ -1,0 +1,20 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "genocide-ending-minimum-confirms",
+     "label": "Genocide ending, minimum confirms",
+     "rule": "Imported as \"Genocide ending, minimum confirms\" from the source it was published at; rules to be formalized by the game's experts."
+    },
+    {
+     "key": "opposite-endings-playaround",
+     "label": "opposite endings, playaround",
+     "rule": "Imported as \"opposite endings, playaround\" from the source it was published at; rules to be formalized by the game's experts."
+    }
+   ]
+  }
+ ]
+}

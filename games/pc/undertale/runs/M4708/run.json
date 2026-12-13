@@ -1,0 +1,52 @@
+{
+ "id": "M4708",
+ "game": "pc/undertale",
+ "category": {
+  "goal": "genocide-ending-minimum-confirms"
+ },
+ "authors": [
+  {
+   "user": "duuuuude5"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M4708.ltm",
+  "format": "ltm",
+  "frames": 148512,
+  "fps": 30.002721239119342,
+  "rerecords": 22828,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "libTAS v1.4.1a",
+  "files": [
+   {
+    "name": "data.win (v1.0.0)",
+    "sha1": "0a6586b621a1e7535e8391326145b89d01e9dda1"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/4708M",
+  "importedBy": "duuuuude5",
+  "importedAt": "2026-12-13"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=c2VI1sZd5Zg"
+  }
+ ],
+ "submitted": "2022-06-11T19:46:21.170829",
+ "attachments": [],
+ "forum": {
+  "topicId": 2306,
+  "url": "https://forum.toolassisted.run/t/2306"
+ }
+}

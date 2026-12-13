@@ -1,0 +1,52 @@
+{
+ "id": "M6060",
+ "game": "pc/undertale",
+ "category": {
+  "goal": "opposite-endings-playaround"
+ },
+ "authors": [
+  {
+   "user": "duuuuude5"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M6060.ltm",
+  "format": "ltm",
+  "frames": 437596,
+  "fps": 30.00198826697809,
+  "rerecords": 312485,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "libTAS 1.4.2",
+  "files": [
+   {
+    "name": "UNDERTALE",
+    "sha1": "0a6586b621a1e7535e8391326145b89d01e9dda1"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/6060M",
+  "importedBy": "duuuuude5",
+  "importedAt": "2026-12-13"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=Y0f0L1co50w"
+  }
+ ],
+ "submitted": "2024-07-25T08:11:19.88133",
+ "attachments": [],
+ "forum": {
+  "topicId": 2307,
+  "url": "https://forum.toolassisted.run/t/2307"
+ }
+}
