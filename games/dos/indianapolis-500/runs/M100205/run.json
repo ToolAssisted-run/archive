@@ -34,7 +34,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -68,6 +68,15 @@
    "user": "Dimon12321",
    "date": "2026-12-13",
    "at": "2026-12-13T10:44:36Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-13",
+   "at": "2026-12-13T10:48:39Z",
+   "expert": true,
+   "notes": "The main video doesn't tell if all cars have crashed. A lot of crashes happened off-screen. The \"Kill Cam\" one provides a better overview."
   }
  ]
 }
