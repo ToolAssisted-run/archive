@@ -1,0 +1,71 @@
+{
+ "id": "M100208",
+ "game": "dos/airborne-ranger",
+ "category": {
+  "goal": "all-missions"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 2410.33,
+ "movie": {
+  "file": "M100208.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "82f0d3c74e8522dd6550237a365b4f9478a17600",
+  "frames": 168931,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence"
+ ],
+ "contract": {
+  "emulator": "Chimera (Core: DOSBox-X 8d0134d2)",
+  "files": [
+   {
+    "name": "airborne.hdd",
+    "sha1": "c8037ce35efb98a68402c2c690f6354082247c63"
+   },
+   {
+    "name": "keydisk.img",
+    "sha1": "7dd46f6a34707b5729408ab923387492a4d57220"
+   },
+   {
+    "name": "airborne.conf",
+    "sha1": "e4e4a1bafce1b8eb8ba6e27cc6e668d6674ddef8"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/maTIVIZNPMQ"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/airborne.conf",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/airborne-ranger-career-1870-notes.md",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-15",
+ "submitted": "2026-12-15T18:11:24Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2309,
+  "url": "https://forum.toolassisted.run/t/2309"
+ }
+}
