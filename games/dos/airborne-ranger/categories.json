@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "all-missions",
+     "label": "all missions",
+     "rule": "Complete all missions as veteran ranger"
+    }
+   ]
+  }
+ ]
+}
