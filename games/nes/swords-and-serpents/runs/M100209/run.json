@@ -1,0 +1,59 @@
+{
+ "id": "M100209",
+ "game": "nes/swords-and-serpents",
+ "category": {
+  "goal": "wrong-warp"
+ },
+ "authors": [
+  {
+   "user": "CoolHandMike"
+  }
+ ],
+ "tools": [],
+ "duration": 394.284,
+ "movie": {
+  "file": "M100209.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "4359d3d776ec9fb4a5554c47bb73c659aa1e6345",
+  "frames": 23696,
+  "rerecords": 801210,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chimera Nightly-2026-12-12 (Core: Mesen db02af66)",
+  "files": [
+   {
+    "name": "Swords and Serpents (U) [!].nes",
+    "sha1": "cd7c6fe5a198412cb1b9762778c28ddb63c1ef3b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=XBh_k65-DO4"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/Swords_and_Serpents__U______wrong_warp_clear_23696_extended.chimeraProject",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-15",
+ "submitted": "2026-12-15T21:06:06Z",
+ "submittedBy": "CoolHandMike",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2310,
+  "url": "https://forum.toolassisted.run/t/2310"
+ }
+}
