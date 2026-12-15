@@ -13700,6 +13700,17 @@
    "date": "2026-12-13",
    "at": "2026-12-13T18:54:29Z",
    "reason": "empty..."
+  },
+  {
+   "kind": "category",
+   "key": "nes/swords-and-serpents:wrong-warp",
+   "field": "added",
+   "from": "",
+   "to": "Wrong Warp",
+   "by": "CoolHandMike",
+   "date": "2026-12-15",
+   "at": "2026-12-15T18:33:53Z",
+   "reason": "Created it."
   }
  ]
 }

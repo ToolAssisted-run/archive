@@ -8,6 +8,11 @@
      "key": "password",
      "label": "password",
      "rule": "This category uses passwords to try and get to the ending as quickly as possible."
+    },
+    {
+     "key": "wrong-warp",
+     "label": "Wrong Warp",
+     "rule": "Time ends when the final A is pressed before the congrats screen.\r\n\r\nThis is a glitched run that goes to a floor with a teleport area that interacts strangely when the party has the magic spell Flight on and when the Flight step counter reaches a certain number it activates a fight with a flag that matches that of the final boss fight.  When the boss is defeated the game is completed."
     }
    ]
   }
