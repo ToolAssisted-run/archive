@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -75,6 +75,12 @@
     "cause": "edit",
     "reason": "the scoring changed after this verification"
    }
+  },
+  {
+   "user": "toca",
+   "date": "2026-12-16",
+   "at": "2026-12-16T16:48:14Z",
+   "expert": true
   }
  ],
  "reproductions": [
