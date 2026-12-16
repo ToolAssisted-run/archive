@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -69,6 +69,16 @@
    "date": "2026-12-16",
    "at": "2026-12-16T16:53:11Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-16",
+   "at": "2026-12-16T16:53:12Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-12, 414da0c9) + Mesen (Nightly 2026-12-11, db02af66)",
+   "notes": "SHA1 hash of \"Swords and Serpents (USA).nes\": CD7C6FE5A198412CB1B9762778C28DDB63C1EF3B"
   }
  ]
 }
