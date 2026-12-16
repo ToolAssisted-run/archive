@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -98,6 +98,14 @@
     "cause": "edit",
     "reason": "the movie file changed after this reproduction"
    }
+  },
+  {
+   "user": "toca",
+   "date": "2026-12-16",
+   "at": "2026-12-16T16:49:01Z",
+   "screenshot": "reproductions/2-toca.jpg",
+   "emulator": "BizHawk 2.11",
+   "notes": "SHA1 hash of \"Romancing SaGa (J) (V1.0).smc\": D00960176AA980DBD7BFF4062E52B7450B9986DD"
   }
  ]
 }
