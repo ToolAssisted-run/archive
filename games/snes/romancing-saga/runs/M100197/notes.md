@@ -10,12 +10,13 @@ This run exploits the Ladybug glitch (レイディバグ) to reach the ending wi
 - Optimized menu operations and dialogue inputs.
 - Improved event timing and glitch execution.
 - Extensive input optimization through AI-assisted research and automated testing.
+- ACE  (2026-12-16)
 
 ## Run information
 
 - Emulator: BizHawk 2.11
-- Total frames: 7,262
-- Completion time: 2:00.834
+- Total frames: 7,262 -> 7,238 (2026-12-16)
+- Completion time: 2:00.834 -> 2:00.435 (2026-12-16)
 
 ## Acknowledgements
 
