@@ -34,7 +34,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -61,6 +61,14 @@
    "user": "Arc",
    "date": "2026-12-16",
    "at": "2026-12-16T01:48:11Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-16",
+   "at": "2026-12-16T16:53:11Z",
+   "expert": true
   }
  ]
 }
