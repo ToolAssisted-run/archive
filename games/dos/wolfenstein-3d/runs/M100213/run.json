@@ -1,0 +1,48 @@
+{
+ "id": "M100213",
+ "game": "dos/wolfenstein-3d",
+ "category": {
+  "goal": "episode-1-escape-from-wolfenstein"
+ },
+ "authors": [
+  {
+   "user": "cdxy_tas"
+  },
+  {
+   "user": "dwangoAC"
+  },
+  {
+   "user": "slamo"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 161.39,
+ "thumbnail": "thumb.png",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "JPC-RR 11.8-rc2 (DOS, power-on)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "archive",
+   "url": "https://archive.org/details/cdxy-tas-wolf3d-dos-episode1-161390"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-17",
+ "submitted": "2026-12-17T10:54:17Z",
+ "submittedBy": "cdxy_tas",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2316,
+  "url": "https://forum.toolassisted.run/t/2316"
+ }
+}
