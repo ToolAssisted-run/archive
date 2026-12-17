@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "fastest-completion",
+     "label": "Fastest completion",
+     "rule": "Complete the first episode from power-on, reaching the ending. Time from power-on to the last input needed to complete the game. No progress carried in from a save."
+    }
+   ]
+  }
+ ]
+}
