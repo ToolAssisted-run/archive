@@ -39,7 +39,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -70,6 +70,15 @@
    "date": "2026-12-17",
    "at": "2026-12-17T06:23:35Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "CoolHandMike",
+   "date": "2026-12-17",
+   "at": "2026-12-17T06:24:03Z",
+   "screenshot": "reproductions/1-CoolHandMike.png",
+   "emulator": "FCEUX 2.8.1"
   }
  ]
 }
