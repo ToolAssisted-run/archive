@@ -1,0 +1,23 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "e1m6-the-door-to-chthon-easy-run",
+     "label": "E1M6: The Door to Chthon (Easy Run)",
+     "rule": "Complete E1M6 on Easy with a fresh single-player start and default loadout. No items or weapons carried from another level. Rank by in-game time at the first intermission, to the nearest millisecond.",
+     "metrics": [
+      {
+       "key": "in-game-time",
+       "label": "In-game time",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
