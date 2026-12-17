@@ -1,0 +1,44 @@
+{
+ "id": "M100214",
+ "game": "pc/quake",
+ "category": {
+  "goal": "e1m6-the-door-to-chthon-easy-run"
+ },
+ "authors": [
+  {
+   "user": "cdxy_tas"
+  }
+ ],
+ "tools": [],
+ "metrics": {
+  "in-game-time": 8.675
+ },
+ "videoOnly": true,
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "TASQuake a363dc93f8fa (macOS arm64 build, Quake 1.06 shareware data)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "archive",
+   "url": "https://archive.org/details/cdxy-tas-quake-e1m6-easy-8675"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-17",
+ "submitted": "2026-12-17T10:57:04Z",
+ "submittedBy": "cdxy_tas",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2318,
+  "url": "https://forum.toolassisted.run/t/2318"
+ }
+}
