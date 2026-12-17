@@ -1,0 +1,45 @@
+{
+ "id": "M100212",
+ "game": "dos/commander-keen-1-marooned-on-mars",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "cdxy_tas"
+  },
+  {
+   "user": "turska"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 220.64,
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "JPC-RR 11.8-rc2 (DOS, power-on, PC speaker)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "archive",
+   "url": "https://archive.org/details/cdxy-tas-keen1-dos-220640394"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-17",
+ "submitted": "2026-12-17T10:48:57Z",
+ "submittedBy": "cdxy_tas",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2314,
+  "url": "https://forum.toolassisted.run/t/2314"
+ }
+}
