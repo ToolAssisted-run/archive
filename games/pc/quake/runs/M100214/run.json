@@ -24,7 +24,7 @@
  },
  "status": {
   "reproduced": "not-applicable",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -46,6 +46,14 @@
    "user": "Dimon12321",
    "date": "2026-12-17",
    "at": "2026-12-17T11:15:52Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Arc",
+   "date": "2026-12-17",
+   "at": "2026-12-17T15:16:14Z",
+   "notes": "It is E1M6"
   }
  ]
 }
