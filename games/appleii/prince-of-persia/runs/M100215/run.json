@@ -1,0 +1,65 @@
+{
+ "id": "M100215",
+ "game": "appleii/prince-of-persia",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 617.46,
+ "movie": {
+  "file": "M100215.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "bbe2bd29b0af7da707c51db4773896b4544499df",
+  "frames": 64943,
+  "rerecords": 0,
+  "start": "power-on",
+  "fps": 59.92275101355053
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: AppleWin d9a829e9)",
+  "files": [
+   {
+    "name": "pop-disk1.dsk",
+    "sha1": "6ea6422fe7942405f192218e902052da5faab0b5"
+   },
+   {
+    "name": "pop-disk2.dsk",
+    "sha1": "bd500ea980b674c281b5fe90517bc4d80f8f252e"
+   },
+   {
+    "name": "pop-disk3.dsk",
+    "sha1": "f4393b86a1dbc4b967df1de590efac5a533029ee"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/0Lbizfkd7SE"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/notes.md",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-17",
+ "submitted": "2026-12-17T17:38:24Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2320,
+  "url": "https://forum.toolassisted.run/t/2320"
+ }
+}
