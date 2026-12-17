@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "episode-1-escape-from-wolfenstein",
+     "label": "Episode 1: Escape from Wolfenstein",
+     "rule": "Complete Episode 1 from power-on through the exit on floor 9. Time from power-on to the last input needed to finish. No progress carried in from a save."
+    }
+   ]
+  }
+ ]
+}
