@@ -260,3 +260,8 @@ These three bytes are 0 in the normal game. A Game Genie code or a ROM patch tha
 | `$C037` | `$3C047` | Infinite lives |
 | `$C038` | `$3C048` | Free shopping |
 | `$C036` | `$3C046` | Changes which screen comes next after one of the game's screens. What it's for is not known |
+
+## Credits
+
+- LackAttack's RTA speedrun : https://www.youtube.com/watch?v=eLcIMOdjBbI
+- https://gamefaqs.gamespot.com/nes/587136-big-nose-the-caveman/faqs/66824
