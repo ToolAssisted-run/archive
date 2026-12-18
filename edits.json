@@ -13788,6 +13788,61 @@
    "date": "2026-12-16",
    "at": "2026-12-16T15:29:39Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100208",
+   "field": "notes",
+   "from": "(previous value in git history)",
+   "to": "(see the run)",
+   "by": "eien86",
+   "date": "2026-12-18",
+   "at": "2026-12-18T05:53:42Z",
+   "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100208",
+   "field": "emulator",
+   "from": "Chimera (Core: DOSBox-X 8d0134d2)",
+   "to": "Chimera (Core: DOSBox-X 17d5b9c2)",
+   "by": "eien86",
+   "date": "2026-12-18",
+   "at": "2026-12-18T05:53:42Z",
+   "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100208",
+   "field": "files",
+   "from": "airborne.hdd c8037ce35efb98a68402c2c690f6354082247c63; keydisk.img 7dd46f6a34707b5729408ab923387492a4d57220; airborne.conf e4e4a1bafce1b8eb8ba6e27cc6e668d6674ddef8",
+   "to": "disk1.img a27d14aa86005ed22cb0207214fdbb8b0afcfb5e; keydisk.img e9ace0f6ad83767fd1158be4d1fddb9b17f621ee",
+   "by": "eien86",
+   "date": "2026-12-18",
+   "at": "2026-12-18T05:53:42Z",
+   "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100208",
+   "field": "movie",
+   "from": "M100208.chimeraproject (sha1 82f0d3c74e85)",
+   "to": "",
+   "by": "eien86",
+   "date": "2026-12-18",
+   "at": "2026-12-18T05:53:42Z",
+   "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100208",
+   "field": "attachments",
+   "from": "airborne.conf, airborne-ranger-career-1870-notes.md",
+   "to": "airborne-ranger-career-1870-notes.md",
+   "by": "eien86",
+   "date": "2026-12-18",
+   "at": "2026-12-18T05:53:42Z",
+   "reason": "The author's own revision."
   }
  ]
 }

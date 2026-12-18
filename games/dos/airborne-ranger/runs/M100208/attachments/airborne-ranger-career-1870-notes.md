@@ -1,35 +1,37 @@
-# Airborne Ranger (DOS) "all missions" in 40:10.33 (168931 frames)
+# Airborne Ranger (DOS) "all missions" in 42:49.83 (180110 frames)
 
 ## The facts
 
-- **Game:** Airborne Ranger (MicroProse, 1988), version 441.01, installed in `C:\AIRBORNE`
-  on a hard-disk image (`airborne.hdd`, SHA1 `c8037ce35efb98a68402c2c690f6354082247c63`), with a key disk in A:
-  (`keydisk.img`, SHA1 `7dd46f6a34707b5729408ab923387492a4d57220`, a 360 KB image made for the purpose: the game's
-  copy check reads it, so the movie needs it).
-- **Emulator:** Chimera's DOSBox-X core (chimera-core-dosbox-x), in its native build `oracle-run` (built
-  2026-12-09), with a `badsector` option added to DOSBox-X (`[dosbox] badsector`, the core's setting `badSector =
-  0:26:0:1:10;0:27:0:1:10`): the key disk's sector 1 on tracks 38 and 39 answers a read with error 10h, which is what
-  the game's key-disk check asks for. The published core (8d0134d2, 2026-12-13, DOSBox-X 2026.12.01) has no such
-  setting yet: played there, the movie stays in sync through the front end (the game's memory equals the oracle's at
-  frame 1330) and stops at "Please insert KEY diskette" (by frame 1380).
-- **Settings:** `cycles = fixed 1870`; the core's defaults otherwise (svga_s3, 486, normal core, 32 MB, Sound Blaster
-  Pro 2, PC speaker); start: `C:`, `cd \AIRBORNE`, `ar.exe` (in the project: Initial Drive C, Chimera's mouse driver
-  off and a one-section .conf).
-  The game is played in MCGA mode with the keyboard.
-- **Frames:** 168931, power-on to the Ranger Assignment screen after the last assessment, at DOSBox-X's 70.086 Hz
-  (mode 13h): 40:10.33.
-- **Movie file:** `airborne-ranger-career-1870.chimeraProject`: the 168931 frames' keys, the two disk images and the
-  .conf by SHA1, the settings above.
+- **Game:** Airborne Ranger (MicroProse, 1988), version 441.01, booted from the original 720 KB floppy
+  (`disk1.img`, SHA1 `a27d14aa86005ed22cb0207214fdbb8b0afcfb5e`). The movie installs the game onto DOSBox-X's
+  built-in empty 21 MB hard disk (`formattedHardDisk = "21mb"`), swaps A: to the key disk (`keydisk.img`, SHA1
+  `e9ace0f6ad83767fd1158be4d1fddb9b17f621ee`, a 360 KB image created with Chimera's Media Maker using
+  `"38:0:3=0606;39:0:3=0606"`), and runs `C:\AR`. No premade hard-disk image or `.conf` file is used.
+- **Emulator:** Chimera's official CI DOSBox-X core (`dosbox-x.chimeraCore` from commit
+  `17d5b9c21dfa557b329857c9396c1862de7db188`, SHA1 `8d89166280fcd2aee74254ee12124a5ef335d452`), which includes
+  the `badSector` sync setting (`chimera-core-dosbox-x#6`), Media Maker floppy creation (`chimera#853`), and the
+  floppy-swap DPB fix (`chimera-core-dosbox-x#7`). With `badSector = "0:26:0:1:10;0:27:0:1:10"`, sector 1 on
+  tracks 38 and 39 answers a read with BIOS error `10h`, passing the game's `1CA4` key-disk check automatically.
+- **Settings:** `cpuCycles = 1870`, `formattedHardDisk = "21mb"`, `chimeraMouseDriver = false`,
+  `badSector = "0:26:0:1:10;0:27:0:1:10"`; the core's defaults otherwise (`svga_s3`, `486`, `normal` core, 32 MB,
+  Sound Blaster Pro 2, PC speaker, `initialDrive = "auto"`). The game is played in MCGA mode with the keyboard.
+- **Frames:** 180110, power-on to the Ranger Assignment screen after the last assessment, at DOSBox-X's 70.086 Hz
+  (mode 13h): 42:49.83.
+- **Movie file:** `airborne-ranger-career-1870.chimeraProject`: the 180110 frames' keys, `disk1.img` and
+  `keydisk.img` (both slot `floppy`) by SHA1, and the settings above (zero premade `.hdd`, zero `.conf`).
 - **No earlier movie** of the game was found on TASVideos.
 - **Goals:** completes all 12 missions in the menu's order; career mode (one Veteran ranger, PFC "eien86", through
-  every mission, promoted after each of missions 1-10); hardest difficulty (Hard); manipulates luck.
+  every mission, promoted after each of missions 1-10 to Lieutenant Colonel, final score 175,500); hardest
+  difficulty (Hard); manipulates luck.
 
 ### What makes it slower than it could be (chosen for watching)
 
+- **Floppy install at power-on.** Copying `A:\*.*` to `C:\` and swapping to `keydisk.img` takes ~128 frames
+  before launching `C:\AR`.
 - **CPU speed.** The game's speed follows the emulated CPU's. 1870 cycles is 10 % above 1700, which is 21 % above the
   8 MHz machine of 1400 cycles; more cycles would be faster.
-- **Holds.** Every assessment, promotion and next briefing screen stays up for at least 141 frames (2 s) before the
-  Enter that leaves it.
+- **Holds.** Every assessment, promotion and briefing screen stays complete for at least 141 frames (2 s) before the
+  Enter that leaves it, and the final Ranger Assignment screen stays up for 145 frames.
 - **Game speed and sound.** The combat runs at the default speed (4) with the sound on: the speed keys and the sound
   key are never pressed.
 - **No soldier fights.** The ranger avoids soldiers and kills only where the route needs it. The exception is mission
@@ -46,35 +48,35 @@
 - **Luck.** The random number generator has one cycle of 496 seeds, and the menus' waiting loops call it many times a
   frame. So the Enter on the supply-pod screen picks the mission's map, and the deploy and map-screen Enters pick the
   combat's seed.
-- **The copy checks** are passed as the game asks: the Fatigue Test is answered, and the key disk is read.
-- **The career.** Missions 2-12 were first played by a Practice Ranger. They were then replayed after the career
-  menus (Veteran, eien86), keeping every mission's combat: the Enters moved until each mission got its seeds back. In
-  missions 11 and 12 the mission clock also had to tick on the same game frames: mission 11 waits 380 frames more than
-  the seeds alone needed, mission 12 one frame.
-- **Checks.** The whole movie, played by the emulator, leaves its memory equal to the reconstruction's at 116 points
-  (0 of 655,360 bytes each): in every mission after the briefing and the supply pods, in the combat, at its end and at
-  each end screen. The run captured for the video matched again at all 116, and its pictures match the
-  reconstruction's at 36 points (pixel for pixel, allowing the emulator's picture, scanned while the frame runs, to
-  trail by a frame or two).
+- **The copy checks** are passed as the game asks: the Fatigue Test is answered, and `keydisk.img` is read.
+- **The career.** Missions 2-12 were first played by a Practice Ranger, then aligned behind the career menus and the
+  floppy install on `17d5b9c`, preserving every mission's exact combat sequence by shifting the menu, supply-pod,
+  deploy, and map-screen Enter timings until each mission received its exact map and combat RNG state.
+- **Checks.** The packaged `.chimeraProject` was verified end-to-end (frames 0-180109) in a clean directory containing
+  only `disk1.img` and `keydisk.img` on the `17d5b9c` CI core (`flags=0`, without `--allow-core-mismatch`) via both
+  `chimera-run --project` and `libchimera`: mission 1 passes the `1CA4` key-disk check (`[DS+0xE2A4]=1`,
+  `[DS+0xE244]=0x12`), all 12 missions finish with `[DS+0xBE4B]=2`, `[DS+0xA2D7]=0`, `[DS+0xA2D3]=1`,
+  `[DS+0xA2C9]=0` and 0 bytes diff across `DS:BE00..C900` against the reconstruction, ranks progress 1-10 to
+  `LTC eien86` (`175500`), and clearing `badSector` fails mission 1's key check (`[DS+0xE2A4]=0`).
 
 ## The missions
 
 | # | Mission | Terrain | Frames | Length | Time | Running | Combat (map Enter to climb end) | After it |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Destroy a Munitions Depot | Desert | 0-13402 | 13403 | 3:11.24 | 3:11.24 | 2767-12645 (9878, 2:20.94) | Corporal |
-| 2 | Steal a Code Book | Temperate | 13403-24821 | 11419 | 2:42.93 | 5:54.16 | 14990-24058 (9068, 2:09.38) | Sergeant, Commendation 1 |
-| 3 | Disable Enemy Aircraft | Arctic | 24822-36570 | 11749 | 2:47.64 | 8:41.80 | 26409-35801 (9392, 2:14.01) | Staff Sergeant, Commendation 2 |
-| 4 | Capture an Enemy Officer | Desert | 36571-47043 | 10473 | 2:29.43 | 11:11.23 | 38053-46266 (8213, 1:57.18) | Platoon Sergeant |
-| 5 | Cut a Pipeline | Temperate | 47044-59545 | 12502 | 2:58.38 | 14:09.61 | 48566-58762 (10196, 2:25.48) | Sergeant Major, Bronze Star |
-| 6 | Knock Out Enemy Radar Array | Arctic | 59546-72295 | 12750 | 3:01.92 | 17:11.53 | 61170-71506 (10336, 2:27.48) | Second Lieutenant, Silver Star |
-| 7 | Disable SAM Site | Desert | 72296-84930 | 12635 | 3:00.28 | 20:11.81 | 73930-84134 (10204, 2:25.59) | First Lieutenant, Distinguished Service Cross |
-| 8 | Liberate a P.O.W. Camp | Temperate | 84931-95609 | 10679 | 2:32.37 | 22:44.18 | 86466-94805 (8339, 1:58.98) | Captain |
-| 9 | Photograph an Experimental Aircraft | Arctic | 95610-107215 | 11606 | 2:45.60 | 25:29.77 | 97185-106404 (9219, 2:11.54) | Major |
-| 10 | Free the Hostages | Desert | 107216-117452 | 10237 | 2:26.06 | 27:55.83 | 108818-116635 (7817, 1:51.53) | Lieutenant Colonel |
-| 11 | Create a Diversion | Temperate | 117453-157815 | 40363 | 9:35.90 | 37:31.74 | 119402-156991 (37589, 8:56.32) | the score (160,900) |
-| 12 | Delayed Sabotage | Arctic | 157816-168930 | 11115 | 2:38.59 | 40:10.33 | 159361-168427 (9066, 2:09.35) | the score (175,500) |
+| 1 | Destroy a Munitions Depot | Desert | 0-14469 | 14470 | 3:26.46 | 3:26.46 | 4591-14469 (9878, 2:20.94) | Corporal |
+| 2 | Steal a Code Book | Temperate | 14470-26146 | 11677 | 2:46.61 | 6:13.07 | 17078-26146 (9068, 2:09.38) | Sergeant, Commendation 1 |
+| 3 | Disable Enemy Aircraft | Arctic | 26147-38034 | 11888 | 2:49.62 | 9:02.69 | 28642-38034 (9392, 2:14.01) | Staff Sergeant, Commendation 2 |
+| 4 | Capture an Enemy Officer | Desert | 38035-49159 | 11125 | 2:38.73 | 11:41.42 | 40946-49159 (8213, 1:57.18) | Platoon Sergeant |
+| 5 | Cut a Pipeline | Temperate | 49160-62486 | 13327 | 3:10.15 | 14:51.57 | 52290-62486 (10196, 2:25.48) | Sergeant Major, Bronze Star |
+| 6 | Knock Out Enemy Radar Array | Arctic | 62487-75585 | 13099 | 3:06.90 | 17:58.47 | 65249-75585 (10336, 2:27.48) | Second Lieutenant, Silver Star |
+| 7 | Disable SAM Site | Desert | 75586-93816 | 18231 | 4:20.12 | 22:18.59 | 83612-93816 (10204, 2:25.59) | First Lieutenant, Distinguished Service Cross |
+| 8 | Liberate a P.O.W. Camp | Temperate | 93817-104688 | 10872 | 2:35.12 | 24:53.72 | 96349-104688 (8339, 1:58.98) | Captain |
+| 9 | Photograph an Experimental Aircraft | Arctic | 104689-116765 | 12077 | 2:52.32 | 27:46.03 | 107546-116765 (9219, 2:11.54) | Major |
+| 10 | Free the Hostages | Desert | 116766-127360 | 10595 | 2:31.17 | 30:17.20 | 119543-127360 (7817, 1:51.53) | Lieutenant Colonel |
+| 11 | Create a Diversion | Temperate | 127361-167830 | 40470 | 9:37.43 | 39:54.63 | 130241-167830 (37589, 8:56.32) | the score (160,900) |
+| 12 | Delayed Sabotage | Arctic | 167831-180109 | 12279 | 2:55.20 | 42:49.83 | 170476-179542 (9066, 2:09.35) | the score (175,500) |
 
-The combat is 139317 of the 168931 frames (82 %); the rest is menus, briefings, the supply
+The combat is 139317 of the 180110 frames (77 %); the rest is DOS boot/install, menus, briefings, the supply
 pods, the drop and the held screens.
 
 ## Techniques

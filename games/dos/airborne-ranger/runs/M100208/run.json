@@ -14,8 +14,8 @@
  "movie": {
   "file": "M100208.chimeraproject",
   "format": "chimeraproject",
-  "sha1": "82f0d3c74e8522dd6550237a365b4f9478a17600",
-  "frames": 168931,
+  "sha1": "b4556d8707585d88c76491bd19e06f08079c1f92",
+  "frames": 179913,
   "rerecords": 0,
   "start": "power-on"
  },
@@ -24,19 +24,15 @@
   "mature-violence"
  ],
  "contract": {
-  "emulator": "Chimera (Core: DOSBox-X 8d0134d2)",
+  "emulator": "Chimera (Core: DOSBox-X 17d5b9c2)",
   "files": [
    {
-    "name": "airborne.hdd",
-    "sha1": "c8037ce35efb98a68402c2c690f6354082247c63"
+    "name": "disk1.img",
+    "sha1": "a27d14aa86005ed22cb0207214fdbb8b0afcfb5e"
    },
    {
     "name": "keydisk.img",
-    "sha1": "7dd46f6a34707b5729408ab923387492a4d57220"
-   },
-   {
-    "name": "airborne.conf",
-    "sha1": "e4e4a1bafce1b8eb8ba6e27cc6e668d6674ddef8"
+    "sha1": "e9ace0f6ad83767fd1158be4d1fddb9b17f621ee"
    }
   ]
  },
@@ -48,16 +44,6 @@
   {
    "kind": "youtube",
    "url": "https://youtu.be/maTIVIZNPMQ"
-  }
- ],
- "attachments": [
-  {
-   "file": "attachments/airborne.conf",
-   "role": "submitted attachment"
-  },
-  {
-   "file": "attachments/airborne-ranger-career-1870-notes.md",
-   "role": "submitted attachment"
   }
  ],
  "completed": "2026-12-15",
@@ -78,6 +64,12 @@
    "user": "CoolHandMike",
    "date": "2026-12-17",
    "at": "2026-12-17T06:31:47Z"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/airborne-ranger-career-1870-notes.md",
+   "role": "supplementary"
   }
  ]
 }
