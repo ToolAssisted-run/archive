@@ -40,7 +40,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -72,6 +72,14 @@
    "user": "GMP",
    "date": "2026-12-18",
    "at": "2026-12-18T00:39:41Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "GMP",
+   "date": "2026-12-18",
+   "at": "2026-12-18T00:39:49Z",
+   "expert": true
   }
  ]
 }
