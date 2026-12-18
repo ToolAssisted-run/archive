@@ -39,7 +39,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -80,6 +80,16 @@
    "date": "2026-12-18",
    "at": "2026-12-18T00:39:49Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-18",
+   "at": "2026-12-18T13:10:04Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-17, 3422b18d) + AppleWin (Nightly 2026-12-11, d9a829e9)",
+   "notes": "SHA1 hashes (game):\r\n- \"Prince of Persia (1989)(Broderbund)(Disk 1 of 3)[cr].dsk\": 6EA6422FE7942405F192218E902052DA5FAAB0B5\r\n- \"Prince of Persia (1989)(Broderbund)(Disk 2 of 3)[cr].dsk\": BD500EA980B674C281B5FE90517BC4D80F8F252E\r\n- \"Prince of Persia (1989)(Broderbund)(Disk 3 of 3)[cr].dsk\": F4393B86A1DBC4B967DF1DE590EFAC5A533029EE\r\n\r\nSHA1 hashes (firmware):\r\n- \"Apple Disk II 16 Sector Interface Card ROM P5 - 341-0027.bin\": D4181C9F046AAFC3FB326B381BAAC809D9E38D16\r\n- \"Apple II Parallel Interface Card ROM Parallel Mode.bin\": C75C751589CBCC1AD4AB4F63676AF7ABADD86F5B\r\n- \"Apple II Super Serial Card ROM - 341-0065-A.bin\": 6DAB633470C6BC4CB3E81D09FDA46597CAF8EE57\r\n- \"Apple IIe Enhanced ROM Pages C0-FF - 342-0349-B - 1985.bin\": B8EA90ABE135A0031065E01697C4A3A20D51198B\r\n- \"Apple IIe Enhanced Video ROM - 342-0265-A - US 1983.bin\": B2B5D87F52693817FC747DF087A4AA1DDCDB1F10"
   }
  ]
 }
