@@ -38,7 +38,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -80,6 +80,14 @@
    "screenshot": "reproductions/1-toca.jpg",
    "emulator": "Chimera (Nightly 2026-12-17, 3422b18d) + DOSBox-X core (Nightly 2026-12-18, 17d5b9c2)",
    "notes": "SHA1 hashes:\r\n- disk1.img: A27D14AA86005ED22CB0207214FDBB8B0AFCFB5E (from 001495_airborne_ranger.7z)\r\n- keydisk.img: E9ACE0F6AD83767FD1158BE4D1FDDB9B17F621EE\r\n\r\nGenerate keydisk.img using Chimera's Reproducible Media Maker (under \"Tools\") with the following settings:\r\n- Folder: (leave empty)\r\n- Format: Floppy disk, FAT12 (.img)\r\n- Save as: [YOUR_FOLDER]/keydisk.img\r\n- Floppy size: 360 KB (5.25\")\r\n- Sector writes: 38:0:3=0606;39:0:3=0606"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-18",
+   "at": "2026-12-18T12:51:04Z",
+   "expert": true
   }
  ]
 }
