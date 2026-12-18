@@ -1,0 +1,54 @@
+{
+ "id": "M100216",
+ "game": "nes/big-nose-the-caveman",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "CoolHandMike"
+  }
+ ],
+ "tools": [],
+ "duration": 1210.49,
+ "movie": {
+  "file": "M100216.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "f7932bcb248975a3ee93122bd4278717b343d26b",
+  "frames": 72749,
+  "rerecords": 8231,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chimera Chimera commit 3e59c1207de7 (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Big Nose the Caveman (USA) (Unl).nes",
+    "sha1": "07bf688a127900aa0c2cc878099134c3f4063d8a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=C9kNLeBk4YM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-15",
+ "submitted": "2026-12-18T18:57:51Z",
+ "submittedBy": "CoolHandMike",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2323,
+  "url": "https://forum.toolassisted.run/t/2323"
+ }
+}
