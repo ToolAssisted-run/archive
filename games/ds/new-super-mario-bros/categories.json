@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "any-warps",
+     "label": "Any% (Warps)",
+     "rule": "Complete the game as quickly as possible from power-on using tool-assisted inputs. Warp cannons, secret exits, glitches, unintended game mechanics, intentional damage, intentional deaths, and RNG manipulation through legitimate gameplay inputs are allowed. External cheats, memory editing, and pre-existing save data are prohibited. The run must successfully defeat the final boss and reach the ending. Timing begins at power-on and ends on the final input required to complete the game. The submissi"
+    }
+   ]
+  }
+ ]
+}
