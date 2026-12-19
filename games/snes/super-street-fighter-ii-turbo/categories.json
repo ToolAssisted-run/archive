@@ -16,6 +16,11 @@
       {
        "key": "ryu",
        "label": "Ryu"
+      },
+      {
+       "key": "ken",
+       "label": "Ken",
+       "rule": "play as ken"
       }
      ]
     }

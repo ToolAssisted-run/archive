@@ -13854,6 +13854,17 @@
    "date": "2026-12-18",
    "at": "2026-12-18T19:41:35Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "snes/super-street-fighter-ii-turbo:playthrough/ken",
+   "field": "added",
+   "from": "",
+   "to": "Ken",
+   "by": "jpgtg19",
+   "date": "2026-12-19",
+   "at": "2026-12-19T13:40:11Z",
+   "reason": "Created it."
   }
  ]
 }
