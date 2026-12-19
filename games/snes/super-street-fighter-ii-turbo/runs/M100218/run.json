@@ -1,0 +1,52 @@
+{
+ "id": "M100218",
+ "game": "snes/super-street-fighter-ii-turbo",
+ "category": {
+  "goal": "playthrough",
+  "sub": "ken"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "duration": 739.499,
+ "movie": {
+  "file": "M100218.bk2",
+  "format": "bk2",
+  "sha1": "083913c4430aabc1ab7d50b9b0d009037f7a34a4",
+  "frames": 44443,
+  "rerecords": 1331,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "",
+  "files": [
+   {
+    "name": "Super Street Fighter II Turbo (MSU-1).sfc",
+    "sha1": "1b4da09a09aafcfcb81d28cff27e6c12d81f16b9"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/B2TGUaCw6bU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-19",
+ "submitted": "2026-12-19T13:43:16Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2326,
+  "url": "https://forum.toolassisted.run/t/2326"
+ }
+}
