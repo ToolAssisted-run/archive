@@ -1,0 +1,51 @@
+{
+ "id": "M100219",
+ "game": "nes/videomation",
+ "category": {
+  "goal": "playaround"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 149.853,
+ "movie": {
+  "file": "M100219.fm2",
+  "format": "fm2",
+  "sha1": "7499d82cfbab62944a6b4ea05c12fc3d8fdcf3c6",
+  "frames": 9006,
+  "rerecords": 10867,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "Videomation (U).nes",
+    "sha1": "9eea4566ee899cadea9abe0f56efea26e52b3178"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/bSOgoiTHvh4"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-19",
+ "submitted": "2026-12-19T16:54:39Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2328,
+  "url": "https://forum.toolassisted.run/t/2328"
+ }
+}
