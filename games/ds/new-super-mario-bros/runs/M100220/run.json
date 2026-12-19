@@ -1,0 +1,38 @@
+{
+ "id": "M100220",
+ "game": "ds/new-super-mario-bros",
+ "category": {
+  "goal": "any-warps"
+ },
+ "authors": [
+  {
+   "user": "marky"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 1218.381,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=W0ToNnvqOn8"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-19",
+ "submitted": "2026-12-19T18:35:57Z",
+ "submittedBy": "marky",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2330,
+  "url": "https://forum.toolassisted.run/t/2330"
+ }
+}
