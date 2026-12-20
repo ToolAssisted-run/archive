@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -53,6 +53,14 @@
    "user": "CoolHandMike",
    "date": "2026-12-18",
    "at": "2026-12-18T23:14:05Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:00:33Z",
+   "expert": true
   }
  ]
 }
