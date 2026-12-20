@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -61,6 +61,16 @@
    "date": "2026-12-20",
    "at": "2026-12-20T08:00:33Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:01:05Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.1",
+   "notes": "SHA1 hash of \"Solstice - The Quest for the Staff of Demnos (USA).nes\": 992DA7FAC9248204CDDCDF2E37412007359603BA"
   }
  ]
 }
