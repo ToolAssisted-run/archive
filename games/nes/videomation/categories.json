@@ -3,13 +3,7 @@
   {
    "key": "goal",
    "name": "Category",
-   "options": [
-    {
-     "key": "playaround",
-     "label": "playaround",
-     "rule": "Complete the game as fast as possible."
-    }
-   ]
+   "options": []
   }
  ]
 }

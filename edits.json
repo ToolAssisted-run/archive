@@ -13887,6 +13887,17 @@
    "date": "2026-12-20",
    "at": "2026-12-20T08:03:26Z",
    "reason": "category > unranked"
+  },
+  {
+   "kind": "category",
+   "key": "nes/videomation:playaround",
+   "field": "removed",
+   "from": "playaround",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:05:09Z",
+   "reason": "no categories for this game apply"
   }
  ]
 }
