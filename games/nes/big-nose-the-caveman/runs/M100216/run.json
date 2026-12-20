@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -64,6 +64,16 @@
    "date": "2026-12-20",
    "at": "2026-12-20T08:11:22Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:11:23Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-16, 3e59c120) + Mesen (Nightly 2026-12-16, 5b00ed2a)",
+   "notes": "SHA1 hash of \"Big Nose the Caveman (USA) (Unl).nes\": 07BF688A127900AA0C2CC878099134C3F4063D8A"
   }
  ]
 }
