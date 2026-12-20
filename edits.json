@@ -13898,6 +13898,17 @@
    "date": "2026-12-20",
    "at": "2026-12-20T08:05:09Z",
    "reason": "no categories for this game apply"
+  },
+  {
+   "kind": "run",
+   "key": "M100215",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Normalized FPS + Overlay https://youtu.be/e6KXRfHsAPQ (For RTA speedrunners)",
+   "by": "eien86",
+   "date": "2026-12-20",
+   "at": "2026-12-20T13:02:53Z",
+   "reason": "The author's own revision."
   }
  ]
 }

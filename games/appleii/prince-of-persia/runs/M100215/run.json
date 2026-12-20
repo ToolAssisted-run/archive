@@ -46,6 +46,13 @@
   {
    "kind": "youtube",
    "url": "https://youtu.be/0Lbizfkd7SE"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/e6KXRfHsAPQ",
+   "title": "Normalized FPS + Overlay",
+   "description": "For RTA speedrunners",
+   "thumbnail": "alt-197a7d8c1278.jpg"
   }
  ],
  "attachments": [
