@@ -1,0 +1,63 @@
+{
+ "id": "M100221",
+ "game": "nes/ice-climber",
+ "category": {
+  "goal": "1-player"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 1089.156,
+ "movie": {
+  "file": "M100221.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "bfb8261eb54cc073424927a4f8f37a857a80a6ce",
+  "frames": 65457,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk ceabff96)",
+  "files": [
+   {
+    "name": "Ice Climber (U) [!].nes",
+    "sha1": "09d97003bf9d676f24a75cf3e1dced28cda3be59"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/V1ydaqMPKyM"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/xmmTWQK3FvY",
+   "title": "Comparison Movie",
+   "description": "vs 10883S",
+   "thumbnail": "alt-d56846439da6.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/iceClimber-65457.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-20",
+ "submitted": "2026-12-20T06:15:46Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2331,
+  "url": "https://forum.toolassisted.run/t/2331"
+ }
+}
