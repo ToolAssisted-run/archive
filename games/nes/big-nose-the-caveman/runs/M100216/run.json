@@ -34,7 +34,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -56,6 +56,14 @@
    "user": "eien86",
    "date": "2026-12-18",
    "at": "2026-12-18T19:38:12Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:11:22Z",
+   "expert": true
   }
  ]
 }
