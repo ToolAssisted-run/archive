@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -75,5 +75,15 @@
    "at": "2026-12-20T07:17:03Z"
   }
  ],
- "goalDescription": "playaround (Donkey Kong)"
+ "goalDescription": "playaround (Donkey Kong)",
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:05:37Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.1",
+   "notes": "SHA1 hash of \"Videomation (USA).nes\": 9EEA4566EE899CADEA9ABE0F56EFEA26E52B3178"
+  }
+ ]
 }
