@@ -13876,6 +13876,17 @@
    "date": "2026-12-20",
    "at": "2026-12-20T08:03:26Z",
    "reason": "category > unranked"
+  },
+  {
+   "kind": "run",
+   "key": "M100219",
+   "field": "goal",
+   "from": "playaround",
+   "to": "unclassified",
+   "by": "toca",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:03:26Z",
+   "reason": "category > unranked"
   }
  ]
 }
