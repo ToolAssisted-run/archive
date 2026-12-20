@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -70,6 +70,15 @@
    "user": "Dimon12321",
    "date": "2026-12-20",
    "at": "2026-12-20T07:13:34Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-20",
+   "at": "2026-12-20T08:04:13Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "Chimera build: Commit 3422b18d5 (2026-12-16 23:53 CET) **Core and version:** QuickerNesHawk 2026-11-28 06:56 CET (3d4f10"
   }
  ]
 }
