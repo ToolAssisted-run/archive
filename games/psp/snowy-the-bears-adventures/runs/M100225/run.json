@@ -1,0 +1,38 @@
+{
+ "id": "M100225",
+ "game": "psp/snowy-the-bears-adventures",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "ULTX"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 2113.0,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Nightly-2026-12-15 (Core: ppsspp-5b0b624a7239c3374b9af491ec9cfb5646c668d9-x86_64.chimeraCore)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=K0ReRWLB4Ck"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-20",
+ "submitted": "2026-12-21T18:56:53Z",
+ "submittedBy": "ULTX",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2338,
+  "url": "https://forum.toolassisted.run/t/2338"
+ }
+}
