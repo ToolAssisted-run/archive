@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "chapter-1-house",
+     "label": "Chapter 1: House",
+     "rule": "beat the chapter 1 of roblox piggy"
+    }
+   ]
+  }
+ ]
+}
