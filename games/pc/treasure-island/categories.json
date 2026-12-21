@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "levels-1-50",
+     "label": "Levels 1-50",
+     "rule": "Complete Levels 1-50 in Classic mode."
+    }
+   ]
+  }
+ ]
+}
