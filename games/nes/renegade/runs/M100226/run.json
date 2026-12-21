@@ -1,0 +1,51 @@
+{
+ "id": "M100226",
+ "game": "nes/renegade",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 197.342,
+ "movie": {
+  "file": "M100226.fm2",
+  "format": "fm2",
+  "sha1": "6a6da9bb94bf4912c891f785a8fc886fe85362a5",
+  "frames": 11860,
+  "rerecords": 10317,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "Renegade (U).nes",
+    "sha1": "bce48217b901a2bbd81fb89586661da6a442a179"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/3SmJ31hQl6w"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-21",
+ "submitted": "2026-12-21T22:15:02Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2340,
+  "url": "https://forum.toolassisted.run/t/2340"
+ }
+}
