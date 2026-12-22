@@ -16,7 +16,7 @@ The final input sequence was tested and verified through Chimera's MCP interface
 
 The previous fastest known TAS was created by ALAKTORN in 2015, with a movie length of 4,229 frames.
 
-Our route reduces the number of tiles traveled in the fifth level by two.
+The new route reduces the number of tiles traveled in the fifth level by two.
 
 | Version | Core | Frames |
 |---|---|---:|
