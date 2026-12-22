@@ -8,9 +8,9 @@
 
 ## Route optimization
 
-This TAS was created as part of DEMI TAS Lab, an AI-assisted speedrun research project led by Demian_Neville.
+This TAS was created using algorithmic search and AI-assisted route optimization.
 
-The route was optimized using algorithmic search and AI-assisted analysis. The final input sequence was tested and verified through Chimera's MCP interface.
+The final input sequence was tested and verified through Chimera's MCP interface.
 
 ## Improvements
 
