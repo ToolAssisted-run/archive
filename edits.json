@@ -13942,6 +13942,17 @@
    "date": "2026-12-22",
    "at": "2026-12-22T11:53:35Z",
    "reason": "correct game release date, add \"Sonic\" category"
+  },
+  {
+   "kind": "category",
+   "key": "pc/sonic-robo-blast-2-sol-sestancia:sonic",
+   "field": "added",
+   "from": "",
+   "to": "Sonic",
+   "by": "PASRC",
+   "date": "2026-12-22",
+   "at": "2026-12-22T11:54:29Z",
+   "reason": "add \"Sonic\" category"
   }
  ]
 }
