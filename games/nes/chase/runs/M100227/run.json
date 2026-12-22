@@ -1,0 +1,51 @@
+{
+ "id": "M100227",
+ "game": "nes/chase",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Demian_Neville"
+  }
+ ],
+ "tools": [],
+ "duration": 70.118,
+ "movie": {
+  "file": "M100227.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "f6435a8b5fa1da306f6bc2e34c50719435e7a73c",
+  "frames": 4214,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Chimera commit 7ce0f3e90a2d (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Chase.nes",
+    "sha1": "4fa4bc6776cdef19faf8e32e26a115af4188b993"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/bYWpgCivfrA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-22",
+ "submitted": "2026-12-22T01:02:48Z",
+ "submittedBy": "Demian_Neville",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2342,
+  "url": "https://forum.toolassisted.run/t/2342"
+ }
+}
