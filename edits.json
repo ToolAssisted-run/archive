@@ -13964,6 +13964,17 @@
    "date": "2026-12-22",
    "at": "2026-12-22T11:56:04Z",
    "reason": "move to \"Sonic\" category"
+  },
+  {
+   "kind": "category",
+   "key": "pc/sonic-robo-blast-2-sol-sestancia:fastest-completion",
+   "field": "removed",
+   "from": "fastest completion",
+   "to": "",
+   "by": "PASRC",
+   "date": "2026-12-22",
+   "at": "2026-12-22T11:57:52Z",
+   "reason": "use character specific categories instead"
   }
  ]
 }
