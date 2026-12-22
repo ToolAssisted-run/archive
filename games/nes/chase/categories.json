@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "fastest-completion",
+     "label": "fastest completion",
+     "rule": "Complete all five levels and collect all gems as fast as possible. Timing starts at power-on and ends at the last necessary input."
+    }
+   ]
+  }
+ ]
+}
