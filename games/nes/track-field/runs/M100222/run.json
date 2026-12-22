@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -54,6 +54,14 @@
    "date": "2026-12-21",
    "at": "2026-12-21T23:54:09Z",
    "post": 2
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Arc",
+   "date": "2026-12-22",
+   "at": "2026-12-22T21:56:47Z",
+   "notes": "The run uses a custom event order (8 High Jump first, 7 Archery last) to successfully complete all 8 events. It ends input after qualifying in 7 Archery and then fails the second loop of 8 High Jump. The author compares it directly to the TASVideos record that uses the standard event order (1 100 Meter Dash first, 8 High Jump last). There is no explicit restriction against using a custom order to complete (the first loop) as fast as possible, although it could be clarified in the rules."
   }
  ]
 }
