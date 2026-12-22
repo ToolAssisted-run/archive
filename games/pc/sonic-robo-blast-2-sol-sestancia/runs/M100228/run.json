@@ -1,0 +1,80 @@
+{
+ "id": "M100228",
+ "game": "pc/sonic-robo-blast-2-sol-sestancia",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "PASRC"
+  }
+ ],
+ "tools": [],
+ "duration": 530.4,
+ "movie": {
+  "file": "M100228.ltm",
+  "format": "ltm",
+  "sha1": "b7e4aaef03767a7c49ec436e4b40e510f969fd65",
+  "frames": 18572,
+  "rerecords": 24860,
+  "start": "power-on",
+  "fps": 35.0
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "libTAS 1.4.3",
+  "files": [
+   {
+    "name": "srb2.pk3",
+    "sha1": "316ee401b883edfd927981dbf1a12284fc438af9"
+   },
+   {
+    "name": "zones.pk3",
+    "sha1": "499a16b7f8ba433f89126767603c612e29534ffc"
+   },
+   {
+    "name": "player.dta",
+    "sha1": "0060f6323c5d80573e31cb00032667daf8b9ecc9"
+   },
+   {
+    "name": "patch.pk3",
+    "sha1": "d72c5d0e9725d3278f4a951b8033247798fc7a14"
+   },
+   {
+    "name": "music.dta",
+    "sha1": "c4a0d25c28879bc5a67746fb4d4dc9c4d5567be0"
+   },
+   {
+    "name": "patch_music.pk3",
+    "sha1": "30a553c1f2b9c9e3aa3e8c6cf03d268e4d9cb608"
+   },
+   {
+    "name": "VS_SolSest-music.pk3",
+    "sha1": "86c0aef5d203e4c09b526dfaf99e590567cf53e9"
+   },
+   {
+    "name": "VS_SolSest-v1.5.pk3",
+    "sha1": "516b936b5edbeca63d681f380942eb3b8da5b185"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/ex3C_ZbHmVY"
+  }
+ ],
+ "attachments": [],
+ "completed": "2023-08-18",
+ "submitted": "2026-12-22T01:22:14Z",
+ "submittedBy": "PASRC",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2344,
+  "url": "https://forum.toolassisted.run/t/2344"
+ }
+}
