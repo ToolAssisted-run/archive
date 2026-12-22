@@ -13953,6 +13953,17 @@
    "date": "2026-12-22",
    "at": "2026-12-22T11:54:29Z",
    "reason": "add \"Sonic\" category"
+  },
+  {
+   "kind": "run",
+   "key": "M100228",
+   "field": "goal",
+   "from": "fastest-completion",
+   "to": "sonic",
+   "by": "PASRC",
+   "date": "2026-12-22",
+   "at": "2026-12-22T11:56:04Z",
+   "reason": "move to \"Sonic\" category"
   }
  ]
 }
