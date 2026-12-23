@@ -1,0 +1,54 @@
+{
+ "id": "M100230",
+ "game": "nes/advanced-dungeons-dragons-heroes-of-the-lance",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  },
+  {
+   "user": "ktwo"
+  }
+ ],
+ "tools": [],
+ "duration": 334.699,
+ "movie": {
+  "file": "M100230.fm2",
+  "format": "fm2",
+  "sha1": "4e8cadc3dbc22d893cb6e72690a971f1392d73fa",
+  "frames": 20115,
+  "rerecords": 12559,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "AD&D Heroes of the Lance (U).nes",
+    "sha1": "67c436ede22e3543fdc9f7637796e13a68fe27f9"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/dMRbkEgwMCA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-22",
+ "submitted": "2026-12-23T06:14:08Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2348,
+  "url": "https://forum.toolassisted.run/t/2348"
+ }
+}
