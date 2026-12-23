@@ -40,6 +40,12 @@
   {
    "kind": "youtube",
    "url": "https://www.youtube.com/watch?v=QraeCWf1cjw"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=klUmBuYTLmE",
+   "title": "Commentary",
+   "thumbnail": "alt-33a0bb393a34.jpg"
   }
  ],
  "submitted": "2026-02-21T15:02:39.674895",
@@ -64,5 +70,6 @@
  "forum": {
   "topicId": 524,
   "url": "https://forum.toolassisted.run/t/524"
- }
+ },
+ "notesFormat": "markdown"
 }
