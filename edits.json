@@ -13997,6 +13997,17 @@
    "date": "2026-12-23",
    "at": "2026-12-23T13:56:00Z",
    "reason": "Added commentary encode"
+  },
+  {
+   "kind": "category",
+   "key": "arcade/ultimate-mortal-kombat-3:playthrough/stryker",
+   "field": "added",
+   "from": "",
+   "to": "Stryker",
+   "by": "jpgtg19",
+   "date": "2026-12-24",
+   "at": "2026-12-24T14:17:12Z",
+   "reason": "Created it."
   }
  ]
 }
