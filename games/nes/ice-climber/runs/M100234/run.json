@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -53,6 +53,15 @@
    "user": "Dimon12321",
    "date": "2026-12-24",
    "at": "2026-12-24T20:16:06Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-24",
+   "at": "2026-12-24T20:24:12Z",
+   "expert": true,
+   "notes": "The author passes 32 mountains. All bonus stages were passed"
   }
  ]
 }
