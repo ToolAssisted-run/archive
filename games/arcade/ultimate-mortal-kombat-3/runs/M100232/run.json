@@ -1,0 +1,47 @@
+{
+ "id": "M100232",
+ "game": "arcade/ultimate-mortal-kombat-3",
+ "category": {
+  "goal": "playthrough",
+  "sub": "stryker"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "duration": 739.396,
+ "movie": {
+  "file": "M100232.bk2",
+  "format": "bk2",
+  "sha1": "24b030d8ff8ae85e4ab469ba6026b16e5d64f7f5",
+  "frames": 40450,
+  "rerecords": 3396,
+  "start": "power-on",
+  "fps": 54.706839722636325
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": ""
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/xmH1BPNrTbU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-24T14:18:54Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2352,
+  "url": "https://forum.toolassisted.run/t/2352"
+ }
+}
