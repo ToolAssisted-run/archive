@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "all-levels",
+     "label": "All Levels",
+     "rule": "Clear every level from 0 to 20, starting from power-on. Resets between levels are allowed."
+    }
+   ]
+  }
+ ]
+}
