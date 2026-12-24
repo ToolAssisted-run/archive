@@ -1,0 +1,54 @@
+{
+ "id": "M100233",
+ "game": "snes/dragon-quest-vi-maboroshi-no-daichi",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "Ooooiwocha"
+  },
+  {
+   "user": "Eiki"
+  }
+ ],
+ "tools": [],
+ "duration": 7330.028,
+ "movie": {
+  "file": "M100233.bk2",
+  "format": "bk2",
+  "sha1": "53ac13f2b8c29e7e8e5c67f4e406c80c6912eadf",
+  "frames": 440526,
+  "rerecords": 755945,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11",
+  "files": [
+   {
+    "name": "Dragon Quest VI - Maboroshi no Daichi (Japan).sfc",
+    "sha1": "3e699dc7e064d6ac84b1981aa150fdf1672b5456"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=rCblkF5TXCM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-24T14:32:01Z",
+ "submittedBy": "Ooooiwocha",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2354,
+  "url": "https://forum.toolassisted.run/t/2354"
+ }
+}
