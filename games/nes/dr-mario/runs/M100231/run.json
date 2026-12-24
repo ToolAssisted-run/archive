@@ -39,7 +39,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -75,6 +75,16 @@
    "date": "2026-12-24",
    "at": "2026-12-24T20:09:20Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-24",
+   "at": "2026-12-24T20:11:55Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "I couldn't find the ROM with the matching SHA1, but a ROM with this hash made it to the end: D51BF5CABD06FFA94D3B72E6D9BBC0F014ECC09C"
   }
  ]
 }
