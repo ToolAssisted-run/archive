@@ -1,0 +1,57 @@
+{
+ "id": "M100235",
+ "game": "nes/adventure-island-ii",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  },
+  {
+   "user": "red-crowned-crane"
+  },
+  {
+   "user": "hellagels"
+  }
+ ],
+ "tools": [],
+ "duration": 1325.767,
+ "movie": {
+  "file": "M100235.bk2",
+  "format": "bk2",
+  "sha1": "f8b4c3fede9192b928e5430f34bc6ba2946f5ddf",
+  "frames": 79677,
+  "rerecords": 17673,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Adventure Island II (USA).nes",
+    "sha1": "bd2c9b3023759d09f3c4a97f7ca4886a2f41b926"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Ml2mEMtQ8Xg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-13",
+ "submitted": "2026-12-24T18:35:55Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2357,
+  "url": "https://forum.toolassisted.run/t/2357"
+ }
+}
