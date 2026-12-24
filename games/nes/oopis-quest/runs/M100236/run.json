@@ -1,0 +1,51 @@
+{
+ "id": "M100236",
+ "game": "nes/oopis-quest",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "Demian_Neville"
+  }
+ ],
+ "tools": [],
+ "duration": 301.72,
+ "movie": {
+  "file": "M100236.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "0f218da4897220ea5af1d4f0d61becb0ca43cf27",
+  "frames": 18133,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera commit 7ce0f3e90a2d (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Oopi's Quest.nes",
+    "sha1": "66248fd8d033de6a3d2dd05870336059d0e43c28"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/msPCrQu36ic"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-24T22:45:28Z",
+ "submittedBy": "Demian_Neville",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2359,
+  "url": "https://forum.toolassisted.run/t/2359"
+ }
+}
