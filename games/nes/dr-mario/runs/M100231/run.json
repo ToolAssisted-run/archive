@@ -1,0 +1,60 @@
+{
+ "id": "M100231",
+ "game": "nes/dr-mario",
+ "category": {
+  "goal": "all-levels"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  },
+  {
+   "user": "poco_cpp"
+  },
+  {
+   "user": "inari80000"
+  },
+  {
+   "user": "tas_suki"
+  }
+ ],
+ "tools": [],
+ "duration": 334.849,
+ "movie": {
+  "file": "M100231.bk2",
+  "format": "bk2",
+  "sha1": "21ccc812a5b88df6b8d0726756c45a5adf43bd22",
+  "frames": 20124,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Dr. Mario (Japan, USA) (En).nes",
+    "sha1": "d51bf5cabd06ffac94d3b72e6d9bbc0f014ecc9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/nOP-cB-_pHM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-08",
+ "submitted": "2026-12-24T04:21:35Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2350,
+  "url": "https://forum.toolassisted.run/t/2350"
+ }
+}
