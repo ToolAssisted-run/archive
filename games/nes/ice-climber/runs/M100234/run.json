@@ -1,0 +1,51 @@
+{
+ "id": "M100234",
+ "game": "nes/ice-climber",
+ "category": {
+  "goal": "1-player"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1080.471,
+ "movie": {
+  "file": "M100234.bk2",
+  "format": "bk2",
+  "sha1": "9d63147e315fc946b9da2359ddc6a79eb6caea58",
+  "frames": 64935,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Ice Climber (USA, Europe, Korea).nes",
+    "sha1": "7309ba29c5bdfe088302e107eb4f7c9e67c8cd32"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/2ewqnuIhqdw"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-24T17:48:49Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2355,
+  "url": "https://forum.toolassisted.run/t/2355"
+ }
+}
