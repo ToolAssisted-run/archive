@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -58,6 +58,15 @@
    "at": "2026-12-25T15:56:28Z",
    "expert": true,
    "notes": "The author finishes 10 areas in a record time. The ending is weird, because the car just drives until the helicopter meets it, it blows up and a new one comes out of a lorry. The TASVideos publication shows the same thing, so I think this is a proper finish"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T15:56:44Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "BizHawk 2.11.1"
   }
  ]
 }
