@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -57,6 +57,16 @@
    "date": "2026-12-25",
    "at": "2026-12-25T16:26:26Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T16:27:07Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "After \"Congatulations!\" block, the game transitions to the title screen"
   }
  ]
 }
