@@ -1,0 +1,51 @@
+{
+ "id": "M100244",
+ "game": "nes/loopz",
+ "category": {
+  "goal": "game-a-25-loopz"
+ },
+ "authors": [
+  {
+   "user": "Demian_Neville"
+  }
+ ],
+ "tools": [],
+ "duration": 69.219,
+ "movie": {
+  "file": "M100244.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "a5c9365ff071ba9d734bd0afc125a5457f8be88e",
+  "frames": 4160,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Loopz (USA).nes",
+    "sha1": "1389110fda3e036e41384ec3438005d85ce823af"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/AdR2ImreSyI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-25T10:19:04Z",
+ "submittedBy": "Demian_Neville",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2373,
+  "url": "https://forum.toolassisted.run/t/2373"
+ }
+}
