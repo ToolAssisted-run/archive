@@ -258,6 +258,7 @@ if not schemas:
 # script or to a schema starts the cache over. CI runs without it.
 _CACHE_FILE = os.environ.get('VALIDATE_CACHE')
 _cache_old, _cache_new = {}, {'schema': {}, 'runs': {}, 'games': {}}
+_cache_dirty = False
 _fingerprint = None
 if _CACHE_FILE:
     _fp = hashlib.sha1(pathlib.Path(__file__).read_bytes())
@@ -272,14 +273,21 @@ if _CACHE_FILE:
         pass
 
 validators = {}
+_edits_item_validator = None
 if jsonschema:
     for kind, s in schemas.items():
         cls = jsonschema.validators.validator_for(s)
         if not _cache_old:   # a schema set the cache has seen already passed this
             cls.check_schema(s)
         validators[kind] = cls(s)
+    if 'edits' in schemas:
+        _es = schemas['edits']
+        _item_s = (_es.get('properties') or {}).get('events', {}).get('items')
+        if _item_s:
+            _edits_item_validator = jsonschema.validators.validator_for(_es)(_item_s)
 
 def check_schema(kind, data, where):
+    global _cache_dirty
     if kind not in validators:
         return
     key = None
@@ -298,45 +306,103 @@ def check_schema(kind, data, where):
         said.append(e.message)
     if key:
         _cache_new['schema'][key] = said
+        _cache_dirty = True
     for m in said:
         err(f'{where}: schema violation: {m}')
+
+
+def check_edits_file(edits_path):
+    """Validate edits.json, reusing the already-validated prefix when new
+    events were merely appended and VALIDATE_CACHE is active."""
+    global _cache_dirty
+    raw = edits_path.read_bytes()
+    if _CACHE_FILE and _edits_item_validator is not None:
+        raw_sha = hashlib.sha1(raw).hexdigest()
+        prev = _cache_old.get('edits_prefix')
+        if isinstance(prev, dict) and prev.get('ok') and prev.get('raw_sha') == raw_sha:
+            _cache_new['edits_prefix'] = prev
+            return
+    doc = json.loads(raw)
+    if (_CACHE_FILE and _edits_item_validator is not None
+            and isinstance(doc, dict) and isinstance(doc.get('events'), list)):
+        events = doc['events']
+        prev = _cache_old.get('edits_prefix')
+        if isinstance(prev, dict) and prev.get('ok'):
+            n = prev.get('n', 0)
+            if 0 < n <= len(events):
+                prefix_sha = hashlib.sha1(json.dumps(
+                    events[:n], sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+                if prefix_sha == prev.get('sha'):
+                    e0 = len(errors)
+                    try:
+                        validators['edits'].validate({**doc, 'events': []})
+                    except jsonschema.ValidationError as e:
+                        err(f'{edits_path}: schema violation: {e.message}')
+                    for ev in events[n:]:
+                        try:
+                            _edits_item_validator.validate(ev)
+                        except jsonschema.ValidationError as e:
+                            err(f'{edits_path}: schema violation: {e.message}')
+                            break
+                    if len(errors) == e0:
+                        full_sha = hashlib.sha1(json.dumps(
+                            events, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+                        _cache_new['edits_prefix'] = {
+                            'n': len(events), 'sha': full_sha,
+                            'raw_sha': hashlib.sha1(raw).hexdigest(), 'ok': True}
+                        _cache_dirty = True
+                    return
+        e0 = len(errors)
+        check_schema('edits', doc, edits_path)
+        if len(errors) == e0:
+            full_sha = hashlib.sha1(json.dumps(
+                events, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+            _cache_new['edits_prefix'] = {
+                'n': len(events), 'sha': full_sha,
+                'raw_sha': hashlib.sha1(raw).hexdigest(), 'ok': True}
+            _cache_dirty = True
+        return
+    check_schema('edits', doc, edits_path)
 
 # authors/ is the member list, not a directory of everyone the community has
 # credited: a record means this person has an account here. People credited on
 # a run without one stay text in that run's author list until they claim it.
-members = set()
-for f in (ROOT / 'authors').glob('*.json'):
-    rec = json.loads(f.read_text())
-    check_schema('author', rec, f)
-    if not rec.get('claimed'):
-        err(f'{f}: author records exist only for members (claimed identities); '
-            f'a credited name with no account here is text in the run, not a record')
-    # an attested identity is a judgement, so it must say whose and on what
-    if rec.get('claimMethod') == 'attested':
-        if not rec.get('attestedBy'):
-            err(f'{f}: attested identity without the expert who attested it')
-        if len((rec.get('attestation') or '').strip()) < 12:
-            err(f'{f}: attested identity without a public method; the reason is what '
-                f'makes an attestation accountable')
-    # Two routes end with somebody vouching by name: a site-wide expert
-    # attesting directly, and the Steering Committee answering a filed claim.
-    if rec.get('attestedBy') and rec.get('claimMethod') not in ('attested', 'committee'):
-        err(f'{f}: attestedBy is set but claimMethod is neither "attested" nor '
-            f'"committee"')
-    if rec.get('claimMethod') == 'committee' and not rec.get('attestedBy'):
-        err(f'{f}: a committee-approved claim names nobody who approved it')
-    members.add(rec.get('username', '').lower())
-
 # A claim supersedes the name the person registered under: the record that
 # name wrote at first login is deleted when the claim is approved. Whatever
 # was recorded under the old name (credits, acts) still belongs to the member
-# it became, so every check resolves names through this map.
+# it became, so every check resolves names through alias.
+members = set()
 alias = {}
-for f in (ROOT / 'authors').glob('*.json'):
-    rec = json.loads(f.read_text())
-    by = (rec.get('claimedBy') or '').lower()
-    if by and by != rec.get('username', '').lower():
-        alias[by] = rec.get('username', '').lower()
+_authors_dir = ROOT / 'authors'
+if _authors_dir.is_dir():
+    for _ent in sorted(os.scandir(_authors_dir), key=lambda e: e.name):
+        if not _ent.name.endswith('.json') or not _ent.is_file():
+            continue
+        f = pathlib.Path(_ent.path)
+        rec = json.loads(f.read_bytes())
+        check_schema('author', rec, f)
+        if not rec.get('claimed'):
+            err(f'{f}: author records exist only for members (claimed identities); '
+                f'a credited name with no account here is text in the run, not a record')
+        # an attested identity is a judgement, so it must say whose and on what
+        if rec.get('claimMethod') == 'attested':
+            if not rec.get('attestedBy'):
+                err(f'{f}: attested identity without the expert who attested it')
+            if len((rec.get('attestation') or '').strip()) < 12:
+                err(f'{f}: attested identity without a public method; the reason is what '
+                    f'makes an attestation accountable')
+        # Two routes end with somebody vouching by name: a site-wide expert
+        # attesting directly, and the Steering Committee answering a filed claim.
+        if rec.get('attestedBy') and rec.get('claimMethod') not in ('attested', 'committee'):
+            err(f'{f}: attestedBy is set but claimMethod is neither "attested" nor '
+                f'"committee"')
+        if rec.get('claimMethod') == 'committee' and not rec.get('attestedBy'):
+            err(f'{f}: a committee-approved claim names nobody who approved it')
+        uname_l = rec.get('username', '').lower()
+        members.add(uname_l)
+        by = (rec.get('claimedBy') or '').lower()
+        if by and by != uname_l:
+            alias[by] = uname_l
 for _old, _new in sorted(alias.items()):
     if _old in members:
         err(f'authors/: {_old!r} is both a member record and a name superseded by '
@@ -374,8 +440,7 @@ if (ROOT / 'claims.json').exists():
 # edits.json: every expert modification of the record, field by field, with
 # who and why. Git history carries the diffs; this log carries the account.
 if (ROOT / 'edits.json').exists():
-    check_schema('edits', json.loads((ROOT / 'edits.json').read_text()),
-                 ROOT / 'edits.json')
+    check_edits_file(ROOT / 'edits.json')
 
 # deletions.json: what was deleted outright, by whom, and why. The thing is
 # gone, so this log is the only place the act remains readable; every entry
@@ -880,6 +945,7 @@ def _keepable(rdir):
 
 def check_run_cached(rdir, gdir, cjson, cats, valid_opts):
     """check_run, replayed from VALIDATE_CACHE while nothing it reads changed."""
+    global _cache_dirty
     key = _run_key(rdir, cjson) if _CACHE_FILE and rdir.is_dir() else None
     if key:
         _run_keys_used.append(key)
@@ -895,14 +961,16 @@ def check_run_cached(rdir, gdir, cjson, cats, valid_opts):
     if key and _keepable(rdir):
         _cache_new['runs'][key] = {'errors': errors[e0:],
                                    'actors': [[name, roster] for _, name, roster in act_actors[a0:]]}
+        _cache_dirty = True
 
 
 def check_game(gjson, gdir):
     """Every check of one game folder and its runs. It reads nothing outside
     its folder but the name aliases (canon), which is what lets
-    check_game_cached replay it."""
-    gdoc = json.loads(gjson.read_text())
+    check_game_cached replay it. Returns the game's formerKeys list."""
+    gdoc = json.loads(gjson.read_bytes())
     check_schema('game', gdoc, gjson)
+    former = list(gdoc.get('formerKeys') or [])
     # A ratification is an act by a person: it carries a name and a date or it
     # is not one. Games that arrived established from the seeding import were
     # never ratified here and carry neither, which is the honest record.
@@ -925,17 +993,20 @@ def check_game(gjson, gdir):
     cjson = gdir / 'categories.json'
     if not cjson.exists():
         err(f'{gdir}: missing categories.json')
-        return
+        return former
     try:
-        cats = json.loads(cjson.read_text())
+        cats = json.loads(cjson.read_bytes())
     except json.JSONDecodeError as e:
         err(f'{cjson}: not valid JSON ({e})')
-        return
+        return former
     check_schema('categories', cats, cjson)
     valid_opts = {d['key']: {o['key'] for o in d['options']} for d in cats.get('dimensions', [])}
 
-    for rdir in sorted((gdir / 'runs').glob('*')):
-        check_run_cached(rdir, gdir, cjson, cats, valid_opts)
+    runs_dir = gdir / 'runs'
+    if runs_dir.is_dir():
+        for rent in sorted(os.scandir(runs_dir), key=lambda e: e.name):
+            check_run_cached(pathlib.Path(rent.path), gdir, cjson, cats, valid_opts)
+    return former
 
 
 def _game_index():
@@ -951,8 +1022,12 @@ def _game_index():
                               check=True, timeout=60).stdout
     try:
         staged = git('ls-files', '-s', '-z', '--', 'games')
-        changed = git('diff-files', '--name-only', '-z', '--', 'games')
-        untracked = git('ls-files', '-o', '-z', '--', 'games')
+        if os.environ.get('VALIDATE_ALL_STAGED') == '1':
+            changed = b''
+            untracked = b''
+        else:
+            changed = git('diff-files', '--name-only', '-z', '--', 'games')
+            untracked = git('ls-files', '-o', '-z', '--', 'games')
     except Exception:                                          # noqa: BLE001
         return {}, set()
     index = {}
@@ -977,12 +1052,14 @@ def _game_index():
 
 _games_staged, _games_dirty = _game_index()
 _run_keys_used = []
+_game_former_keys = []
 
 
-def check_game_cached(gjson, gdir):
+def check_game_cached(gjson, gdir, sys_name, game_name):
     """check_game, replayed from VALIDATE_CACHE while git says none of the
     game's files changed: a write re-checks its own game, not the archive."""
-    rel = f'games/{gdir.parent.name}/{gdir.name}'
+    global _cache_dirty
+    rel = f'games/{sys_name}/{game_name}'
     key = None
     if _CACHE_FILE and rel in _games_staged and rel not in _games_dirty:
         h = hashlib.sha1(f'{gdir}\0'.encode() + _alias_digest)
@@ -990,29 +1067,51 @@ def check_game_cached(gjson, gdir):
             h.update(f'{name}\0{blob}\n'.encode('utf-8', 'surrogateescape'))
         key = h.hexdigest()
         hit = _cache_old.get('games', {}).get(key)
-        if hit is not None:
+        if hit is not None and 'former' in hit and 'reports' in hit:
             _cache_new['games'][key] = hit
             errors.extend(hit['errors'])
             act_actors.extend((pathlib.Path(r), name, roster) for r, name, roster in hit['actors'])
+            for rid, rdir_s in hit['reports']:
+                if rid in report_ids:
+                    err(f'{rdir_s}: report R{rid} id collides with one in {report_ids[rid]}')
+                report_ids[rid] = pathlib.Path(rdir_s)
+            if hit['former']:
+                _game_former_keys.append((gjson, f'{sys_name}/{game_name}', hit['former']))
             for rk in hit['runs']:
                 if rk in _cache_old.get('runs', {}):
                     _cache_new['runs'][rk] = _cache_old['runs'][rk]
             return
-    e0, a0, n0, k0 = len(errors), len(act_actors), len(report_ids), len(_run_keys_used)
-    check_game(gjson, gdir)
-    # report ids are unique across games, checked in walk order: a game that
-    # registers any is checked every time
-    if key and len(report_ids) == n0:
+    e0, a0, k0 = len(errors), len(act_actors), len(_run_keys_used)
+    rids_before = set(report_ids)
+    former = check_game(gjson, gdir)
+    if former:
+        _game_former_keys.append((gjson, f'{sys_name}/{game_name}', former))
+    had_rep_collision = any('id collides with one in' in m for m in errors[e0:])
+    if key and not had_rep_collision:
+        new_reports = [[rid, str(report_ids[rid])] for rid in report_ids if rid not in rids_before]
         _cache_new['games'][key] = {
             'errors': errors[e0:],
             'actors': [[str(r), name, roster] for r, name, roster in act_actors[a0:]],
-            'runs': _run_keys_used[k0:]}
+            'runs': _run_keys_used[k0:],
+            'former': former,
+            'reports': new_reports}
+        _cache_dirty = True
 
 
-for gjson in ROOT.glob('games/*/*/game.json'):
-    gdir = gjson.parent
-    known_games.add(f'{gdir.parent.name}/{gdir.name}')
-    check_game_cached(gjson, gdir)
+_games_root = ROOT / 'games'
+if _games_root.is_dir():
+    for _sent in sorted(os.scandir(_games_root), key=lambda e: e.name):
+        if not _sent.is_dir(follow_symlinks=False):
+            continue
+        for _gent in sorted(os.scandir(_sent.path), key=lambda e: e.name):
+            if not _gent.is_dir(follow_symlinks=False):
+                continue
+            gdir = pathlib.Path(_gent.path)
+            gjson = gdir / 'game.json'
+            if not gjson.is_file():
+                continue
+            known_games.add(f'{_sent.name}/{_gent.name}')
+            check_game_cached(gjson, gdir, _sent.name, _gent.name)
 
 # ---- games that moved ----
 # A game that moved to another address names the ones it had (formerKeys).
@@ -1020,9 +1119,8 @@ for gjson in ROOT.glob('games/*/*/game.json'):
 # logs recorded under them as the game's own history; so an old address is
 # nobody's address today, and two games cannot both have had it.
 former_of = {}
-for gjson in sorted(ROOT.glob('games/*/*/game.json')):
-    here = f'{gjson.parent.parent.name}/{gjson.parent.name}'
-    for old in json.loads(gjson.read_text()).get('formerKeys') or []:
+for gjson, here, former_list in _game_former_keys:
+    for old in former_list:
         if old in known_games:
             err(f'{gjson}: former address {old!r} is a game\'s address today')
         elif old in former_of:
@@ -1129,8 +1227,13 @@ for (u, role, scope), ev in current_roles(role_events).items():
                 f'not a system in systems.json')
 
 # keep what this run checked, and only that: entries for files that changed
-# or went away drop out on their own
-if _CACHE_FILE:
+# or went away drop out on their own; skip rewriting the cache when unchanged
+if _CACHE_FILE and (
+        _cache_dirty
+        or not _cache_old
+        or len(_cache_new['games']) != len(_cache_old.get('games', {}))
+        or len(_cache_new['schema']) != len(_cache_old.get('schema', {}))
+        or len(_cache_new['runs']) != len(_cache_old.get('runs', {}))):
     try:
         _tmp = _CACHE_FILE + '.tmp'
         pathlib.Path(_tmp).write_text(json.dumps(
