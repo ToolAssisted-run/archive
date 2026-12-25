@@ -10,9 +10,10 @@ Structural rules plus anti-abuse limits:
   submissions; the wider CI bound leaves room for large imported-run notes)
 - attachments: <= 8 files, each <= 128 KB, <= 512 KB total, allowlisted
   text extensions only, valid UTF-8, and never matching the declared ROM hash;
-  or a save file / memory card (SAVE_ATTACH_EXT) <= 32 MiB, or a .zip holding
-  only such files (<= 16 entries, safe names, <= 64 MiB uncompressed), <= 64
-  MiB of saves per run
+  or a save file / memory card (SAVE_ATTACH_EXT) <= 32 MiB; or a .zip holding
+  allowlisted text attachments and/or save files (<= 64 entries, safe names,
+  text entries valid UTF-8 <= 128 KB each and counted in the 512 KB text total,
+  save entries <= 32 MiB each and counted in the 64 MiB save total)
 - community rosters: reproduction screenshots are real images (magic bytes
   checked) under reproductions/, <= 512 KB each / <= 8 MB per run; no author
   may reproduce or verify their own run; one live act per user per roster;
@@ -83,11 +84,12 @@ MOVIE_ATTACH_EXT = {
 SAVE_ATTACH_EXT = {
     '.dsv', '.eep', '.fla', '.gci', '.mc', '.mcd', '.mcr', '.ps2', '.raw',
     '.sav', '.sra', '.srm'}
-# A container that may hold save files and nothing else. A .zip is read from
-# its listing, never unpacked to disk. (.7z is not read: the Python standard
-# library cannot, and the site depends on no package that can.)
+# A container that may hold allowlisted text attachments (scripts, configs,
+# etc.) and/or save files, and nothing else. A .zip is read from its listing
+# and streamed through memory, never unpacked to disk. (.7z is not read: the
+# Python standard library cannot, and the site depends on no package that can.)
 SAVE_ARCHIVE_EXT = {'.zip'}
-# One save file (or one file inside a .zip): a GameCube memory card of the
+# One save file (or one save file inside a .zip): a GameCube memory card of the
 # largest common size is exactly 16 MiB, a standard PS2 card is 8.25 MiB and
 # the larger PCSX2 card is 17,301,504 bytes; 32 MiB leaves room for all of
 # them. Each file stays under GitHub's 50 MB warning and 100 MB refusal.
@@ -98,8 +100,9 @@ SAVE_MAX_EACH = 32 * 1024 * 1024
 # for a whole run allows two large cards. Cards are mostly empty space, so a
 # clone pays far less than that.
 SAVE_MAX_TOTAL = 64 * 1024 * 1024
-# Files in one .zip: a card plus a few saves, never a bomb of thousands.
-SAVE_ZIP_MAX_ENTRIES = 16
+# Files in one .zip: enough for a multi-file Lua/script bundle or saves, never
+# a bomb of thousands.
+SAVE_ZIP_MAX_ENTRIES = 64
 # What a git host will actually hold, not what we invite: intake stops at
 # 32 MB (archivist and selfimport), so anything larger is here because a person
 # decided it should be. GitHub refuses a file over 100 MB outright.
@@ -118,59 +121,102 @@ IMAGE_MAGIC = {'.png': [b'\x89PNG\r\n\x1a\n'], '.jpg': [b'\xff\xd8\xff'],
                '.jpeg': [b'\xff\xd8\xff'], '.webp': [b'RIFF']}
 
 errors = []
-def save_zip_check(data):
-    """Check a .zip of save files without unpacking it to disk.
+def save_zip_check(data, rom_sha1=''):
+    """Check a .zip attachment holding allowlisted text and/or save files
+    without unpacking it to disk.
 
-    Returns (problem, unpacked_bytes): `problem` is why the zip may not be
-    archived (None when it may), `unpacked_bytes` what its files add up to.
-    Reads the listing, then streams each file through memory to count what
-    really comes out, because a header can lie about its size.
+    Returns (problem, text_bytes, save_bytes): `problem` is why the zip may not
+    be archived (None when it may), `text_bytes` what its text files add up to
+    unpacked, and `save_bytes` what its save files add up to unpacked. Reads
+    the listing, then streams each file through memory to verify UTF-8 text and
+    count what really comes out, because a header can lie about its size.
     """
     import io
     import zipfile
     try:
         zf = zipfile.ZipFile(io.BytesIO(data))
     except (zipfile.BadZipFile, ValueError, NotImplementedError):
-        return 'is not a readable zip', 0
+        return 'is not a readable zip', 0, 0
     with zf:
         everything = zf.infolist()
         files = [i for i in everything if not i.is_dir()]
         if len(everything) > SAVE_ZIP_MAX_ENTRIES * 4 or len(files) > SAVE_ZIP_MAX_ENTRIES:
-            return f'holds more than {SAVE_ZIP_MAX_ENTRIES} files', 0
+            return f'holds more than {SAVE_ZIP_MAX_ENTRIES} files', 0, 0
         if not files:
-            return 'holds no files', 0
-        declared = 0
+            return 'holds no files', 0, 0
+        declared_text = 0
+        declared_saves = 0
+        has_saves = False
         for i in files:
             name = i.filename
             parts = re.split(r'[/\\]', name)
             if (name.startswith(('/', '\\')) or ':' in name or '\x00' in name
                     or any(p in ('', '.', '..') for p in parts)):
-                return f'has the unsafe name {name[:40]!r}', 0
-            if pathlib.PurePosixPath(parts[-1]).suffix.lower() not in SAVE_ATTACH_EXT:
-                return f'holds {name[:40]!r}, which is not a save file type', 0
+                return f'has the unsafe name {name[:40]!r}', 0, 0
             if i.flag_bits & 0x1:
-                return f'holds {name[:40]!r}, which is encrypted', 0
-            if i.file_size > SAVE_MAX_EACH:
-                return f'holds {name[:40]!r}, over {SAVE_MAX_EACH >> 20} MiB', 0
-            declared += i.file_size
-            if declared > SAVE_MAX_TOTAL:
-                return f'holds more than {SAVE_MAX_TOTAL >> 20} MiB unpacked', 0
-        real = 0
+                return f'holds {name[:40]!r}, which is encrypted', 0, 0
+            ext = pathlib.PurePosixPath(parts[-1]).suffix.lower()
+            if ext in ALLOWED_ATTACH_EXT:
+                if i.file_size > ATTACH_MAX_EACH:
+                    return f'holds {name[:40]!r}, over {ATTACH_MAX_EACH >> 10} KB', 0, 0
+                declared_text += i.file_size
+                if declared_text > ATTACH_MAX_TOTAL:
+                    return f'holds more than {ATTACH_MAX_TOTAL >> 10} KB of text unpacked', 0, 0
+            elif ext in SAVE_ATTACH_EXT:
+                has_saves = True
+                if i.file_size > SAVE_MAX_EACH:
+                    return f'holds {name[:40]!r}, over {SAVE_MAX_EACH >> 20} MiB', 0, 0
+                declared_saves += i.file_size
+                if declared_saves > SAVE_MAX_TOTAL:
+                    return f'holds more than {SAVE_MAX_TOTAL >> 20} MiB unpacked', 0, 0
+            else:
+                return f'holds {name[:40]!r}, which is not an allowed text or save file type', 0, 0
+        if not has_saves and len(data) > max(ATTACH_MAX_TOTAL * 2, 1024 * 1024):
+            return 'exceeds 1 MiB for a zip with no save files', 0, 0
+        real_text = 0
+        real_saves = 0
         try:
             for i in files:
+                parts = re.split(r'[/\\]', i.filename)
+                ext = pathlib.PurePosixPath(parts[-1]).suffix.lower()
+                is_text = ext in ALLOWED_ATTACH_EXT
                 seen = 0
-                with zf.open(i) as f:
-                    while True:
-                        chunk = f.read(1 << 20)
-                        if not chunk:
-                            break
-                        seen += len(chunk)
-                        real += len(chunk)
-                        if seen > SAVE_MAX_EACH or real > SAVE_MAX_TOTAL:
-                            return 'holds more than it says: a zip bomb', 0
+                if is_text:
+                    buf = bytearray()
+                    with zf.open(i) as f:
+                        while True:
+                            chunk = f.read(65536)
+                            if not chunk:
+                                break
+                            seen += len(chunk)
+                            real_text += len(chunk)
+                            if seen > ATTACH_MAX_EACH or real_text > ATTACH_MAX_TOTAL:
+                                return 'holds more than it says: a zip bomb', 0, 0
+                            buf.extend(chunk)
+                    try:
+                        buf.decode('utf-8')
+                    except UnicodeDecodeError:
+                        return f'holds {i.filename[:40]!r}, which is not valid UTF-8 text', 0, 0
+                    if rom_sha1 and hashlib.sha1(buf).hexdigest() == rom_sha1:
+                        return f'holds {i.filename[:40]!r}, which matches the declared ROM hash', 0, 0
+                else:
+                    h = hashlib.sha1() if rom_sha1 else None
+                    with zf.open(i) as f:
+                        while True:
+                            chunk = f.read(1 << 20)
+                            if not chunk:
+                                break
+                            seen += len(chunk)
+                            real_saves += len(chunk)
+                            if seen > SAVE_MAX_EACH or real_saves > SAVE_MAX_TOTAL:
+                                return 'holds more than it says: a zip bomb', 0, 0
+                            if h is not None:
+                                h.update(chunk)
+                    if h is not None and h.hexdigest() == rom_sha1:
+                        return f'holds {i.filename[:40]!r}, which matches the declared ROM hash', 0, 0
         except (zipfile.BadZipFile, ValueError, NotImplementedError, EOFError, OSError):
-            return 'is damaged or uses a method this archive does not read', 0
-    return None, real
+            return 'is damaged or uses a method this archive does not read', 0, 0
+    return None, real_text, real_saves
 
 
 def err(msg): errors.append(msg)
@@ -562,12 +608,13 @@ def check_run(rdir, gdir, cats, valid_opts):
             if size > SAVE_MAX_EACH:
                 err(f'{rdir}: save file {a!r} exceeds {SAVE_MAX_EACH>>20} MiB')
         elif suffix in SAVE_ARCHIVE_EXT:
-            problem, unpacked = save_zip_check(data)
+            problem, ztext, zsaves = save_zip_check(data, rom_sha1=rom_sha1)
             if problem:
                 err(f'{rdir}: attachment {a!r} {problem}')
-            saves += unpacked
+            total += ztext
+            saves += zsaves
             if size > SAVE_MAX_EACH:
-                err(f'{rdir}: save file {a!r} exceeds {SAVE_MAX_EACH>>20} MiB')
+                err(f'{rdir}: zip attachment {a!r} exceeds {SAVE_MAX_EACH>>20} MiB')
         elif suffix in ALLOWED_ATTACH_EXT:
             total += size
             if size > ATTACH_MAX_EACH:
