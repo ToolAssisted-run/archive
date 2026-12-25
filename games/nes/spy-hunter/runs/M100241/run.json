@@ -1,0 +1,54 @@
+{
+ "id": "M100241",
+ "game": "nes/spy-hunter",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  },
+  {
+   "user": "link_7777"
+  }
+ ],
+ "tools": [],
+ "duration": 289.939,
+ "movie": {
+  "file": "M100241.bk2",
+  "format": "bk2",
+  "sha1": "a0203b590db40db1259d9cf5ce0b700e9bb8241b",
+  "frames": 17425,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Spy Hunter (USA).nes",
+    "sha1": "73fc8e46d0bc6dc109f37974542f2dccfb3be67d"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/mv9tbvabxhM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-14",
+ "submitted": "2026-12-25T02:37:15Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2369,
+  "url": "https://forum.toolassisted.run/t/2369"
+ }
+}
