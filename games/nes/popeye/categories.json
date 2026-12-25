@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "game-b-one-loop",
+     "label": "Game B, one loop",
+     "rule": "Clear all three stages once in Game B. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
