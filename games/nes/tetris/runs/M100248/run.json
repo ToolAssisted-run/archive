@@ -1,0 +1,54 @@
+{
+ "id": "M100248",
+ "game": "nes/tetris",
+ "category": {
+  "goal": "mode-b-level-19-height-5-empty-board"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 33.079,
+ "movie": {
+  "file": "M100248.bk2",
+  "format": "bk2",
+  "sha1": "8124df5cf52f233ba53430e05c4754218f6ccc91",
+  "frames": 1988,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Tetris (USA).nes",
+    "sha1": "3026d28b63d94c921fe58364f8b0659d10b5a0ac"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/cT0yDvDmvCI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-25T18:16:58Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2378,
+  "url": "https://forum.toolassisted.run/t/2378"
+ }
+}
