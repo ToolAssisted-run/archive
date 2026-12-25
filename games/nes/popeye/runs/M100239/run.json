@@ -1,0 +1,51 @@
+{
+ "id": "M100239",
+ "game": "nes/popeye",
+ "category": {
+  "goal": "game-b-one-loop"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 206.693,
+ "movie": {
+  "file": "M100239.bk2",
+  "format": "bk2",
+  "sha1": "4d701dd8d00189d672b92ec42a6595311b7af9ef",
+  "frames": 12422,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Popeye (Japan).nes",
+    "sha1": "f77bc1a2d007f053c5646ebaaebfa917bd3cb65e"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/eOFzgD0sPyA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-11-30",
+ "submitted": "2026-12-25T02:32:03Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2367,
+  "url": "https://forum.toolassisted.run/t/2367"
+ }
+}
