@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "mode-b-level-19-height-5-empty-board",
+     "label": "Mode B, level 19 height 5, empty board",
+     "rule": "Starting from power-on, clear a B-Type game at level 19, height 5, leaving the board completely empty. Timed to the last input."
+    }
+   ]
+  }
+ ]
+}
