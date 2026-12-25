@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -71,6 +71,15 @@
    "date": "2026-12-23",
    "at": "2026-12-23T05:40:05Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T16:54:37Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "Chimera Nightly 2026-12-22 (Core: Mesen 5b00ed2a)"
   }
  ]
 }
