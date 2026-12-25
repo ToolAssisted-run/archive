@@ -1,0 +1,5 @@
+New run  ·  both engines agree  ·  22,764 demo tics  ·  MAP30 - 0:19.86 (9:40)  K:  1/1    I:  1/6    S: 0/0
+Original  ·  both engines agree  ·  22,819 demo tics  ·  MAP30 - 0:21.43 (9:42)  K:  1/1    I:  1/6    S: 0/0
+Inputs match through MAP30 tic 279. The saving is 55 tics, or 2 scored seconds.
+Without side shot  ·  both engines agree  ·  22,764 demo tics  ·  MAP29 - 0:32.83 (9:21)  K: 28/107  I:  0/25   S: 0/0
+PASS. Both ports finish MAP30 in the 9:40 run. Removing one fire input prevents the finish.

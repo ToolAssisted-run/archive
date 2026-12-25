@@ -1,0 +1,71 @@
+{
+ "id": "M100243",
+ "game": "pc/doom-ii-hell-on-earth",
+ "category": {
+  "goal": "uv-speed"
+ },
+ "authors": [
+  {
+   "user": "almostmatt1"
+  },
+  {
+   "user": "Zero Master"
+  },
+  {
+   "user": "ChaseWNorton"
+  }
+ ],
+ "tools": [],
+ "duration": 580.0,
+ "movie": {
+  "file": "M100243.lmp",
+  "format": "lmp",
+  "sha1": "59eab1b2b3e3ee24f947c13f2fb3d7a12ffd62a4",
+  "frames": 22764,
+  "rerecords": null,
+  "start": "power-on",
+  "fps": 35.0029869215506
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chocolate Doom 3.1.1 (custom input search with OpenAI Codex), XDRE 2.20 and 2.22a (original run)",
+  "files": [
+   {
+    "name": "DOOM2.WAD",
+    "sha1": "7ec7652fcfce8ddc6e801839291f0e28ef1d5ae7"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=erZHD-NbPKA"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/doom2-940-splits.txt",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/verification.txt",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-25T09:07:23Z",
+ "submittedBy": "ChaseWNorton",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2371,
+  "url": "https://forum.toolassisted.run/t/2371"
+ }
+}
