@@ -18,6 +18,8 @@ on:
   schedule:
     - cron: '17 4 * * *'
 
+permissions: {}
+
 jobs:
   # Nothing gates this and nothing precedes it: every second here is a second
   # between a member's act and the site showing it. The archivist fires the
@@ -27,6 +29,7 @@ jobs:
   rebuild-site:
     if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - name: Tell the website to rebuild
         env:
@@ -42,9 +45,13 @@ jobs:
   sweep:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          persist-credentials: false
       - name: Validate the content
         run: |
-          pip install --quiet jsonschema
+          pip install --quiet jsonschema==4.26.0
           python3 validate.py

@@ -132,6 +132,7 @@ def save_zip_check(data, rom_sha1=''):
     count what really comes out, because a header can lie about its size.
     """
     import io
+    import stat
     import zipfile
     try:
         zf = zipfile.ZipFile(io.BytesIO(data))
@@ -153,6 +154,8 @@ def save_zip_check(data, rom_sha1=''):
             if (name.startswith(('/', '\\')) or ':' in name or '\x00' in name
                     or any(p in ('', '.', '..') for p in parts)):
                 return f'has the unsafe name {name[:40]!r}', 0, 0
+            if stat.S_ISLNK(i.external_attr >> 16):
+                return f'holds {name[:40]!r}, which is a symbolic link', 0, 0
             if i.flag_bits & 0x1:
                 return f'holds {name[:40]!r}, which is encrypted', 0, 0
             ext = pathlib.PurePosixPath(parts[-1]).suffix.lower()
