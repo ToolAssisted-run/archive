@@ -26,7 +26,7 @@
   "emulator": ""
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -57,6 +57,16 @@
    "date": "2026-12-25",
    "at": "2026-12-25T15:41:03Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T15:47:08Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "The author quickly wins a 2-player match, then passes Master ladder as Striker in a variative manner. There are a lot of blank input (since the frame 39011) which can be trimmed."
   }
  ]
 }
