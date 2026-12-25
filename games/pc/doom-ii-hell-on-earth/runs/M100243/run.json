@@ -41,7 +41,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -81,6 +81,16 @@
    "date": "2026-12-25",
    "at": "2026-12-25T11:00:26Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T11:02:15Z",
+   "screenshot": "reproductions/1-Dimon12321.jpg",
+   "emulator": "DSDA-Doom 0.27.5",
+   "notes": "You can either drag-n-drop doom2.wad and M100243.lmp onto dsda-doom.exe or make a shortcut of this exe and paste these arguments into \"Target\" field to the end: ` -iwad doom2.wad -playdemo M100243.lmp`"
   }
  ]
 }
