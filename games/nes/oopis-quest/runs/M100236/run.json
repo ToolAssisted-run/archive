@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -47,5 +47,13 @@
  "forum": {
   "topicId": 2359,
   "url": "https://forum.toolassisted.run/t/2359"
- }
+ },
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T12:28:35Z",
+   "expert": true
+  }
+ ]
 }
