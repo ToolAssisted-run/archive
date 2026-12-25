@@ -1,0 +1,51 @@
+{
+ "id": "M100247",
+ "game": "nes/who-framed-roger-rabbit",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 220.387,
+ "movie": {
+  "file": "M100247.fm2",
+  "format": "fm2",
+  "sha1": "89de27846b74e209052ea73052d1659b13c1d807",
+  "frames": 13245,
+  "rerecords": 10340,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "Who Framed Roger Rabbit (U).nes",
+    "sha1": "2d0637add8d84be3e1cb754a91346afa502904cd"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/yFw85PJ67p4"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-24",
+ "submitted": "2026-12-25T15:15:48Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2376,
+  "url": "https://forum.toolassisted.run/t/2376"
+ }
+}
