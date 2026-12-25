@@ -1,0 +1,16 @@
+DOOM II UV-Speed TAS · 9:32 IGT · 25 December 2026
+Local playback checks by ChaseWNorton with OpenAI Codex
+DOOM2.WAD v1.9 · MD5 25e1459ca71d321525f84628f45ca8cd
+9:32 demo · SHA-256 568290b416c5cfda458c829c5f8ddb10c435f487d6428a60b1f97e15eac4de8a
+22,536 inputs at 35 tics per second. Single player, Ultra-Violence, MAP01 through MAP30.
+Stock DSDA-Doom 0.30.2 at complevel 2 and Chocolate Doom 3.1.1 agree on all 30 scored splits.
+The first change from the previous 9:40 demo is on MAP22 tic 192. MAP30 inputs match.
+Scored gains over 9:40 are one second on MAP22, one on MAP27 and six on MAP29.
+The 9:33 comparison below is an intermediate build. The two controls each remove a single fire input.
+
+9:32  ·  both engines agree  ·  22,536 demo tics  ·  MAP30 - 0:19.86 (9:32)  K:  1/1    I:  1/6    S: 0/0
+9:33  ·  both engines agree  ·  22,572 demo tics  ·  MAP30 - 0:19.86 (9:33)  K:  1/1    I:  1/6    S: 0/0
+The inputs first change on MAP29 tic 491. All MAP30 inputs match the 9:33 replay.
+No MAP27 BFG  ·  both engines agree  ·  22,536 demo tics  ·  MAP26 - 0:25.69 (8:31)  K: 20/72   I:  8/58   S: 0/4
+No MAP29 rocket  ·  both engines agree  ·  22,536 demo tics  ·  MAP28 - 0:06.71 (8:47)  K:  0/111  I:  0/25   S: 0/7
+PASS. Both engines agree on 9:32 and each control stalls at the expected map.
