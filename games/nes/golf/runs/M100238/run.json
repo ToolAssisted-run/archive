@@ -1,0 +1,51 @@
+{
+ "id": "M100238",
+ "game": "nes/golf",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 289.54,
+ "movie": {
+  "file": "M100238.bk2",
+  "format": "bk2",
+  "sha1": "48a998a9603e4e318b970f4b51396e8e81819cfc",
+  "frames": 17401,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Golf (USA, Asia) (En).nes",
+    "sha1": "e4d19030b4b165e880e9e376211dcbc1a7ae0e01"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/124AQyW7NC4"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-14",
+ "submitted": "2026-12-25T02:12:19Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2363,
+  "url": "https://forum.toolassisted.run/t/2363"
+ }
+}
