@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "game-a-25-loopz",
+     "label": "Game A \u2014 25 Loopz",
+     "rule": "Complete 25 loops in Game A as fast as possible. Timing starts from power-on and ends on the last input required to complete the 25th loop. RNG manipulation is allowed. Only standard controller inputs are permitted. ROM and RAM modifications are prohibited."
+    }
+   ]
+  }
+ ]
+}
