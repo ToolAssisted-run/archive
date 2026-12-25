@@ -1,0 +1,51 @@
+{
+ "id": "M100240",
+ "game": "nes/baseball",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 422.421,
+ "movie": {
+  "file": "M100240.bk2",
+  "format": "bk2",
+  "sha1": "859deaee85077bc70a21bfe0f0882befc032b538",
+  "frames": 25387,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Baseball (USA, Europe).nes",
+    "sha1": "c800bbf3e32e7d2e3378decbae3a8ea1930d875e"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/rMDGC_EPVxc"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-08",
+ "submitted": "2026-12-25T02:33:07Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2368,
+  "url": "https://forum.toolassisted.run/t/2368"
+ }
+}
