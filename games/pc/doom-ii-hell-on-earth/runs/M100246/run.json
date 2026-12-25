@@ -41,7 +41,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -81,6 +81,15 @@
    "date": "2026-12-25",
    "at": "2026-12-25T16:57:38Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T16:58:00Z",
+   "screenshot": "reproductions/1-Dimon12321.jpg",
+   "emulator": "DSDA-Doom 0.27.5"
   }
  ]
 }
