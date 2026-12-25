@@ -18,7 +18,7 @@
  },
  "status": {
   "reproduced": "not-applicable",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -40,6 +40,15 @@
    "user": "Dimon12321",
    "date": "2026-12-21",
    "at": "2026-12-21T20:05:14Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T11:07:47Z",
+   "expert": true,
+   "notes": "The author passes 4 worlds (22 levels in total) in kid's mode and enters their nickname in the end on the scoreboard"
   }
  ]
 }
