@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-25",
    "at": "2026-12-25T16:36:00Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-25",
+   "at": "2026-12-25T16:38:40Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "That was difficult to pick the right moment for verification. A gets 0 score in the end, while D gets either 1 (this TAS) or X (TASVideos publication)."
   }
  ]
 }
