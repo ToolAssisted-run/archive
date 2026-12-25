@@ -1,0 +1,74 @@
+{
+ "id": "M100245",
+ "game": "nes/ninja-gaiden",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 650.296,
+ "movie": {
+  "file": "M100245.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "ef1a03b03c5f95ad42fa0c0eb65c073a37dfb719",
+  "frames": 39082,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk caa08140)",
+  "files": [
+   {
+    "name": "Ninja Gaiden (U) [!].nes",
+    "sha1": "ca513f841d75efeb33bb8099fb02beeb39f6bb9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/skfcF2JIap8"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Hcn3olkx6Tw",
+   "title": "Comparison Movie",
+   "description": "vs https://tasvideos.org/4751M",
+   "thumbnail": "alt-ee7f46a638a8.jpg"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/p6AaNvs4kTA",
+   "title": "Improvement Highlights",
+   "description": "What's improved",
+   "thumbnail": "alt-4fa8a2e70ee9.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/NinjaGaiden_USA_WR_39082f.fm2",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/NinjaGaiden_USA_WR_39082f.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-25T11:04:00Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2374,
+  "url": "https://forum.toolassisted.run/t/2374"
+ }
+}
