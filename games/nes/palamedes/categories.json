@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "tournament",
+     "label": "Tournament",
+     "rule": "Complete Tournament mode using the 3 SET setting as fast as possible. Defeat all four opponents. Timing starts from power-on and ends on the last required input."
+    }
+   ]
+  }
+ ]
+}
