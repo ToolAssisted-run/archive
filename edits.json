@@ -14041,6 +14041,17 @@
    "date": "2026-12-25",
    "at": "2026-12-25T11:25:26Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "pc/the-ultimate-doom:uv-speed/episode-3-inferno",
+   "field": "added",
+   "from": "",
+   "to": "Episode 3 \u2013 Inferno",
+   "by": "ChaseWNorton",
+   "date": "2026-12-26",
+   "at": "2026-12-26T02:58:44Z",
+   "reason": "Created it."
   }
  ]
 }

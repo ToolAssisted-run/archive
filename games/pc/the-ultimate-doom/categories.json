@@ -7,7 +7,14 @@
     {
      "key": "uv-speed",
      "label": "UV-Speed",
-     "rule": "Complete the game or the specified episode as fast as possible on Ultra-Violence (skill 4). For episode runs, add the whole seconds shown for each map, excluding intermissions."
+     "rule": "Complete the game or the specified episode as fast as possible on Ultra-Violence (skill 4). For episode runs, add the whole seconds shown for each map, excluding intermissions.",
+     "subcategories": [
+      {
+       "key": "episode-3-inferno",
+       "label": "Episode 3 \u2013 Inferno",
+       "rule": "Complete Inferno in a single-player demo on Ultra-Violence (skill 4), starting on E3M1 and finishing E3M8. Rank by the sum of whole in-game seconds for the maps played. Exclude intermissions."
+      }
+     ]
     }
    ]
   }
