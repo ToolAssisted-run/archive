@@ -1,5 +1,9 @@
 {
  "title": "VS. Pinball",
  "system": "arcade",
- "tasvideosGameId": 2462
+ "tasvideosGameId": 2462,
+ "forum": {
+  "topicId": 2389,
+  "url": "https://forum.toolassisted.run/t/2389"
+ }
 }
