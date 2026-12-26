@@ -1,0 +1,31 @@
+Doom II v1.9  |  UV-Speed  |  9:18 IGT  |  MAP01 to MAP30
+almostmatt1, ChaseWNorton, Zero Master
+22,074 demo tics including intermissions and the ending, 20,355 gameplay tics.
+Single player. Ultra-Violence. No additional WADs or turbo.
+
+Replay SHA-256
+0930d86158ffc378790b293bbf0405057213dbf82ccbe13db0e5c2cc487d2ec0
+DOOM2.WAD v1.9 MD5
+25e1459ca71d321525f84628f45ca8cd
+
+Playback
+dsda-doom -iwad DOOM2.WAD -complevel 2 -noautoload -playdemo doom2-918.lmp
+
+Stock DSDA-Doom 0.30.2 and Chocolate Doom 3.1.1 agreed on all 30 maps
+and their whole-second times. DSDA-Doom identified UV Speed.
+9:18  ·  both engines agree  ·  22,074 demo tics  ·  MAP30 - 0:18.77 (9:18)  K:  1/1    I:  1/6    S: 0/0
+
+Gameplay tics compared with M100251 (9:19)
+MAP04    586 to 585     1 saved    16 seconds both times
+MAP05    656 to 655     1 saved    18 seconds both times
+MAP28    235 to 232     3 saved     6 seconds both times
+MAP29    944 to 942     2 saved    26 seconds both times
+MAP30    695 to 657    38 saved    19 to 18 seconds
+All other splits match. Net gain of 45 gameplay tics and one in-game
+second. The final 179 demo tics show the result after MAP30 ends.
+
+The camera pass preserves every button byte. Position, momentum, health,
+armor, ammunition, weapon state and RNG index match the unsmoothed 9:18
+on every gameplay tic. Turns of 90 degrees or more fell from 173 to 58,
+excluding the first tic of each map. The recording uses Smooth Playback
+at a factor of 3 with game sound effects and no music.
