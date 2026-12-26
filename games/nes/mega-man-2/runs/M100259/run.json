@@ -1,0 +1,57 @@
+{
+ "id": "M100259",
+ "game": "nes/mega-man-2",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "cattn"
+  },
+  {
+   "user": "Shinryuu"
+  }
+ ],
+ "tools": [],
+ "duration": 203.631,
+ "movie": {
+  "file": "M100259.bk2",
+  "format": "bk2",
+  "sha1": "a5a65531b9a4c1e2d940168883e415b9095974bc",
+  "frames": 12238,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Rockman 2 - Dr. Wily no Nazo (Japan).nes",
+    "sha1": "fb51875d1ff4b0deee97e967e6434ff514f3c2f2"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/26_wl2BBcXI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-26T22:26:31Z",
+ "submittedBy": "cattn",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2402,
+  "url": "https://forum.toolassisted.run/t/2402"
+ }
+}
