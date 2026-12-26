@@ -1,0 +1,54 @@
+{
+ "id": "M100260",
+ "game": "nes/super-mario-bros",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "Latiel"
+  },
+  {
+   "user": "Mikola Lysenko"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M100260.bk2",
+  "format": "bk2",
+  "sha1": "557ed2e6d0644658f20c9d20c4188c4abf5547b4",
+  "frames": 16993,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "Injects Bad Apple as a fully playable level into SMB using ACE",
+ "contract": {
+  "emulator": "BizHawk 2.11.1",
+  "files": [
+   {
+    "name": "Super Mario Bros. (World).nes",
+    "sha1": "33d23c2f2cfa4c9efec87f7bc1321ce3ce6c89bd"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/pxG8700-Uqo"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-26T22:51:28Z",
+ "submittedBy": "Latiel",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2403,
+  "url": "https://forum.toolassisted.run/t/2403"
+ }
+}
