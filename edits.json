@@ -14052,6 +14052,17 @@
    "date": "2026-12-26",
    "at": "2026-12-26T02:58:44Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "n64/super-mario-64:1-key",
+   "field": "added",
+   "from": "",
+   "to": "1 key",
+   "by": "mochi64",
+   "date": "2026-12-26",
+   "at": "2026-12-26T18:48:19Z",
+   "reason": "Created it."
   }
  ]
 }

@@ -8,6 +8,11 @@
      "key": "fastest-completion",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "1-key",
+     "label": "1 key",
+     "rule": "just get the key in the basement. no stars"
     }
    ]
   }
