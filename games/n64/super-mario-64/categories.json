@@ -12,7 +12,13 @@
     {
      "key": "1-key",
      "label": "1 key",
-     "rule": "just get the key in the basement. no stars"
+     "rule": "just get the key in the basement. no stars",
+     "subcategories": [
+      {
+       "key": "any",
+       "label": "any%"
+      }
+     ]
     }
    ]
   }
