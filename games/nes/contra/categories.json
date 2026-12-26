@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "1-player-any",
+     "label": "1 player, any%",
+     "rule": "Finish the game as fast as possible using a single player"
+    }
+   ]
+  }
+ ]
+}
