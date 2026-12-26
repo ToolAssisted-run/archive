@@ -1,0 +1,51 @@
+{
+ "id": "M100254",
+ "game": "nes/palamedes",
+ "category": {
+  "goal": "tournament"
+ },
+ "authors": [
+  {
+   "user": "Demian_Neville"
+  }
+ ],
+ "tools": [],
+ "duration": 291.586,
+ "movie": {
+  "file": "M100254.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "95360496279fbbca1878b115c13c2294acd0321f",
+  "frames": 17524,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Chimera commit 7ce0f3e90a2d (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Palamedes (Japan).nes",
+    "sha1": "889f77385d42ed0be04c3a36b556838ac5dae85d"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/gHIUyMUVHw4"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-26T10:21:06Z",
+ "submittedBy": "Demian_Neville",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2394,
+  "url": "https://forum.toolassisted.run/t/2394"
+ }
+}
