@@ -1,0 +1,69 @@
+{
+ "id": "M100253",
+ "game": "nes/contra",
+ "category": {
+  "goal": "1-player-any"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  },
+  {
+   "user": "Mars608"
+  },
+  {
+   "user": "aiqiyou"
+  }
+ ],
+ "tools": [],
+ "duration": 528.18,
+ "movie": {
+  "file": "M100253.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "d298b57e422a56c5cbb2adc98524b804af5a5023",
+  "frames": 31743,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk b8a9f5bd)",
+  "files": [
+   {
+    "name": "Contra (J).nes",
+    "sha1": "376836361f404c815d404e1d5903d5d11f4eff0e"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/uQlYYV45exM"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/FUxbJD-EMqg",
+   "title": "Improvement Highlight",
+   "description": "Shows where the frame was saved",
+   "thumbnail": "alt-52dffb49f6ac.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/contra-31743.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-26T09:38:08Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2385,
+  "url": "https://forum.toolassisted.run/t/2385"
+ }
+}
