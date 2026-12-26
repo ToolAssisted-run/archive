@@ -1,0 +1,54 @@
+{
+ "id": "M100258",
+ "game": "nes/contra",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "cattn"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M100258.bk2",
+  "format": "bk2",
+  "sha1": "ad59a29beba89a88a2fdf820d16a45299c3c8abc",
+  "frames": 4592,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "2 player, any%",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Contra (USA).nes",
+    "sha1": "c9ea66bb7cb30ad5343f1721b1d4d3219859319b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/HlV9qZ-iChc"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-26T22:09:11Z",
+ "submittedBy": "cattn",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2400,
+  "url": "https://forum.toolassisted.run/t/2400"
+ }
+}
