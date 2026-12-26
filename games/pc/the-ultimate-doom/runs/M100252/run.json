@@ -1,0 +1,78 @@
+{
+ "id": "M100252",
+ "game": "pc/the-ultimate-doom",
+ "category": {
+  "goal": "uv-speed",
+  "sub": "episode-3-inferno"
+ },
+ "authors": [
+  {
+   "user": "Akse"
+  },
+  {
+   "user": "A_CyberAttack"
+  },
+  {
+   "user": "RockyGaming4725"
+  },
+  {
+   "user": "ChaseWNorton"
+  },
+  {
+   "user": "ClumsyDoomer"
+  }
+ ],
+ "tools": [],
+ "duration": 164.0,
+ "movie": {
+  "file": "M100252.lmp",
+  "format": "lmp",
+  "sha1": "208f6b8edda13c0c3d6f1cac84c3fdbd06e08c56",
+  "frames": 6310,
+  "rerecords": null,
+  "start": "power-on",
+  "fps": 35.0029869215506
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chocolate Doom 3.1.1 (custom input search and camera smoothing with OpenAI Codex), DSDA-Doom 0.30.2 (playback, complevel 3)",
+  "files": [
+   {
+    "name": "DOOM.WAD",
+    "sha1": "9b07b02ab3c275a6a7570c3f73cc20d63a0e3833"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/HtorDBV4uww"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/e3x244-splits.txt",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/e3x244-verification.txt",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-26T03:01:12Z",
+ "submittedBy": "ChaseWNorton",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2383,
+  "url": "https://forum.toolassisted.run/t/2383"
+ }
+}

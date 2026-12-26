@@ -1,0 +1,71 @@
+The Ultimate Doom v1.9  |  Inferno  |  UV-Speed TAS  |  2:44 IGT
+E3M1 to E3M8, single player, Ultra-Violence, no additional WADs or turbo.
+Akse, A_CyberAttack, RockyGaming4725 and ChaseWNorton.
+Akse credits ClumsyDoomer for the E3M7 rocket jump edits.
+
+Replay SHA-256
+dd4b3e4b0cb7d10119f2cac49026f0ed5eaeb1444923fcafa173084eb1a6aff6
+DOOM.WAD v1.9 SHA-1
+9b07b02ab3c275a6a7570c3f73cc20d63a0e3833
+
+Playback
+dsda-doom -iwad DOOM.WAD -complevel 3 -noautoload -playdemo e3x244.lmp
+Use the filename of the downloaded LMP if the archive renamed it.
+
+Local checks
+Stock DSDA-Doom 0.30.2 recorded all eight finishes as UV Speed.
+Stock Chocolate Doom 3.1.1 played the full file in Ultimate Doom mode.
+All seven intermissions reported by Chocolate Doom matched DSDA-Doom
+for whole-second time, kills, items and secrets. DSDA-Doom recorded
+E3M8 in 7.86 and the final scoreboard shows 2:44.
+
+Scoring
+6,310 demo tics including intermissions and final scoreboard.
+5,945 gameplay tics at 35 Hz. Sum whole seconds per map.
+16 + 12 + 21 + 31 + 18 + 22 + 37 + 7 = 164 seconds.
+
+The camera pass preserved buttons, movement, RNG index, health, armor,
+weapon state and ammunition on all 5,945 gameplay tics. Turns of 90
+degrees or more dropped from 28 to 6, excluding each map's first tic.
+The recording uses DSDA-Doom Smooth Playback at 3, with game sound
+effects and music off.
+
+Credits and input history
+-------------------------
+Akse, A_CyberAttack, RockyGaming4725 and ChaseWNorton
+
+This is an edit of existing TAS demos. Akse's 2:55 episode is the base.
+The individual map demos from A_CyberAttack and RockyGaming4725 supply
+the faster E3M1 and E3M5. The input authors are credited for the work
+reused here. ChaseWNorton directed this project with OpenAI Codex,
+which searched inputs, assembled the run and checked playback.
+
+* Akse supplied the episode route and the full inputs on E3M3 and
+  E3M6-E3M8. Akse credits ClumsyDoomer for the E3M7 rocket jump edits.
+* E3M1 uses A_CyberAttack's 16.57 demo, which credits Claude assistance.
+  We changed five commands near the exit to set up the next level.
+* E3M2 was rebuilt for this episode. Two pistol hits on a shotgunner
+  give us the shotgun on tic 36. We take green armor on tic 85 and
+  recover the blue skull. The approach to the blue door and the switch
+  gets us out on tic 451 with 101 health, 100 armor and four shells.
+  This matches Akse's 12.89 split and sets up the original E3M3 inputs.
+* E3M4 uses Akse's inputs through tic 1010. The revised ending adds
+  three tics and equips the pistol for E3M5, still scoring 31 seconds.
+* E3M5 uses RockyGaming4725's 18.66 demo. We changed the ending to
+  equip the rocket launcher and synchronize E3M6.
+* The faster E3M1 saves eight scored seconds and E3M5 saves three.
+
+Thanks to almostmatt1 for suggesting angle transposition and smoother
+playback on our Doom II project. We changed facing and movement inputs
+where they preserve the same motion. All gameplay tics matched the
+unsmoothed version for position, velocity, RNG, buttons, weapons,
+health, armor, ammunition and timing.
+
+Source demos
+------------
+Akse, Inferno 2:55
+https://dsdarchive.com/files/demos/doom/43820/ep3x255.zip
+A_CyberAttack, E3M1 16.57
+https://dsdarchive.com/files/demos/doom/121278/e3m1x1657.zip
+RockyGaming4725, E3M5 18.66
+https://dsdarchive.com/files/demos/doom/118300/e3m5x1866.zip
