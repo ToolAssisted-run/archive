@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "uv-speed",
+     "label": "UV-Speed",
+     "rule": "Complete the game or the specified episode as fast as possible on Ultra-Violence (skill 4). For episode runs, add the whole seconds shown for each map, excluding intermissions."
+    }
+   ]
+  }
+ ]
+}
