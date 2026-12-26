@@ -14129,6 +14129,17 @@
    "date": "2026-12-26",
    "at": "2026-12-26T22:19:16Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100258",
+   "field": "goalDescription",
+   "from": "2 player, any%",
+   "to": "game end glitch",
+   "by": "cattn",
+   "date": "2026-12-26",
+   "at": "2026-12-26T22:27:47Z",
+   "reason": "The author's own revision."
   }
  ]
 }
