@@ -1,0 +1,51 @@
+{
+ "id": "M100257",
+ "game": "nes/yoshi",
+ "category": {
+  "goal": "a-type-full-game"
+ },
+ "authors": [
+  {
+   "user": "Demian_Neville"
+  }
+ ],
+ "tools": [],
+ "duration": 174.962,
+ "movie": {
+  "file": "M100257.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "f24e741772288ab41c0146a598a31879cd04484c",
+  "frames": 10515,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Chimera commit 7ce0f3e90a2d (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Yoshi (USA).nes",
+    "sha1": "71cc02d4a005c6ad71f1fbf2b3ccd890d65056a3"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=g63LXq0oWhE"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-26T18:57:49Z",
+ "submittedBy": "Demian_Neville",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2399,
+  "url": "https://forum.toolassisted.run/t/2399"
+ }
+}
