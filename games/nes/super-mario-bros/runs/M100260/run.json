@@ -24,7 +24,7 @@
  "thumbnail": "thumb.jpg",
  "goalDescription": "Injects Bad Apple as a fully playable level into SMB using ACE",
  "contract": {
-  "emulator": "BizHawk 2.11.1 (Core: BizHawk 2.11.1 (Core: SubNESHawk))",
+  "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
   "files": [
    {
     "name": "Super Mario Bros. (World).nes",

@@ -14151,6 +14151,17 @@
    "date": "2026-12-26",
    "at": "2026-12-26T22:56:46Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "emulator",
+   "from": "BizHawk 2.11.1 (Core: BizHawk 2.11.1 (Core: SubNESHawk))",
+   "to": "BizHawk 2.11.1 (Core: SubNESHawk)",
+   "by": "Latiel",
+   "date": "2026-12-26",
+   "at": "2026-12-26T22:56:59Z",
+   "reason": "The author's own revision."
   }
  ]
 }
