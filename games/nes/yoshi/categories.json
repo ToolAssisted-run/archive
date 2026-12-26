@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "a-type-full-game",
+     "label": "A-Type \u2014 Full Game",
+     "rule": "Complete levels 1 to 5 in A-Type mode as fast as possible."
+    }
+   ]
+  }
+ ]
+}
