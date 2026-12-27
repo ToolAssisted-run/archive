@@ -435,5 +435,11 @@
   "fps": 60.0,
   "createdBy": "ItsUnknownBR",
   "createdAt": "2026-12-11"
+ },
+ "chip8": {
+  "name": "Chip8",
+  "fps": 60.0,
+  "createdBy": "TASVideosParaAndroid",
+  "createdAt": "2026-12-27"
  }
 }
