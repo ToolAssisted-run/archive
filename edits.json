@@ -14415,6 +14415,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T17:43:23Z",
    "reason": "Fixing co-authorship"
+  },
+  {
+   "kind": "category",
+   "key": "nes/metroid:credits-warp",
+   "field": "added",
+   "from": "",
+   "to": "Credits Warp",
+   "by": "RandyCabbage",
+   "date": "2026-12-27",
+   "at": "2026-12-27T20:19:01Z",
+   "reason": "Created it."
   }
  ]
 }

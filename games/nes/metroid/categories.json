@@ -8,6 +8,11 @@
      "key": "baseline",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "credits-warp",
+     "label": "Credits Warp",
+     "rule": "Reach the ending and credits as fast as possible from power-on by any means, including passwords and arbitrary code execution. The game does not have to be played through. Timing ends at the last input needed to reach the credits."
     }
    ]
   }
