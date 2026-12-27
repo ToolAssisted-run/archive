@@ -7,9 +7,6 @@
  "authors": [
   {
    "user": "Latiel"
-  },
-  {
-   "user": "Mikola Lysenko"
   }
  ],
  "tools": [],
@@ -86,5 +83,6 @@
    "at": "2026-12-27T11:20:13Z",
    "post": 4
   }
- ]
+ ],
+ "derivedFrom": "This movie is based on previous research by Mikola Lysenko https://x.com/MikolaLysenko/status/2136352684441764017"
 }

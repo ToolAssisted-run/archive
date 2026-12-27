@@ -14393,6 +14393,28 @@
    "date": "2026-12-27",
    "at": "2026-12-27T17:19:19Z",
    "reason": "Fixing co-authorship"
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "authors",
+   "from": "Latiel, Mikola Lysenko",
+   "to": "Latiel",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:43:23Z",
+   "reason": "Fixing co-authorship"
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "derivedFrom",
+   "from": "",
+   "to": "This movie is based on previous research by Mikola Lysenko https://x.com/MikolaLysenko/status/2136352684441764017",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:43:23Z",
+   "reason": "Fixing co-authorship"
   }
  ]
 }
