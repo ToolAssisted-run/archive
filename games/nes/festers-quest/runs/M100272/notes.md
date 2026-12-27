@@ -11,7 +11,6 @@ This is the fastest run with these glitches we know of.
 ## Other runs
 - [TASVideos 2949M](https://tasvideos.org/2949M) by ars4326 (70,845 input frames, 19:38.81) leaves these glitches out by choice and plays all five buildings. It is a different kind of run, so we don't compare the two.
 - Runs with glitches that we found: tool-assisted, [11:54](https://www.youtube.com/watch?v=YSDJ5FF_Gv4) without nooses by Mogwai_Ren (2022) and [12:38.633](https://www.youtube.com/watch?v=RL1BUMaspx8) by Burb (2023); in real time, 12:17 by [Dacidbro](https://www.speedrun.com/festersquest/runs/yorkpqdy) (2021) and [Bydeezdad707](https://www.speedrun.com/festersquest/runs/y60ql56y) (2022). Each time is by its own clock.
-- A video called "Fester's Quest TAS in 5 Minutes" was [posted in 2010](https://forum.speeddemosarchive.com/post/festers_quest_tas_in_5_minutes.html). It is no longer public and we found no movie file of it, so we can't compare with it.
 
 ## Checks
 Replayed from a cold power-on in BizHawk 2.11.1 (NesHawk) to the start of the ending. Left and Right, or Up and Down, are never pressed together. The encode was drawn by our own emulator from the same movie and checked against BizHawk to its last frame.
