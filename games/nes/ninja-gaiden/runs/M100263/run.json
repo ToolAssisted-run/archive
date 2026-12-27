@@ -1,0 +1,74 @@
+{
+ "id": "M100263",
+ "game": "nes/ninja-gaiden",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  },
+  {
+   "user": "Scumtron"
+  },
+  {
+   "user": "ChaseWNorton"
+  }
+ ],
+ "tools": [],
+ "duration": 650.279,
+ "movie": {
+  "file": "M100263.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "2cae12b2e05450a28c26472fe5fc68e492caee79",
+  "frames": 39081,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "mature-violence",
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk caa08140)",
+  "files": [
+   {
+    "name": "Ninja Gaiden (U).nes",
+    "sha1": "ca513f841d75efeb33bb8099fb02beeb39f6bb9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/b0oQZFvCo5c"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/ninja-gaiden-39081-verification.txt",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/ninja-gaiden-39081-splits.csv",
+   "role": "submitted attachment"
+  },
+  {
+   "file": "attachments/camera-39081.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-27T07:19:04Z",
+ "submittedBy": "ChaseWNorton",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2406,
+  "url": "https://forum.toolassisted.run/t/2406"
+ }
+}

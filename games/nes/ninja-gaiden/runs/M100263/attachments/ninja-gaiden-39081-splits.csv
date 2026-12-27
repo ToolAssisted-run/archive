@@ -1,0 +1,16 @@
+Event,M100245 frame (zero based),New frame (zero based),Frames earlier
+Enemy boost,36133,36132,1
+First kick after boost,36134,36133,1
+Exit VI-3c,36434,36433,1
+First movement in VI-3d,36457,36456,1
+Climb ladder,36458,36457,1
+Kick across gap,36521,36520,1
+Gain ten ninja power,36764,36763,1
+Fire Wheel pickup,37082,37075,7
+Fire Wheel throw,37107,37098,9
+Masked Devil room,37123,37122,1
+First Fire Wheel hit,37285,37274,11
+Second Fire Wheel hit,37291,37279,12
+Masked Devil defeated,37336,37335,1
+Jaquio defeated,38185,38184,1
+Jashin defeated,39081,39080,1

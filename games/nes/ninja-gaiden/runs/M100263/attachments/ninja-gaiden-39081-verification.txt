@@ -1,0 +1,25 @@
+Local checks on QuickerNesHawk caa08140, tools/nesReplay.cpp, NTSC, power-on
+US cartridge SHA-1 ca513f841d75efeb33bb8099fb02beeb39f6bb9c
+M100245 project SHA-1 ef1a03b03c5f95ad42fa0c0eb65c073a37dfb719
+Candidate project SHA-1 2cae12b2e05450a28c26472fe5fc68e492caee79
+Chimera, BK2 and SOL input streams matched. Each replay below adds 600 neutral inputs after the last recorded button.
+
+M100245 | 39082 recorded inputs | Zero-based boss defeat frames [2553, 9077, 13822, 21374, 29311, 37336, 38185, 39081]
+Final recorded input | Room 47 | Ryu HP 16 | Boss HP 0
+After 600 neutral frames | Room 47 | Ryu HP 16 | Boss HP 0 | Clock seconds 0
+SHA-256 of 2048 bytes of RAM per frame through final recorded input 10fc434c77504b64d1425a4e9560a3f5621fd3a514638f33435bab707a03d313
+
+Candidate | 39081 recorded inputs | Zero-based boss defeat frames [2553, 9077, 13821, 21373, 29311, 37335, 38184, 39080]
+Final recorded input | Room 47 | Ryu HP 16 | Boss HP 0
+After 600 neutral frames | Room 47 | Ryu HP 16 | Boss HP 0 | Clock seconds 0
+SHA-256 of 2048 bytes of RAM per frame through final recorded input 37daef37e50dd03ec9bdb3aa370a4182ad2f4702e74ec83b99386d23c89bfc12
+
+Candidate without last B | 39080 recorded inputs | Zero-based boss defeat frames [2553, 9077, 13821, 21373, 29311, 37335, 38184]
+Final recorded input | Room 47 | Ryu HP 16 | Boss HP 1
+After 600 neutral frames | Room 35 | Ryu HP 16 | Boss HP 16 | Clock seconds 149
+SHA-256 of 2048 bytes of RAM per frame through final recorded input 58b3a1ffcf51743a7e2798a6dcfd2cf58e728c328364616b8ed6ea1316cd13f9
+
+M100245 matched the earlier reference replay for all 39,082 frames.
+Candidate matched the first power-on replay for all 3,881 recorded snapshots from frame 35,800 through 39,680 inclusive, including the 600 neutral frames.
+Both candidate tests agreed through frame 39,079. Without the final B press, Jashin had 1 HP at frame 39,080. No subsequent boss defeat occurred during 600 neutral frames.
+All checks passed locally. Archive verification is separate.
