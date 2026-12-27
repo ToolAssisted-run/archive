@@ -1,0 +1,52 @@
+{
+ "id": "M100261",
+ "game": "nes/super-mario-bros-2",
+ "category": {
+  "goal": "game-end-glitch-high-frequency"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 0.333,
+ "movie": {
+  "file": "M100261.bk2",
+  "format": "bk2",
+  "sha1": "fc4dc90a654f9296eacb6eb271b5f45058794a13",
+  "frames": 802,
+  "rerecords": 0,
+  "start": "power-on",
+  "fps": 2419.6555218142335
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
+  "files": [
+   {
+    "name": "Super Mario Bros. 2 (USA).nes",
+    "sha1": "d3f8cfd7822c1cf634c2132009f877b44244850f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/JV2zGRzlDwI"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-27T00:34:28Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2404,
+  "url": "https://forum.toolassisted.run/t/2404"
+ }
+}
