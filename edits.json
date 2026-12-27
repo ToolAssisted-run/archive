@@ -14228,6 +14228,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T06:41:19Z",
    "reason": "adjusting category"
+  },
+  {
+   "kind": "category",
+   "key": "nes/super-mario-bros:ace",
+   "field": "added",
+   "from": "",
+   "to": "ACE",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:43:57Z",
+   "reason": "creating ACE category"
   }
  ]
 }

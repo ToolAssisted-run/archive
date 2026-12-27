@@ -48,6 +48,20 @@
      "key": "minimum-a-presses",
      "label": "minimum A presses",
      "rule": "Complete the game in the fastest time while pressing A in the minimum amount possible."
+    },
+    {
+     "key": "ace",
+     "label": "ACE",
+     "rule": "Free-form artistic use of arbitrary code execution",
+     "metrics": [
+      {
+       "key": "no-ranking-put-zero",
+       "label": "No Ranking (Put Zero)",
+       "type": "number",
+       "better": "higher",
+       "unit": "No Ranking"
+      }
+     ]
     }
    ]
   }
