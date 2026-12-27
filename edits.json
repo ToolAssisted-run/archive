@@ -14195,6 +14195,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T06:27:09Z",
    "reason": "fixing the category"
+  },
+  {
+   "kind": "category",
+   "key": "nes/contra:game-end-glitch",
+   "field": "added",
+   "from": "",
+   "to": "game end glitch",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:27:57Z",
+   "reason": "Created it."
   }
  ]
 }
