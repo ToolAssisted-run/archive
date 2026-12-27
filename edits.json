@@ -14360,6 +14360,39 @@
    "date": "2026-12-27",
    "at": "2026-12-27T17:14:39Z",
    "reason": "Testing the new credit attribution mechanics"
+  },
+  {
+   "kind": "run",
+   "key": "M100256",
+   "field": "authors",
+   "from": "mochi64, Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Dabs, Gaehne D, Eru, sm64expert, dar gos, Superdavo0001, IsaacA, Alexpalix1, Crackhex, Manama, Krithalith, frKieran, FeijoadaMolhada, ChouxZi3, tesserakt, DyllonStej, Frame, MICKEY_Vis11189, roblox8192, RSw, SammerZ, Xand",
+   "to": "mochi64",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:19:19Z",
+   "reason": "Fixing co-authorship"
+  },
+  {
+   "kind": "run",
+   "key": "M100256",
+   "field": "derivedFrom",
+   "from": "",
+   "to": "This movie is based on a previous work from (1) https://tasvideos.org/4490M by Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Dabs, Gaehne D, Eru, sm64expert, dar gos, Superdavo0001 & IsaacA; (2) https://tasvideos.org/9603S by frKieran, mkdasher, SilentSlayers, snark, Krithali",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:19:19Z",
+   "reason": "Fixing co-authorship"
+  },
+  {
+   "kind": "run",
+   "key": "M100256",
+   "field": "notes",
+   "from": "(previous value in git history)",
+   "to": "(see the run)",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:19:19Z",
+   "reason": "Fixing co-authorship"
   }
  ]
 }
