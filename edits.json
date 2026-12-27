@@ -14162,6 +14162,17 @@
    "date": "2026-12-26",
    "at": "2026-12-26T22:56:59Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "nes/super-mario-bros-2:game-end-glitch-high-frequency",
+   "field": "added",
+   "from": "",
+   "to": "Game end glitch (High Frequency)",
+   "by": "danielx",
+   "date": "2026-12-27",
+   "at": "2026-12-27T00:24:56Z",
+   "reason": "Created it."
   }
  ]
 }

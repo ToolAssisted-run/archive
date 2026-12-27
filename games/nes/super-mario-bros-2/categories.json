@@ -8,6 +8,11 @@
      "key": "warps",
      "label": "warps",
      "rule": "Complete the game as fast as possible with warps. Game end glitch not allowed."
+    },
+    {
+     "key": "game-end-glitch-high-frequency",
+     "label": "Game end glitch (High Frequency)",
+     "rule": "Reach the game's full ending from power-on as fast as possible, timed to the last input. Memory corruption is allowed, and so is more than one controller input per frame."
     }
    ]
   }
