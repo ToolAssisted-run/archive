@@ -14294,6 +14294,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T15:10:20Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100267",
+   "field": "authors",
+   "from": "Pedantic",
+   "to": "Pedantic, Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, Plush, Eru, sm64expert, ToT, Gahn d., Ridley, StevenNL2000",
+   "by": "Pedantic",
+   "date": "2026-12-27",
+   "at": "2026-12-27T16:02:12Z",
+   "reason": "The author's own revision."
   }
  ]
 }
