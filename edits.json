@@ -14206,6 +14206,28 @@
    "date": "2026-12-27",
    "at": "2026-12-27T06:27:57Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100258",
+   "field": "goal",
+   "from": "unclassified",
+   "to": "game-end-glitch",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:41:19Z",
+   "reason": "adjusting category"
+  },
+  {
+   "kind": "run",
+   "key": "M100258",
+   "field": "goalDescription",
+   "from": "game end glitch",
+   "to": "",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:41:19Z",
+   "reason": "adjusting category"
   }
  ]
 }

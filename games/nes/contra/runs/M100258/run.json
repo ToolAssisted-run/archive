@@ -2,7 +2,7 @@
  "id": "M100258",
  "game": "nes/contra",
  "category": {
-  "goal": "unclassified"
+  "goal": "game-end-glitch"
  },
  "authors": [
   {
@@ -19,7 +19,6 @@
   "start": "power-on"
  },
  "thumbnail": "thumb.jpg",
- "goalDescription": "game end glitch",
  "contentWarnings": [
   "photosensitivity"
  ],
