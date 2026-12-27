@@ -1,0 +1,62 @@
+{
+ "id": "M100264",
+ "game": "dos/prince-of-persia",
+ "category": {
+  "goal": "baseline",
+  "sub": "standard"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "metrics": {
+  "in-game-time": 715.67
+ },
+ "duration": 824.0,
+ "movie": {
+  "file": "M100264.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "e84ade6c836b5548a309ae056c8a9ae5f8512873",
+  "frames": 12682,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: SDLPoP 47116fc6)",
+  "files": [
+   {
+    "name": "Prince of Persia Collection - Limited Edition (USA).bin",
+    "sha1": "1625c3d448f432afb06ff96b334278f2b930f942"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/UMx4bv2TTp0"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/ByTUPCkFD0s",
+   "title": "Improvement Highlights",
+   "description": "The only improvement was made in level 7",
+   "thumbnail": "alt-f703f4a54935.jpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-25",
+ "submitted": "2026-12-27T13:45:36Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2407,
+  "url": "https://forum.toolassisted.run/t/2407"
+ }
+}
