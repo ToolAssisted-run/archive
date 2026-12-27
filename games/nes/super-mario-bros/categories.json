@@ -53,15 +53,7 @@
      "key": "ace",
      "label": "ACE",
      "rule": "Free-form artistic use of arbitrary code execution",
-     "metrics": [
-      {
-       "key": "no-ranking-put-zero",
-       "label": "No Ranking (Put Zero)",
-       "type": "number",
-       "better": "higher",
-       "unit": "No Ranking"
-      }
-     ]
+     "metrics": []
     }
    ]
   }
