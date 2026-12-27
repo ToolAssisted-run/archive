@@ -2,7 +2,7 @@
  "id": "M100274",
  "game": "nes/metroid",
  "category": {
-  "goal": "arbitrary-code-execution"
+  "goal": "unclassified"
  },
  "authors": [
   {
@@ -54,5 +54,6 @@
    "at": "2026-12-27T20:46:07Z",
    "post": 3
   }
- ]
+ ],
+ "goalDescription": "loads and plays a different game (Night Swarm) inside Metroid using only the controllers"
 }
