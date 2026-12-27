@@ -46,7 +46,6 @@
   }
  ],
  "tools": [],
- "videoOnly": true,
  "duration": 87.004,
  "thumbnail": "thumb.jpg",
  "contract": {
@@ -59,7 +58,7 @@
   ]
  },
  "status": {
-  "reproduced": "not-applicable",
+  "reproduced": "none",
   "verified": "none"
  },
  "encodes": [
@@ -84,5 +83,13 @@
    "at": "2026-12-27T15:50:14Z",
    "post": 2
   }
- ]
+ ],
+ "movie": {
+  "file": "M100267.m64",
+  "format": "m64",
+  "sha1": "899aa2faf07591d7b2f03166a96b04a136685869",
+  "frames": 5231,
+  "rerecords": 0,
+  "start": "power-on"
+ }
 }
