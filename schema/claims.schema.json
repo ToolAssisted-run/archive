@@ -30,7 +30,7 @@
      },
      "evidence": {
       "type": "string",
-      "minLength": 8,
+      "minLength": 2,
       "maxLength": 1000
      },
      "date": {
