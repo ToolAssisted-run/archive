@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "provisional"
  },
  "encodes": [
@@ -84,6 +84,13 @@
     "cause": "edit",
     "reason": "the reproduction information changed after this reproduction"
    }
+  },
+  {
+   "user": "PASRC",
+   "date": "2026-12-27",
+   "at": "2026-12-27T09:18:11Z",
+   "screenshot": "reproductions/2-PASRC.png",
+   "emulator": "Chimera build: Commit a2b7df966 (2026-12-26 09:14 CET) Core and version: QuickerNesHawk 2026-11-28 06:56 CET (3d4f1038)"
   }
  ],
  "likes": [
