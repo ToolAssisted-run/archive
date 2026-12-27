@@ -1,0 +1,52 @@
+{
+ "id": "M100265",
+ "game": "zxs/kikstart-ii",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "DigitalDuck"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M100265.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "4cb25d40f944c481f6128f7d71a03c1830331198",
+  "frames": 3870,
+  "rerecords": 0,
+  "start": "power-on",
+  "fps": 50.080128205128204
+ },
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "Arbitrary Code Execution",
+ "contract": {
+  "emulator": "Chimera e9b742168 (Core: Fuse 3e9981e5)",
+  "files": [
+   {
+    "name": "Kikstart 2.tzx",
+    "sha1": "0d58e485a2a4fcdb0cb4be0cf072c19e8030115a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=1It9O1IeWS0"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-27T13:57:02Z",
+ "submittedBy": "DigitalDuck",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2409,
+  "url": "https://forum.toolassisted.run/t/2409"
+ }
+}
