@@ -14448,6 +14448,28 @@
    "date": "2026-12-27",
    "at": "2026-12-27T20:34:10Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100274",
+   "field": "goal",
+   "from": "unclassified",
+   "to": "arbitrary-code-execution",
+   "by": "CoolHandMike",
+   "date": "2026-12-27",
+   "at": "2026-12-27T20:41:43Z",
+   "reason": "Moved to ace category by author's request."
+  },
+  {
+   "kind": "run",
+   "key": "M100274",
+   "field": "goalDescription",
+   "from": "loads and plays a different game (Night Swarm) inside Metroid using only the controllers",
+   "to": "",
+   "by": "CoolHandMike",
+   "date": "2026-12-27",
+   "at": "2026-12-27T20:41:43Z",
+   "reason": "Moved to ace category by author's request."
   }
  ]
 }

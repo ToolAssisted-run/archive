@@ -2,7 +2,7 @@
  "id": "M100274",
  "game": "nes/metroid",
  "category": {
-  "goal": "unclassified"
+  "goal": "arbitrary-code-execution"
  },
  "authors": [
   {
@@ -19,7 +19,6 @@
   "start": "power-on"
  },
  "thumbnail": "thumb.jpg",
- "goalDescription": "loads and plays a different game (Night Swarm) inside Metroid using only the controllers",
  "contract": {
   "emulator": "FCEUX 2.1.4a",
   "files": [
