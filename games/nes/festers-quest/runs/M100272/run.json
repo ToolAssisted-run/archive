@@ -1,0 +1,51 @@
+{
+ "id": "M100272",
+ "game": "nes/festers-quest",
+ "category": {
+  "goal": "any-glitches-allowed"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 507.331,
+ "movie": {
+  "file": "M100272.bk2",
+  "format": "bk2",
+  "sha1": "b1395e0815d9bd9741c367841c4221c610706192",
+  "frames": 30490,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Fester's Quest (USA).nes",
+    "sha1": "d19d1ddef6a778444daa1a30601dbe723687669f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/F35Geg47pI8"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-27T20:16:46Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2418,
+  "url": "https://forum.toolassisted.run/t/2418"
+ }
+}
