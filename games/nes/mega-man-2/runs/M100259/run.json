@@ -2,7 +2,7 @@
  "id": "M100259",
  "game": "nes/mega-man-2",
  "category": {
-  "goal": "fastest-completion"
+  "goal": "game-end-glitch"
  },
  "authors": [
   {

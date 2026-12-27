@@ -14184,6 +14184,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T06:26:49Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "run",
+   "key": "M100259",
+   "field": "goal",
+   "from": "fastest-completion",
+   "to": "game-end-glitch",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:27:09Z",
+   "reason": "fixing the category"
   }
  ]
 }
