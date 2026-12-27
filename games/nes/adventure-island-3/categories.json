@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "fastest-completion",
+     "label": "fastest completion",
+     "rule": "Beat the game as fast as possible, without any special conditions. Warps are allowed. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
