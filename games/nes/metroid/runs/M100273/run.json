@@ -1,0 +1,51 @@
+{
+ "id": "M100273",
+ "game": "nes/metroid",
+ "category": {
+  "goal": "credits-warp"
+ },
+ "authors": [
+  {
+   "user": "RandyCabbage"
+  }
+ ],
+ "tools": [],
+ "duration": 2.063,
+ "movie": {
+  "file": "M100273.fm2",
+  "format": "fm2",
+  "sha1": "24de8983c2ba6aac026b0fd9c61d20e2dd0c3499",
+  "frames": 124,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.1.4a",
+  "files": [
+   {
+    "name": "Metroid (USA).nes",
+    "sha1": "ecf39ec5a33e6a6f832f03e8ffc61c5d53f4f90b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/vd5ESLkf8QM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-27T20:23:32Z",
+ "submittedBy": "RandyCabbage",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2419,
+  "url": "https://forum.toolassisted.run/t/2419"
+ }
+}
