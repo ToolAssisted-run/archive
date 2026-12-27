@@ -27,13 +27,13 @@
   "emulator": "Chimera (Core: QuickerNesHawk b8a9f5bd)",
   "files": [
    {
-    "name": "Contra (J).nes",
-    "sha1": "376836361f404c815d404e1d5903d5d11f4eff0e"
+    "name": "Ice Climber (U) [!].nes",
+    "sha1": "09d97003bf9d676f24a75cf3e1dced28cda3be59"
    }
   ]
  },
  "status": {
-  "reproduced": "community",
+  "reproduced": "none",
   "verified": "provisional"
  },
  "encodes": [
@@ -76,7 +76,14 @@
    "date": "2026-12-27",
    "at": "2026-12-27T09:06:19Z",
    "screenshot": "reproductions/1-PASRC.png",
-   "emulator": "Chimera build: Commit a2b7df966 (2026-12-26 09:14 CET) Core and version: QuickerNesHawk 2026-11-28 06:56 CET (3d4f1038)"
+   "emulator": "Chimera build: Commit a2b7df966 (2026-12-26 09:14 CET) Core and version: QuickerNesHawk 2026-11-28 06:56 CET (3d4f1038)",
+   "invalidated": {
+    "by": "Dimon12321",
+    "date": "2026-12-27",
+    "at": "2026-12-27T09:14:10Z",
+    "cause": "edit",
+    "reason": "the reproduction information changed after this reproduction"
+   }
   }
  ],
  "likes": [
