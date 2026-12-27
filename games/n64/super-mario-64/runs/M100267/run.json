@@ -1,0 +1,44 @@
+{
+ "id": "M100267",
+ "game": "n64/super-mario-64",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Pedantic"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 87.004,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "https://github.com/Phocito1/sm64-saveflag-tas",
+  "files": [
+   {
+    "name": "Super Mario 64 (US) ROM",
+    "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/GU750lupDjM?is=HjcKe1Fhf4r1OK0O"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-27T15:47:22Z",
+ "submittedBy": "Pedantic",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2411,
+  "url": "https://forum.toolassisted.run/t/2411"
+ }
+}
