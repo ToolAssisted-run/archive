@@ -2,7 +2,7 @@
  "id": "M100260",
  "game": "nes/super-mario-bros",
  "category": {
-  "goal": "unclassified"
+  "goal": "ace"
  },
  "authors": [
   {
@@ -22,7 +22,6 @@
   "start": "power-on"
  },
  "thumbnail": "thumb.jpg",
- "goalDescription": "Injects Bad Apple as a fully playable level into SMB using ACE",
  "contract": {
   "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
   "files": [

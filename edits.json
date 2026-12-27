@@ -14239,6 +14239,28 @@
    "date": "2026-12-27",
    "at": "2026-12-27T06:43:57Z",
    "reason": "creating ACE category"
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "goal",
+   "from": "unclassified",
+   "to": "ace",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:45:19Z",
+   "reason": "adjusting category"
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "goalDescription",
+   "from": "Injects Bad Apple as a fully playable level into SMB using ACE",
+   "to": "",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:45:19Z",
+   "reason": "adjusting category"
   }
  ]
 }
