@@ -15,8 +15,8 @@ https://github.com/Phocito1/sm64-saveflag-tas
 Credits
 The headset sound glitch was first described by Ridley and StevenNL2000.
 
-The start of the run uses input from the 1 Key TAS by Tyler Kehne, MKDasher, sonicpacker, Snark, SilentSlayers, Gahne D., Eru, ToT, Plush and sm64expert (https://tasvideos.org/..., CC BY 2.0, https://creativecommon..., resynced to the US version by rcombs. We cut it and joined it with our own input.
+The start of the run uses input from the 1 Key TAS by Tyler Kehne, MKDasher, sonicpacker, Snark, SilentSlayers, Gahne D., Eru, ToT, Plush and sm64expert (https://tasvideos.org/3264M, CC BY 2.0, https://creativecommons.org/licenses/by/2.0/), resynced to the US version by rcombs. We cut it and joined it with our own input.
 
 Console sound measurements: Accu64 by Ridley. Emulator: ares.
 
-AI (Claude, by Anthropic) did the research, scripts and input searches.
+Opus 5.6 on Ultracode prompted for research, scripting, and testing with the glitch.
