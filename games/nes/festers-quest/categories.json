@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "any-glitches-allowed",
+     "label": "any%, glitches allowed",
+     "rule": "Beat the game from power-on, with any glitch allowed. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
