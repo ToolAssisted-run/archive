@@ -14173,6 +14173,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T00:24:56Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "nes/mega-man-2:game-end-glitch",
+   "field": "added",
+   "from": "",
+   "to": "game end glitch",
+   "by": "eien86",
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:26:49Z",
+   "reason": "Created it."
   }
  ]
 }

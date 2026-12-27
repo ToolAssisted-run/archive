@@ -8,6 +8,11 @@
      "key": "fastest-completion",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "game-end-glitch",
+     "label": "game end glitch",
+     "rule": "Trigger the end credits by glitch manipulation as soon as possible"
     }
    ]
   }
