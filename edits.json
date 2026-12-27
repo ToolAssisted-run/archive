@@ -14437,6 +14437,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T20:21:39Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "nes/metroid:arbitrary-code-execution",
+   "field": "added",
+   "from": "",
+   "to": "Arbitrary Code Execution",
+   "by": "RandyCabbage",
+   "date": "2026-12-27",
+   "at": "2026-12-27T20:34:10Z",
+   "reason": "Created it."
   }
  ]
 }
