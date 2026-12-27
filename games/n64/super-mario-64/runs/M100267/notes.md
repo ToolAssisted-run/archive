@@ -10,7 +10,7 @@ With headset sound on, extreme speed in Vanish Cap Under the Moat puts the sound
 1:23​ The glitch, stage select and "The End"
 
 Input files, emulator patch and full write-up
-https://github.com/Pho...
+https://github.com/Phocito1/sm64-saveflag-tas
 
 Credits
 The headset sound glitch was first described by Ridley and StevenNL2000.
