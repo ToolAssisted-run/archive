@@ -14283,6 +14283,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T11:37:11Z",
    "reason": "metric adjustment"
+  },
+  {
+   "kind": "category",
+   "key": "nes/popeye:game-a-1-loop",
+   "field": "added",
+   "from": "",
+   "to": "Game A, 1 Loop",
+   "by": "Demian_Neville",
+   "date": "2026-12-27",
+   "at": "2026-12-27T15:10:20Z",
+   "reason": "Created it."
   }
  ]
 }

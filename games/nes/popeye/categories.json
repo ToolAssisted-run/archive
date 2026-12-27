@@ -8,6 +8,11 @@
      "key": "game-b-one-loop",
      "label": "Game B, one loop",
      "rule": "Clear all three stages once in Game B. Timing ends at the last input."
+    },
+    {
+     "key": "game-a-1-loop",
+     "label": "Game A, 1 Loop",
+     "rule": "Complete one full loop of Game A by collecting all required items across all three rounds and completing the final ladder.\r\n\r\nTiming starts from power-on and ends on the last controller input required to complete the loop."
     }
    ]
   }
