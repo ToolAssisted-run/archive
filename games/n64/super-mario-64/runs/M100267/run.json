@@ -7,42 +7,6 @@
  "authors": [
   {
    "user": "Pedantic"
-  },
-  {
-   "user": "Tyler_Kehne"
-  },
-  {
-   "user": "mkdasher"
-  },
-  {
-   "user": "sonicpacker"
-  },
-  {
-   "user": "snark"
-  },
-  {
-   "user": "SilentSlayers"
-  },
-  {
-   "user": "Plush"
-  },
-  {
-   "user": "Eru"
-  },
-  {
-   "user": "sm64expert"
-  },
-  {
-   "user": "ToT"
-  },
-  {
-   "user": "Gahn d."
-  },
-  {
-   "user": "Ridley"
-  },
-  {
-   "user": "StevenNL2000"
   }
  ],
  "tools": [],
@@ -91,5 +55,6 @@
   "frames": 5231,
   "rerecords": 0,
   "start": "power-on"
- }
+ },
+ "derivedFrom": "This movie was built on top of https://tasvideos.org/3264M with authors Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Gaehne D, Eru & sm64expert. Ridley and StevenNL2000 are given credit for the headset sound glitch."
 }
