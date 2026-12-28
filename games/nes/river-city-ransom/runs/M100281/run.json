@@ -1,0 +1,51 @@
+{
+ "id": "M100281",
+ "game": "nes/river-city-ransom",
+ "category": {
+  "goal": "1-player"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 303.251,
+ "movie": {
+  "file": "M100281.bk2",
+  "format": "bk2",
+  "sha1": "faf68fdf31a82fafed629d1688d1ede20411233c",
+  "frames": 18225,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "River City Ransom (USA).nes",
+    "sha1": "50ddef044cbcdd681198697093858b82ef26bc8f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/xwnTW7yaWpA"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-28T02:35:45Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2429,
+  "url": "https://forum.toolassisted.run/t/2429"
+ }
+}
