@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -53,6 +53,15 @@
    "user": "CoolHandMike",
    "date": "2026-12-27",
    "at": "2026-12-27T20:24:13Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-28",
+   "at": "2026-12-28T06:19:53Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "BizHawk 2.11.1 Linux x64/NesHawk"
   }
  ]
 }
