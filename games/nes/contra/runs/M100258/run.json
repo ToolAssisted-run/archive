@@ -32,7 +32,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -69,6 +69,16 @@
    "user": "Dimon12321",
    "date": "2026-12-27",
    "at": "2026-12-27T08:41:07Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "danielx",
+   "date": "2026-12-28",
+   "at": "2026-12-28T01:29:59Z",
+   "screenshot": "reproductions/1-danielx.png",
+   "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+   "notes": "The movie plays through in BizHawk 2.11.1 (NESHawk) on Contra (USA), and the ending starts after the Stage 1 boss. I let it run for another 3,600 frames after the last input: the ending text and the staff credits appear, with the leftover sprites the author describes."
   }
  ]
 }
