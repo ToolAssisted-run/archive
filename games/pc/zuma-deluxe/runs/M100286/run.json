@@ -36,7 +36,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -58,6 +58,15 @@
    "user": "Dimon12321",
    "date": "2026-12-28",
    "at": "2026-12-28T13:56:29Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-28",
+   "at": "2026-12-28T13:58:23Z",
+   "expert": true,
+   "notes": "The author boots Windows XP, launches the game, passes all 13 stages and reaches the game credits"
   }
  ]
 }
