@@ -1,0 +1,38 @@
+{
+ "id": "M100295",
+ "game": "msx/circus-charlie",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "TASVideosParaAndroid"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 179.45,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "openMSX 0.15.0"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://m.youtube.com/watch?v=1SLlqLB_hSM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-28T20:40:12Z",
+ "submittedBy": "TASVideosParaAndroid",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2450,
+  "url": "https://forum.toolassisted.run/t/2450"
+ }
+}
