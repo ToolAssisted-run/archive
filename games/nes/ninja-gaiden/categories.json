@@ -13,6 +13,11 @@
      "key": "pacifist",
      "label": "pacifist",
      "rule": "Imported as \"pacifist\" from the source it was published at; rules to be formalized by the game's experts."
+    },
+    {
+     "key": "game-end-glitch",
+     "label": "game end glitch",
+     "rule": "Skips right to the credits via ACE."
     }
    ]
   }
