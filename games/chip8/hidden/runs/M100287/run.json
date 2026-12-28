@@ -1,0 +1,38 @@
+{
+ "id": "M100287",
+ "game": "chip8/hidden",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "TASVideosParaAndroid"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 9.183,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": ""
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/hzbwS5u4114"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-28T12:37:02Z",
+ "submittedBy": "TASVideosParaAndroid",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2438,
+  "url": "https://forum.toolassisted.run/t/2438"
+ }
+}
