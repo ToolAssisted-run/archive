@@ -49,7 +49,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -81,6 +81,15 @@
    "date": "2026-12-26",
    "at": "2026-12-26T06:57:46Z",
    "post": 2
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-28",
+   "at": "2026-12-28T16:06:18Z",
+   "expert": true,
+   "notes": "This TAS indeed looks like a compilation, but the replay file proves it's all seamless and you can visually tell that maps were TASed by different people with different styles"
   }
  ]
 }
