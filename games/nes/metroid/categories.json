@@ -13,12 +13,6 @@
      "key": "credits-warp",
      "label": "Credits Warp",
      "rule": "Reach the ending and credits as fast as possible from power-on by any means, including passwords and arbitrary code execution. The game does not have to be played through. Timing ends at the last input needed to reach the credits."
-    },
-    {
-     "key": "arbitrary-code-execution",
-     "label": "Arbitrary Code Execution",
-     "rule": "Free-form artistic use of arbitrary code execution, from power-on using only controller input. Runs that only warp to the ending belong in Credits Warp.",
-     "metrics": []
     }
    ]
   }

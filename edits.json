@@ -14580,6 +14580,17 @@
    "date": "2026-12-28",
    "at": "2026-12-28T15:10:27Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "nes/metroid:arbitrary-code-execution",
+   "field": "removed",
+   "from": "Arbitrary Code Execution",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-28",
+   "at": "2026-12-28T15:41:19Z",
+   "reason": "as explained here https://forum.toolassisted.run/t/metroid-unclassified-by-randycabbage-m100274/2420/3"
   }
  ]
 }
