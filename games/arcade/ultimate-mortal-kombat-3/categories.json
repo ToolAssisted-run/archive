@@ -12,6 +12,11 @@
       {
        "key": "stryker",
        "label": "Stryker"
+      },
+      {
+       "key": "kabal",
+       "label": "Kabal",
+       "rule": "play as Kabal"
       }
      ]
     }
