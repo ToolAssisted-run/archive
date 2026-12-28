@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "1-player",
+     "label": "1 player",
+     "rule": "Beat Simon with one player. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
