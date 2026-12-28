@@ -1,0 +1,61 @@
+{
+ "id": "M100282",
+ "game": "nes/ninja-gaiden",
+ "category": {
+  "goal": "game-end-glitch"
+ },
+ "authors": [
+  {
+   "user": "cattn"
+  },
+  {
+   "user": "eien86"
+  },
+  {
+   "user": "Scumtron"
+  }
+ ],
+ "derivedFrom": "https://tasvideos.org/7532S (https://toolassisted.run/runs/M4751/) by eien86 and Scumtron, CC BY 2.0. Frames 0 to 179 are their inputs. Three later stretches were searched starting from their route, and parts of it are still in there. The rest is new, including the three deaths, the crash and the jump to the ending. (Full details of how much of their run was used: https://github.com/Cattn/ninja-gaiden-ace/blob/main/docs/credits.md)",
+ "tools": [],
+ "duration": 240.038,
+ "movie": {
+  "file": "M100282.bk2",
+  "format": "bk2",
+  "sha1": "b8223e7c54fc86813b3108f04aee6f99b96cb427",
+  "frames": 14426,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Ninja Gaiden.nes",
+    "sha1": "ca513f841d75efeb33bb8099fb02beeb39f6bb9c"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/lCUhhVa-HPo"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-28T03:18:34Z",
+ "submittedBy": "cattn",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2430,
+  "url": "https://forum.toolassisted.run/t/2430"
+ }
+}
