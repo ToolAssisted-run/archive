@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -53,6 +53,15 @@
    "user": "Dimon12321",
    "date": "2026-12-28",
    "at": "2026-12-28T09:05:41Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-28",
+   "at": "2026-12-28T09:07:44Z",
+   "expert": true,
+   "notes": "The author reaches the first boss, reaches a game over, replays the first area of Zone O and trigger the final dialog"
   }
  ]
 }
