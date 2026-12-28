@@ -1,0 +1,56 @@
+{
+ "id": "M100296",
+ "game": "gb/pokemon-red-blue",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Latiel"
+  }
+ ],
+ "tools": [],
+ "duration": 5286.64,
+ "movie": {
+  "file": "M100296.bk2",
+  "format": "bk2",
+  "sha1": "d4dc9c6aec613a68d4553c96181e45d9dad1b2af",
+  "frames": 316372,
+  "rerecords": null,
+  "start": "power-on",
+  "fps": 59.843679807731796
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.5.2",
+  "files": [
+   {
+    "name": "Pokemon - Blue Version (USA, Europe) (SGB Enhanced).gb",
+    "sha1": "d7037c83e1ae5b39bde3c30787637ba1d4c48ce2"
+   },
+   {
+    "name": "agb_boot.bin",
+    "sha1": "fa5287e24b0fa533b3b5ef2b28a81245346c1a0f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=X7qyaLg7KnQ"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-28T21:43:58Z",
+ "submittedBy": "Latiel",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2451,
+  "url": "https://forum.toolassisted.run/t/2451"
+ }
+}
