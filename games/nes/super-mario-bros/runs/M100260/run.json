@@ -29,7 +29,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -89,5 +89,15 @@
    "post": 4
   }
  ],
- "derivedFrom": "This movie is based on previous research by Mikola Lysenko https://x.com/MikolaLysenko/status/2136352684441764017"
+ "derivedFrom": "This movie is based on previous research by Mikola Lysenko https://x.com/MikolaLysenko/status/2136352684441764017",
+ "reproductions": [
+  {
+   "user": "danielx",
+   "date": "2026-12-28",
+   "at": "2026-12-28T02:01:16Z",
+   "screenshot": "reproductions/1-danielx.png",
+   "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
+   "notes": "The movie plays through in BizHawk 2.11.1 (SubNESHawk) on Super Mario Bros. (World). As in the author's video, World B-A starts from 1-2 and Mario stays alive through the whole animation, to the black screen with the timer at 000."
+  }
+ ]
 }
