@@ -14536,6 +14536,17 @@
    "date": "2026-12-28",
    "at": "2026-12-28T05:20:36Z",
    "reason": "Link to encodes of derivative work closest to authors"
+  },
+  {
+   "kind": "run",
+   "key": "M100267",
+   "field": "derivedFrom",
+   "from": "This movie was built on top of https://tasvideos.org/3264M with authors Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Gaehne D, Eru & sm64expert. Ridley and StevenNL2000 are given credit for the headset sound glitch.",
+   "to": "This movie was built on top of https://youtu.be/TkOkJvLKxUY with authors Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Gaehne D, Eru & sm64expert. Ridley and StevenNL2000 are given credit for the headset sound glitch.",
+   "by": "GMP",
+   "date": "2026-12-28",
+   "at": "2026-12-28T07:25:53Z",
+   "reason": "Link to source material"
   }
  ]
 }
