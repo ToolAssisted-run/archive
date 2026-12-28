@@ -1,0 +1,51 @@
+{
+ "id": "M100284",
+ "game": "nes/casino-kid",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  }
+ ],
+ "tools": [],
+ "duration": 1640.032,
+ "movie": {
+  "file": "M100284.fm2",
+  "format": "fm2",
+  "sha1": "6350e1a5b63ee53d38eaee8ed5b3662d5ac2a166",
+  "frames": 98564,
+  "rerecords": 10021,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "Casino Kid (U).nes",
+    "sha1": "3248834bc6b84ff12cde0ccdce1b3b8bf761cd5f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/YD2JN3ilKGo"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-28T05:30:12Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2433,
+  "url": "https://forum.toolassisted.run/t/2433"
+ }
+}
