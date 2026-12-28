@@ -8,6 +8,11 @@
      "key": "2-players",
      "label": "2 players",
      "rule": "Imported as \"2 players\" from the source it was published at; rules to be formalized by the game's experts."
+    },
+    {
+     "key": "2-players-game-end-glitch",
+     "label": "2 players, game end glitch",
+     "rule": "Use two players and reach the game's full ending, all pages through \"- END -\", from power-on as fast as possible. Memory corruption is allowed. Timing ends at the last input."
     }
    ]
   }

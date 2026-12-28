@@ -14492,6 +14492,17 @@
    "date": "2026-12-27",
    "at": "2026-12-27T20:46:42Z",
    "reason": "moved back to unclassified as explained in my pst"
+  },
+  {
+   "kind": "category",
+   "key": "nes/chip-n-dale-rescue-rangers:2-players-game-end-glitch",
+   "field": "added",
+   "from": "",
+   "to": "2 players, game end glitch",
+   "by": "danielx",
+   "date": "2026-12-28",
+   "at": "2026-12-28T01:57:24Z",
+   "reason": "Created it."
   }
  ]
 }
