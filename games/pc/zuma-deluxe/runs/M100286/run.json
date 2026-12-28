@@ -1,0 +1,56 @@
+{
+ "id": "M100286",
+ "game": "pc/zuma-deluxe",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "fenghengzhi"
+  }
+ ],
+ "derivedFrom": "The boot and menu inputs were adapted from https://tasvideos.org/6411M by QuocQuoc and Dado (DadoYep) under CC BY 2.0 (https://tasvideos.org/SiteLicense). Starting Zuma four input frames earlier changed the random seed. All 76 Adventure levels were searched independently using an automated controller and a JavaScript simulation.",
+ "tools": [],
+ "duration": 1129.65,
+ "movie": {
+  "file": "M100286.ltm",
+  "format": "ltm",
+  "sha1": "e664bbf3cfc7fffa4db7122d6c149d5e560eb8f2",
+  "frames": 112965,
+  "rerecords": 46268,
+  "start": "power-on",
+  "fps": 100.0
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "libTAS 1.4.6 + PCem 17+st-1",
+  "files": [
+   {
+    "name": "Zuma Deluxe.iso",
+    "sha1": "2242f43738e763110d8040f280e573cf21e57247"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "bilibili",
+   "url": "https://www.bilibili.com/video/BV1S42FzmEjC/"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-28T12:35:23Z",
+ "submittedBy": "fenghengzhi",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2437,
+  "url": "https://forum.toolassisted.run/t/2437"
+ }
+}
