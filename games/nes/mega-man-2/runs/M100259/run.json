@@ -71,5 +71,12 @@
    "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
    "notes": "The movie plays through in BizHawk 2.11.1 (NESHawk) on Rockman 2 - Dr. Wily no Nazo (Japan). I let it run for another 10,800 frames after the last input: the ending's pictures are garbled for about a minute, as the notes say, and then the credits run clean to \"Thank you for playing\" and \"Presented by Capcom\"."
   }
+ ],
+ "likes": [
+  {
+   "user": "KusogeMan",
+   "date": "2026-12-28",
+   "at": "2026-12-28T10:42:26Z"
+  }
  ]
 }
