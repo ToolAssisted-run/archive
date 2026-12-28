@@ -1,0 +1,51 @@
+{
+ "id": "M100289",
+ "game": "nes/adventure-island",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 2142.172,
+ "movie": {
+  "file": "M100289.bk2",
+  "format": "bk2",
+  "sha1": "36f64ea499548eba06c1f0c6b529261382ceeb6d",
+  "frames": 128742,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Adventure Island (USA).nes",
+    "sha1": "ac34732d64566947891cd1ece23216db32a06eae"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Tyq3fjE_CKg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-28T16:47:13Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2440,
+  "url": "https://forum.toolassisted.run/t/2440"
+ }
+}
