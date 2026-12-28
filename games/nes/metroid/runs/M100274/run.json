@@ -29,7 +29,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -55,5 +55,14 @@
    "post": 3
   }
  ],
- "goalDescription": "loads and plays a different game (Night Swarm) inside Metroid using only the controllers"
+ "goalDescription": "loads and plays a different game (Night Swarm) inside Metroid using only the controllers",
+ "reproductions": [
+  {
+   "user": "Arc",
+   "date": "2026-12-28",
+   "at": "2026-12-28T00:59:51Z",
+   "screenshot": "reproductions/1-Arc.png",
+   "emulator": "FCEUX 2.8.1"
+  }
+ ]
 }
