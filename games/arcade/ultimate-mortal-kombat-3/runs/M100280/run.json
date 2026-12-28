@@ -1,0 +1,45 @@
+{
+ "id": "M100280",
+ "game": "arcade/ultimate-mortal-kombat-3",
+ "category": {
+  "goal": "playthrough",
+  "sub": "kabal"
+ },
+ "authors": [
+  {
+   "user": "jpgtg19"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 743.0,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Bizhawk 2.11.1  (Core: MAME)",
+  "files": [
+   {
+    "name": "umk3.zip",
+    "sha1": "320684cdabe5eac25bdac6187d435ef8f36f48ba"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/lwXND9WeEY0"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-28T02:20:30Z",
+ "submittedBy": "jpgtg19",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2427,
+  "url": "https://forum.toolassisted.run/t/2427"
+ }
+}
