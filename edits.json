@@ -14668,6 +14668,17 @@
    "date": "2026-12-28",
    "at": "2026-12-28T17:20:25Z",
    "reason": "fix name"
+  },
+  {
+   "kind": "category",
+   "key": "nes/kirbys-adventure:game-end-glitch-high-frequency",
+   "field": "added",
+   "from": "",
+   "to": "Game end glitch (High Frequency)",
+   "by": "danielx",
+   "date": "2026-12-28",
+   "at": "2026-12-28T17:46:10Z",
+   "reason": "Created it."
   }
  ]
 }

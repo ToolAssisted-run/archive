@@ -8,6 +8,11 @@
      "key": "baseline",
      "label": "fastest completion",
      "rule": "Complete the game as fast as possible."
+    },
+    {
+     "key": "game-end-glitch-high-frequency",
+     "label": "Game end glitch (High Frequency)",
+     "rule": "Reach the game's ending, through \"THE END\", from power-on as fast as possible, timed to the last input. Memory corruption is allowed, and so is more than one controller input per frame."
     }
    ]
   }
