@@ -1,0 +1,52 @@
+{
+ "id": "M100293",
+ "game": "nes/kirbys-adventure",
+ "category": {
+  "goal": "game-end-glitch-high-frequency"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 0.266,
+ "movie": {
+  "file": "M100293.bk2",
+  "format": "bk2",
+  "sha1": "fa9899fe3f7d64b2b82342f15a66cd65522bfd88",
+  "frames": 956,
+  "rerecords": 0,
+  "start": "power-on",
+  "fps": 3608.981048930594
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
+  "files": [
+   {
+    "name": "Kirby's Adventure (USA).nes",
+    "sha1": "57f02801d29d3ac1fb9da7294f0603c43a6f439f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/4W36pj2wJug"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-27",
+ "submitted": "2026-12-28T17:48:08Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2446,
+  "url": "https://forum.toolassisted.run/t/2446"
+ }
+}
