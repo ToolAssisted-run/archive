@@ -1,0 +1,57 @@
+{
+ "id": "M100288",
+ "game": "nes/zelda-ii-the-adventure-of-link",
+ "category": {
+  "goal": "warp-glitch"
+ },
+ "authors": [
+  {
+   "user": "Arc"
+  },
+  {
+   "user": "TASeditor"
+  },
+  {
+   "user": "Inzult"
+  }
+ ],
+ "tools": [],
+ "duration": 331.321,
+ "movie": {
+  "file": "M100288.fm2",
+  "format": "fm2",
+  "sha1": "2a318beb05a4c38f5d17b3117e61ccead57bb96e",
+  "frames": 19912,
+  "rerecords": 10531,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.8.1",
+  "files": [
+   {
+    "name": "Zelda II - The Adventure of Link (U).nes",
+    "sha1": "353489a57f24a429572e76bd455bc51d821f7036"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/ETSOGzyX5lg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-28T16:10:37Z",
+ "submittedBy": "Arc",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2439,
+  "url": "https://forum.toolassisted.run/t/2439"
+ }
+}
