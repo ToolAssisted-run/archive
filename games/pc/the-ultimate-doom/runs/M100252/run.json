@@ -48,7 +48,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -90,6 +90,15 @@
    "at": "2026-12-28T16:06:18Z",
    "expert": true,
    "notes": "This TAS indeed looks like a compilation, but the replay file proves it's all seamless and you can visually tell that maps were TASed by different people with different styles"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-28",
+   "at": "2026-12-28T16:06:34Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "DSDA Doom 0.27.5"
   }
  ]
 }
