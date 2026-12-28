@@ -1,0 +1,45 @@
+{
+ "id": "M100291",
+ "game": "genesis/international-superstar-soccer-deluxe",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "TASVideosParaAndroid"
+  }
+ ],
+ "tools": [],
+ "duration": 680.376,
+ "movie": {
+  "file": "M100291.gmv",
+  "format": "gmv",
+  "sha1": "ed9d7664198a9648fe978864d0e57c00eae0e32a",
+  "frames": 40770,
+  "rerecords": 332,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Gens-rr 11"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://m.youtube.com/watch?v=ZMzebQleNS0"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-28T17:10:27Z",
+ "submittedBy": "TASVideosParaAndroid",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2444,
+  "url": "https://forum.toolassisted.run/t/2444"
+ }
+}
