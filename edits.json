@@ -14558,6 +14558,17 @@
    "date": "2026-12-28",
    "at": "2026-12-28T07:32:59Z",
    "reason": "Fix"
+  },
+  {
+   "kind": "category",
+   "key": "n64/super-mario-64:120-stars",
+   "field": "added",
+   "from": "",
+   "to": "120 Stars",
+   "by": "Gumbo64",
+   "date": "2026-12-28",
+   "at": "2026-12-28T07:50:26Z",
+   "reason": "Created it."
   }
  ]
 }

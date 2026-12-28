@@ -19,6 +19,19 @@
        "label": "any%"
       }
      ]
+    },
+    {
+     "key": "120-stars",
+     "label": "120 Stars",
+     "rule": "Get 120 stars and then beat bowser. No ACE",
+     "metrics": [
+      {
+       "key": "time",
+       "label": "Time",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
     }
    ]
   }
