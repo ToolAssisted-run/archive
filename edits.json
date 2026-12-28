@@ -14657,6 +14657,17 @@
    "date": "2026-12-28",
    "at": "2026-12-28T16:33:42Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "game",
+   "key": "genesis/international-superstar-soccer-deluxe",
+   "field": "title",
+   "from": "international superstar soccer deluxe",
+   "to": "International Superstar Soccer Deluxe",
+   "by": "eien86",
+   "date": "2026-12-28",
+   "at": "2026-12-28T17:20:25Z",
+   "reason": "fix name"
   }
  ]
 }
