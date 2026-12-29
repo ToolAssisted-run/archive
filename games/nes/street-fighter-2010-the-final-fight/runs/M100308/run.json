@@ -1,0 +1,51 @@
+{
+ "id": "M100308",
+ "game": "nes/street-fighter-2010-the-final-fight",
+ "category": {
+  "goal": "no-warp-glitch"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1013.614,
+ "movie": {
+  "file": "M100308.bk2",
+  "format": "bk2",
+  "sha1": "b5fde260f8b1438dfc6f1a8457d68c915ddff43a",
+  "frames": 60917,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Street Fighter 2010 - The Final Fight (USA).nes",
+    "sha1": "255ebb2d7c57ac52fdf2b9476df0ab3af6ed2113"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Ean3w98Vhmc"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-29",
+ "submitted": "2026-12-29T23:07:47Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2470,
+  "url": "https://forum.toolassisted.run/t/2470"
+ }
+}
