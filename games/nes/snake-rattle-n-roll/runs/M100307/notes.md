@@ -3,16 +3,16 @@ Single-player run using the Stage 1→8 warp rocket, no life lost, in **14,040 i
 Category: warps, 1 player ("Complete the game as fast as possible with 1 player; warps allowed."). Unmodified USA ROM (`Snake Rattle n Roll (USA).nes`).
 
 ## Comparison
-TASVideos [122M](https://tasvideos.org/122M) by devindotcom (2004, Famtasia 5.1): 18,506 frames (05:08.43 at 60 fps). This run is **4,466 input frames (−74.31 s) shorter**. Emulator timing accounts for only tens of frames of that difference (our earlier MesenCE vs FCEUX comparison shifted by 44 frames); over 3,600 frames come from route, pool, climb, and combat optimization.
+TASVideos [122M](https://tasvideos.org/122M) by devindotcom (2004, Famtasia 5.1): 18,506 frames (05:08.43 at 60 fps). This run is **4,466 input frames (−74.31 s) shorter**. Because 122M does not sync on modern emulators, its intermediate stage splits below are from its Famtasia timeline (±40 frames per split; exact total 18,506 frames).
 
-| Milestone | Frame | Notes |
-|---|---:|---|
-| Stage 1 control | 761 | 463 f to warp rocket |
-| Stage 8 control (via warp) | 1,820 | 4,301 f across 4 pools |
-| Stage 9 control | 7,834 | 1,964 f (door open 9,243) |
-| Stage 10 control | 10,672 | 2,215 f (door open 11,753) |
-| Stage 11 (Moon) control | 13,816 | Big Foot defeated 14,001; last input 14,040 |
-| UFO / credits trigger | 14,677 | 637 f hands-off coast after last input |
+| Stage | 122M | This run | Diff | Cumulative |
+|---|---:|---:|---:|---:|
+| Power-on → Stage 8 exit (via Stage 1 warp) | 7,825 | 6,121 | −1,704 | −1,704 |
+| Stage 9 (Stage 8 exit → Stage 9 exit) | 4,510 | 3,677 | −833 | −2,537 |
+| Stage 10 (Stage 9 exit → Stage 10 exit) | 4,428 | 3,089 | −1,339 | −3,876 |
+| Stage 11 (Stage 10 exit → Big Foot defeated) | 1,227 | 1,114 | −113 | −3,989 |
+| Big Foot defeated → Last input | 516 | 39 | −477 | −4,466 |
+| **Total (to last input)** | **18,506** | **14,040** | **−4,466** | **−4,466** |
 
 ## Where the time comes from
 - **Stage 1 warp rocket:** Reaches the rocket trigger (`x >= 941`, checked on even frame-counter frames) in 463 frames from control (ROM floor: 461 frames).
