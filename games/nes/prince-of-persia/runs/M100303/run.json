@@ -1,0 +1,73 @@
+{
+ "id": "M100303",
+ "game": "nes/prince-of-persia",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "tools": [],
+ "duration": 916.224,
+ "movie": {
+  "file": "M100303.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "1baaca5516033413b3aeafbc19450a6af191d413",
+  "frames": 55064,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk ceabff96)",
+  "files": [
+   {
+    "name": "Prince of Persia (U) [!].nes",
+    "sha1": "6b58f149f34fa829135619c58700caaa95b9cde3"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Ng1OorySoE8"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/FmBEMo6hA3s",
+   "title": "Comparison Movie",
+   "description": "vs M4651",
+   "thumbnail": "alt-0ecd6e121b04.jpg"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/R811oaEx_-w",
+   "title": "Highlights Movie",
+   "description": "Improvements Explained",
+   "thumbnail": "alt-0ae86c14c9c4.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/PHASE3_TRACK_A_WR_230f.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-29",
+ "submitted": "2026-12-29T14:31:15Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2461,
+  "url": "https://forum.toolassisted.run/t/2461"
+ }
+}
