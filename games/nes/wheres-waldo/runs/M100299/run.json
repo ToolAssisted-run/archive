@@ -1,0 +1,51 @@
+{
+ "id": "M100299",
+ "game": "nes/wheres-waldo",
+ "category": {
+  "goal": "hard"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 117.473,
+ "movie": {
+  "file": "M100299.bk2",
+  "format": "bk2",
+  "sha1": "6e0c088bae7c6a8a30706904fd25d0b8533ad697",
+  "frames": 7060,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Where's Waldo (USA).nes",
+    "sha1": "fafa5569cab753dcec6f59b4cde3425af69cce48"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/pZl6uDkQZl8"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-29T00:37:07Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2455,
+  "url": "https://forum.toolassisted.run/t/2455"
+ }
+}
