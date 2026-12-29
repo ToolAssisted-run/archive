@@ -1,0 +1,51 @@
+{
+ "id": "M100297",
+ "game": "nes/chip-n-dale-rescue-rangers",
+ "category": {
+  "goal": "2-players-game-end-glitch"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 106.758,
+ "movie": {
+  "file": "M100297.bk2",
+  "format": "bk2",
+  "sha1": "3e9d0a4929d12fdad95c5590154b38a578d693cd",
+  "frames": 6416,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Chip 'n Dale - Rescue Rangers (USA).nes",
+    "sha1": "8f99e72354ed75469290d3f997cff6c9e393a781"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/_jQbyDVRUqY"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-29T00:21:38Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2452,
+  "url": "https://forum.toolassisted.run/t/2452"
+ }
+}
