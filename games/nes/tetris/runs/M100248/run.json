@@ -33,7 +33,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "provisional"
  },
  "encodes": [
@@ -64,6 +64,15 @@
    "date": "2026-12-29",
    "at": "2026-12-29T04:10:56Z",
    "notes": "Clears Mode B"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Arc",
+   "date": "2026-12-29",
+   "at": "2026-12-29T04:11:35Z",
+   "screenshot": "reproductions/1-Arc.png",
+   "emulator": "BizHawk 2.11.1"
   }
  ]
 }
