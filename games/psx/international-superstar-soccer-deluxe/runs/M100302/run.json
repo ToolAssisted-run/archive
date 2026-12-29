@@ -1,0 +1,46 @@
+{
+ "id": "M100302",
+ "game": "psx/international-superstar-soccer-deluxe",
+ "category": {
+  "goal": "2-players"
+ },
+ "authors": [
+  {
+   "user": "TASVideosParaAndroid"
+  }
+ ],
+ "tools": [],
+ "duration": 661.611,
+ "movie": {
+  "file": "M100302.pjm",
+  "format": "pjm",
+  "sha1": "0c4c95f015c0394736db9ee222fa357298cc3381",
+  "frames": 39657,
+  "rerecords": 719,
+  "start": "power-on",
+  "fps": 59.94005994005994
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "PSXjin 2.0.2"
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://m.youtube.com/watch?v=GIm9e8oWEpg"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-29",
+ "submitted": "2026-12-29T13:22:07Z",
+ "submittedBy": "TASVideosParaAndroid",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2460,
+  "url": "https://forum.toolassisted.run/t/2460"
+ }
+}
