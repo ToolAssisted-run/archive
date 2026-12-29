@@ -34,7 +34,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -56,6 +56,14 @@
    "user": "izumi",
    "date": "2026-12-25",
    "at": "2026-12-25T18:46:28Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "Arc",
+   "date": "2026-12-29",
+   "at": "2026-12-29T04:10:56Z",
+   "notes": "Clears Mode B"
   }
  ]
 }
