@@ -25,7 +25,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -41,5 +41,13 @@
  "forum": {
   "topicId": 2448,
   "url": "https://forum.toolassisted.run/t/2448"
- }
+ },
+ "verifications": [
+  {
+   "user": "Arc",
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:28:20Z",
+   "notes": "Reaches the end. Note that Speedrun.com banned use of FCEUX for this game."
+  }
+ ]
 }
