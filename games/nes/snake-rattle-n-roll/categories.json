@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "warps-1-player",
+     "label": "warps, 1 player",
+     "rule": "Complete the game as fast as possible with 1 player; warps allowed. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
