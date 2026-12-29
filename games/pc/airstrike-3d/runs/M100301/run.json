@@ -1,0 +1,38 @@
+{
+ "id": "M100301",
+ "game": "pc/airstrike-3d",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "Dimon12321"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "Beats the game until the final boss. Enters a cheat to finish the mission due to a bug",
+ "contract": {
+  "emulator": "Chimera Nightly-2026-12-22 (Core: PCBox 347fb4eb)"
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=ru-taFuK_9Y"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-28",
+ "submitted": "2026-12-29T11:21:13Z",
+ "submittedBy": "Dimon12321",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2458,
+  "url": "https://forum.toolassisted.run/t/2458"
+ }
+}
