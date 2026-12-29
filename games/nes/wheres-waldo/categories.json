@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "hard",
+     "label": "hard",
+     "rule": "Complete the game on Hard difficulty as fast as possible."
+    }
+   ]
+  }
+ ]
+}
