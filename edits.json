@@ -14712,6 +14712,17 @@
    "date": "2026-12-29",
    "at": "2026-12-29T05:18:04Z",
    "reason": "Timing fix"
+  },
+  {
+   "kind": "run",
+   "key": "M100292",
+   "field": "goal",
+   "from": "fastest-completion",
+   "to": "real-time",
+   "by": "eien86",
+   "date": "2026-12-29",
+   "at": "2026-12-29T05:18:28Z",
+   "reason": "Category fix"
   }
  ]
 }

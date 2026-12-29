@@ -2,7 +2,7 @@
  "id": "M100292",
  "game": "nes/mike-tysons-punch-out",
  "category": {
-  "goal": "fastest-completion"
+  "goal": "real-time"
  },
  "authors": [
   {
