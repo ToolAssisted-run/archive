@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "no-warp-glitch",
+     "label": "no warp glitch",
+     "rule": "Complete all stages without using the pause-during-death stage-skip glitch (USA version). Timing starts from power-on and ends at the last input."
+    }
+   ]
+  }
+ ]
+}
