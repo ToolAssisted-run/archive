@@ -3,18 +3,20 @@ All 31 played stages across all five planets on the USA version, without the Jap
 Category: no warp glitch ("Complete all stages without using the pause-during-death stage-skip glitch (USA version). Timing starts from power-on and ends at the last input."). This matches TASVideos's `baseline` branch ([369M](https://tasvideos.org/369M)), distinct from the faster Japan-only `warp glitch` branch ([3685M](https://tasvideos.org/3685M), 24,654 frames).
 
 ## Comparison
-TASVideos [369M](https://tasvideos.org/369M) by nesrocks (2005, FCEU 0.98.12): 63,599 input frames (17:39.98 at 60 fps; `$002B=0xFE` ending trigger on frame 64,174 in FCEUX 2.6.6 and 64,178 when resynced on MesenCE 2.2.1).
+TASVideos [369M](https://tasvideos.org/369M) by nesrocks (2005, FCEU 0.98.12): 63,599 input frames (17:39.98 at 60 fps; `$002B=0xFE` ending trigger on frame 64,174 in FCEUX 2.6.6).
 - **Input frames:** **2,682 fewer** (−44.63 s) than 369M's 63,599.
 - **Ending trigger (`$002B=0xFE`):** **2,701 fewer** (−44.94 s) than 369M's 64,174.
-- **Lag vs. non-lag breakdown:** 369M takes 64,174 frames to `$002B=0xFE` with 2,496 lag frames (61,678 non-lag) in FCEUX (2,501 lag in MesenCE resync, +5 lag / +4 total from emulator differences). This run takes 61,473 frames with 1,302 lag frames (60,171 non-lag): **1,507 fewer non-lag gameplay frames** and **1,194 fewer lag frames**.
+- **Lag vs. non-lag breakdown:** 369M takes 64,174 frames to `$002B=0xFE` with 2,496 lag frames (61,678 non-lag) in FCEUX. This run takes 61,473 frames with 1,302 lag frames (60,171 non-lag) in BizHawk 2.11.1 (NesHawk): **1,507 fewer non-lag gameplay frames** and **1,194 fewer lag frames**.
 
-| Planet | Control | Clear | Duration |
-|---|---:|---:|---:|
-| Planet 1 (Entries 0–5) | 864 | 14,039 | 13,175 |
-| Planet 2 (Entries 6–12) | 14,893 | 26,933 | 12,040 |
-| Planet 3 (Entries 13–20) | 27,761 | 38,283 | 10,522 |
-| Planet 4 (Entries 21–25) | 39,131 | 49,941 | 10,810 |
-| Planet 5 (Entries 27–31, to `$2B=FE`) | 50,789 | 61,473 | 10,684 |
+| Planet | 369M | This run | Diff | Cumulative |
+|---|---:|---:|---:|---:|
+| Planet 1 (Power-on → Entry 5 clear) | 14,317 | 14,039 | −278 | −278 |
+| Planet 2 (Entry 5 clear → Entry 12 clear) | 13,038 | 12,894 | −144 | −422 |
+| Planet 3 (Entry 12 clear → Entry 20 clear) | 12,393 | 11,350 | −1,043 | −1,465 |
+| Planet 4 (Entry 20 clear → Entry 25 clear) | 12,202 | 11,658 | −544 | −2,009 |
+| Planet 5 (Entry 25 clear → Entry 31 `$2B=FE`) | 12,224 | 11,532 | −692 | −2,701 |
+| **Ending trigger (`$002B=0xFE`)** | **64,174** | **61,473** | **−2,701** | **−2,701** |
+| **Last input** | **63,599** | **60,917** | **−2,682** | **−2,682** |
 
 ## Where the time comes from
 - **Inter-planet cutscene Start-skips:** Complete search of Start inputs across cutscenes (`0A:9BF1`) saves ~32 frames per cutscene (96+ frames over 369M) and aligns `$00A5` to the 4-/8-frame fade grid (`0E:D22F`/`D2A5`).
