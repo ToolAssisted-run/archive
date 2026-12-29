@@ -16,6 +16,8 @@ BTW, I forgot to change the item switch button doing weapon switching as well by
 
 ## Final boss bug and the entering of the mission finishing cheat
 
-Unfortunately, I faced a bug at the final boss which didn't let me proceed. When you destroy both turret levels of the final boss, a cores appears under the turret and you must destroy it to win the game. However, in the TAS, the core doesn't appear, so I couldn't finish the game. I tried waiting for a while, not using items and flamethrower (in case I destroy the core faster than turrets), but nothing worked out. So, I had to enter 'messwiththebest' cheat after a short while of struggles on the video. Yeah, 'cheater' rank, but at least you see the ending screen instead of video abruption.
+Unfortunately, I faced a bug at the final boss which didn't let me proceed. When you destroy both turret levels of the final boss, a cores appears under the turret and you must destroy it to win the game. However, in the TAS, the core doesn't appear, so I couldn't finish the game. I tried waiting for a while, not using items and flamethrower (in case I destroy the core faster than turrets), but nothing worked out. Here is a [video](https://youtu.be/EC0_HyCyF1I?si=rru8TMLPTOZJH2AQ&t=4982) showing how the core appears after the turret is destroyed. 
+
+So, I had to enter 'messwiththebest' cheat after a short while of struggles on the video. Yeah, 'cheater' rank, but at least you see the ending screen instead of video abruption. For this reason, I decided to keep the submission unclassified, because its goal is incompatible.
 
 I remember I faced this bug in my childhood, but my memory isn't so great, because I remembered it only when I faced it while TASing the game.
