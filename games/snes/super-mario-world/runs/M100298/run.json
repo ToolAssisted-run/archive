@@ -1,0 +1,60 @@
+{
+ "id": "M100298",
+ "game": "snes/super-mario-world",
+ "category": {
+  "goal": "game-end-glitch"
+ },
+ "authors": [
+  {
+   "user": "mochi64"
+  },
+  {
+   "user": "Doomsday31415"
+  },
+  {
+   "user": "BrunoVisnadi"
+  },
+  {
+   "user": "Masterjun"
+  }
+ ],
+ "tools": [],
+ "duration": 41.648,
+ "movie": {
+  "file": "M100298.bk2",
+  "format": "bk2",
+  "sha1": "24708abdf57ee2c3e67ba3090841d093ad42f8c7",
+  "frames": 2503,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (BSNESv115+ core)",
+  "files": [
+   {
+    "name": "Super Mario World (USA).sfc",
+    "sha1": "6b47bb75d16514b6a476aa0c73a683a2a4c18765"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/embed/oZMnxII-ab4?si=ezosThq5RqzgfWG7"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-26",
+ "submitted": "2026-12-29T00:36:39Z",
+ "submittedBy": "mochi64",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2454,
+  "url": "https://forum.toolassisted.run/t/2454"
+ }
+}
