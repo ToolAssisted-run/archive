@@ -66,10 +66,8 @@ Each stage runs from its first visible active gameplay frame to the next stage's
 
 ## Credits & Thanks
 
-- Jordan Mechner and Virgin Games for *Prince of Persia* (NES).
+- Jordan Mechner 
 - `eien86` (`[4651M]`) and `Challenger` (`[4158M]`) for foundational routing, glitches, and previous records.
-- Alyosha and FractalFusion for emulator accuracy auditing and comparison tooling inspiration.
-- The BizHawk (`NesHawk`) and JaffarPlus communities.
 
 [4651M]: https://tasvideos.org/4651M
 [4158M]: https://tasvideos.org/4158M
