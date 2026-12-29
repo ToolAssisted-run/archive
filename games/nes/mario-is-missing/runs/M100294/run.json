@@ -24,7 +24,7 @@
   "emulator": "FCEUX 2.8.1"
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "provisional"
  },
  "encodes": [
@@ -48,6 +48,15 @@
    "date": "2026-12-29",
    "at": "2026-12-29T00:28:20Z",
    "notes": "Reaches the end. Note that Speedrun.com banned use of FCEUX for this game."
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Arc",
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:28:43Z",
+   "screenshot": "reproductions/1-Arc.png",
+   "emulator": "FCEUX 2.8.1"
   }
  ]
 }
