@@ -1,0 +1,64 @@
+{
+ "id": "M100300",
+ "game": "nes/ice-climber",
+ "category": {
+  "goal": "1-player"
+ },
+ "authors": [
+  {
+   "user": "eien86"
+  }
+ ],
+ "derivedFrom": "Based on https://toolassisted.run/runs/M100269/ by danielx",
+ "tools": [],
+ "duration": 1078.241,
+ "movie": {
+  "file": "M100300.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "23296c33d68ff1ddc370508efb45d4f9c11b9390",
+  "frames": 64801,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera (Core: QuickerNesHawk ceabff96)",
+  "files": [
+   {
+    "name": "Ice Climber (U) [!].nes",
+    "sha1": "09d97003bf9d676f24a75cf3e1dced28cda3be59"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Q5fuUlEtSyA"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/4qbJLxolJ6c",
+   "title": "Comparison Highlights",
+   "description": "Improvement over https://toolassisted.run/runs/M100269/",
+   "thumbnail": "alt-432bf3023d82.jpg"
+  }
+ ],
+ "attachments": [
+  {
+   "file": "attachments/iceClimber-64801.bk2",
+   "role": "submitted attachment"
+  }
+ ],
+ "completed": "2026-12-29",
+ "submitted": "2026-12-29T09:26:07Z",
+ "submittedBy": "eien86",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2456,
+  "url": "https://forum.toolassisted.run/t/2456"
+ }
+}
