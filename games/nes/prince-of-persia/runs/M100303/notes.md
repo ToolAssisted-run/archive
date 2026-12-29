@@ -1,4 +1,4 @@
-A few new uses and exploitations of the Up+B variant of bad-access actions I had discovered back then but only used to a certain degree.
+A couple new uses and exploitations of the Up+B variant of bad-access actions I had discovered back then but only used to a certain degree. Better fighting encounters also contribute to the improvement.
 
 # Prince of Persia (NES) "any%" in 15:16.22 (55,064 frames)
 
