@@ -6,8 +6,13 @@
    "options": [
     {
      "key": "fastest-completion",
-     "label": "fastest completion",
-     "rule": "Complete the game as fast as possible."
+     "label": "IGT",
+     "rule": "Finish the game with the last in game timer"
+    },
+    {
+     "key": "real-time",
+     "label": "Real Time",
+     "rule": "Finish the game in the last frames,  sacrificing IGT"
     }
    ]
   }

@@ -14679,6 +14679,39 @@
    "date": "2026-12-28",
    "at": "2026-12-28T17:46:10Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "nes/mike-tysons-punch-out:real-time",
+   "field": "added",
+   "from": "",
+   "to": "Real Time",
+   "by": "eien86",
+   "date": "2026-12-29",
+   "at": "2026-12-29T05:18:04Z",
+   "reason": "Timing fix"
+  },
+  {
+   "kind": "category",
+   "key": "nes/mike-tysons-punch-out:fastest-completion",
+   "field": "label",
+   "from": "fastest completion",
+   "to": "IGT",
+   "by": "eien86",
+   "date": "2026-12-29",
+   "at": "2026-12-29T05:18:04Z",
+   "reason": "Timing fix"
+  },
+  {
+   "kind": "category",
+   "key": "nes/mike-tysons-punch-out:fastest-completion",
+   "field": "rule",
+   "from": "Complete the game as fast as possible.",
+   "to": "Finish the game with the last in game timer",
+   "by": "eien86",
+   "date": "2026-12-29",
+   "at": "2026-12-29T05:18:04Z",
+   "reason": "Timing fix"
   }
  ]
 }
