@@ -8,13 +8,39 @@ TASVideos [369M](https://tasvideos.org/369M) by nesrocks (2005, FCEU 0.98.12): 6
 - **Ending trigger (`$002B=0xFE`):** **2,701 fewer** (−44.94 s) than 369M's 64,174.
 - **Lag vs. non-lag breakdown:** 369M takes 64,174 frames to `$002B=0xFE` with 2,496 lag frames (61,678 non-lag) in FCEUX. This run takes 61,473 frames with 1,302 lag frames (60,171 non-lag) in BizHawk 2.11.1 (NesHawk): **1,507 fewer non-lag gameplay frames** and **1,194 fewer lag frames**.
 
-| Planet | 369M | This run | Diff | Cumulative |
+| Section (prev clear → clear) | 369M | This run | Diff | Cumulative |
 |---|---:|---:|---:|---:|
-| Planet 1 (Power-on → Entry 5 clear) | 14,317 | 14,039 | −278 | −278 |
-| Planet 2 (Entry 5 clear → Entry 12 clear) | 13,038 | 12,894 | −144 | −422 |
-| Planet 3 (Entry 12 clear → Entry 20 clear) | 12,393 | 11,350 | −1,043 | −1,465 |
-| Planet 4 (Entry 20 clear → Entry 25 clear) | 12,202 | 11,658 | −544 | −2,009 |
-| Planet 5 (Entry 25 clear → Entry 31 `$2B=FE`) | 12,224 | 11,532 | −692 | −2,701 |
+| Planet 1 · Area 1 | 2,715 | 2,647 | −68 | −68 |
+| Planet 1 · Area 2 | 1,116 | 1,051 | −65 | −133 |
+| Planet 1 · Portal 1 | 421 | 421 | 0 | −133 |
+| Planet 1 · Area 3 | 7,754 | 7,582 | −172 | −305 |
+| Planet 1 · Portal 2 | 1,163 | 1,183 | +20 | −285 |
+| Planet 1 · Area 4 (Boss) | 1,148 | 1,155 | +7 | −278 |
+| Planet 2 · Area 1 | 1,824 | 1,784 | −40 | −318 |
+| Planet 2 · Portal 1 | 421 | 421 | 0 | −318 |
+| Planet 2 · Area 2 | 6,347 | 6,394 | +47 | −271 |
+| Planet 2 · Portal 2 | 434 | 445 | +11 | −260 |
+| Planet 2 · Area 3 | 1,709 | 1,537 | −172 | −432 |
+| Planet 2 · Portal 3 | 1,155 | 1,110 | −45 | −477 |
+| Planet 2 · Area 4 (Boss) | 1,148 | 1,203 | +55 | −422 |
+| Planet 3 · Area 1 | 3,254 | 2,652 | −602 | −1,024 |
+| Planet 3 · Portal 1 | 436 | 435 | −1 | −1,025 |
+| Planet 3 · Area 2 | 2,284 | 2,198 | −86 | −1,111 |
+| Planet 3 · Portal 2 | 433 | 435 | +2 | −1,109 |
+| Planet 3 · Area 1 (Return) | 1,038 | 966 | −72 | −1,181 |
+| Planet 3 · Portal 3 | 1,056 | 1,038 | −18 | −1,199 |
+| Planet 3 · Area 3 | 2,853 | 2,618 | −235 | −1,434 |
+| Planet 3 · Area 4 (Boss) | 1,039 | 1,008 | −31 | −1,465 |
+| Planet 4 · Area 1 | 1,969 | 1,756 | −213 | −1,678 |
+| Planet 4 · Portal 1 | 672 | 635 | −37 | −1,715 |
+| Planet 4 · Area 2 | 7,819 | 7,654 | −165 | −1,880 |
+| Planet 4 · Portal 2 | 525 | 543 | +18 | −1,862 |
+| Planet 4 · Area 3 (Boss) | 1,217 | 1,070 | −147 | −2,009 |
+| Planet 5 · Area 1 | 1,876 | 1,761 | −115 | −2,124 |
+| Planet 5 · Portal 1 | 595 | 601 | +6 | −2,118 |
+| Planet 5 · Area 2 | 4,504 | 4,389 | −115 | −2,233 |
+| Planet 5 · Portal 2 | 448 | 436 | −12 | −2,245 |
+| Planet 5 · Final Gauntlet & Dr. Jose | 4,801 | 4,345 | −456 | −2,701 |
 | **Ending trigger (`$002B=0xFE`)** | **64,174** | **61,473** | **−2,701** | **−2,701** |
 | **Last input** | **63,599** | **60,917** | **−2,682** | **−2,682** |
 
