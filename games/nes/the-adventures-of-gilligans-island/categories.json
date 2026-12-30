@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "any",
+     "label": "Any%",
+     "rule": "Complete the game as fast as possible: all four episodes from START, without a password or the episode select on controller 2. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
