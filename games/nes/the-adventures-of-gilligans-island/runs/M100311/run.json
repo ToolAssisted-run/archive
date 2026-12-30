@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:38:50Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:38:50Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Adventures of Gilligan's Island, The (USA).nes\": a13dd4b5b89d9409f17cddac89d6cd9565ce515f"
   }
  ]
 }
