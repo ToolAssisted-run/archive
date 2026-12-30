@@ -1,0 +1,51 @@
+{
+ "id": "M100312",
+ "game": "nes/genghis-khan",
+ "category": {
+  "goal": "mongol-conquest"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 813.177,
+ "movie": {
+  "file": "M100312.bk2",
+  "format": "bk2",
+  "sha1": "7c8bbb35817f38393abf16b0af32744529764a6a",
+  "frames": 48871,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Genghis Khan (USA).nes",
+    "sha1": "be6df10faf0769db322ead20d284d263798a70db"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/cKRZo7_bHWs"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-29",
+ "submitted": "2026-12-30T20:37:55Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2478,
+  "url": "https://forum.toolassisted.run/t/2478"
+ }
+}
