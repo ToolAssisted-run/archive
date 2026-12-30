@@ -47,5 +47,12 @@
  "forum": {
   "topicId": 2474,
   "url": "https://forum.toolassisted.run/t/2474"
- }
+ },
+ "likes": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-30",
+   "at": "2026-12-30T20:30:50Z"
+  }
+ ]
 }
