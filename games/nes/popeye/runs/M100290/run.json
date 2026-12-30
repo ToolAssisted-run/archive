@@ -31,7 +31,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -63,6 +63,14 @@
    "screenshot": "reproductions/1-toca.jpg",
    "emulator": "BizHawk 2.11.1",
    "notes": "SHA1 hash of \"Popeye (Japan).nes\": 0033eba3b718c54f5111e4f7d4c4d915a0e93897"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T16:37:02Z",
+   "expert": true
   }
  ]
 }
