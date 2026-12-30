@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -47,5 +47,14 @@
  "forum": {
   "topicId": 2399,
   "url": "https://forum.toolassisted.run/t/2399"
- }
+ },
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T09:17:54Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "Chimera build: Commit b18acdd9f (2026-12-29 12:31 CET) Core and version: Mesen 2026-12-15 23:00 CET (5b00ed2a)"
+  }
+ ]
 }
