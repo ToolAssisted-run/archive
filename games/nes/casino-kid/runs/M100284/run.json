@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -61,6 +61,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:08:35Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:08:36Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.1",
+   "notes": "SHA1 hash of \"Casino Kid (USA).nes\": 3248834bc6b84ff12cde0ccdce1b3b8bf761cd5f"
   }
  ]
 }
