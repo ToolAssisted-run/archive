@@ -14844,6 +14844,17 @@
    "date": "2026-12-30",
    "at": "2026-12-30T18:12:26Z",
    "reason": "ACE is not a category"
+  },
+  {
+   "kind": "run",
+   "key": "M100260",
+   "field": "goalDescription",
+   "from": "ACE (Bad Apple but it's a fully playable level)",
+   "to": "Arbitrary code execution (Bad Apple but it's a fully playable level)",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T18:12:52Z",
+   "reason": "better goal"
   }
  ]
 }
