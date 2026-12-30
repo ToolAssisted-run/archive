@@ -30,7 +30,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -63,6 +63,13 @@
    "at": "2026-12-30T08:14:51Z",
    "screenshot": "reproductions/1-PASRC.png",
    "emulator": "BizHawk Commit 0ac0b82/Ares64"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T08:15:20Z"
   }
  ]
 }
