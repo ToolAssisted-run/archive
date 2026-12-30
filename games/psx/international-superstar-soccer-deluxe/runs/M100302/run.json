@@ -2,7 +2,7 @@
  "id": "M100302",
  "game": "psx/international-superstar-soccer-deluxe",
  "category": {
-  "goal": "2-players"
+  "goal": "unclassified"
  },
  "authors": [
   {
@@ -42,5 +42,6 @@
  "forum": {
   "topicId": 2460,
   "url": "https://forum.toolassisted.run/t/2460"
- }
+ },
+ "goalDescription": "Glitchfest (2 players)"
 }

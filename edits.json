@@ -14877,6 +14877,28 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:42:00Z",
    "reason": "changed category"
+  },
+  {
+   "kind": "run",
+   "key": "M100302",
+   "field": "goal",
+   "from": "2-players",
+   "to": "unclassified",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:42:49Z",
+   "reason": "changed category"
+  },
+  {
+   "kind": "run",
+   "key": "M100302",
+   "field": "goalDescription",
+   "from": "",
+   "to": "Glitchfest (2 players)",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:42:49Z",
+   "reason": "changed category"
   }
  ]
 }
