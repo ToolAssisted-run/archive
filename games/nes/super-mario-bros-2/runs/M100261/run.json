@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -55,6 +55,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T20:09:07Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T20:09:07Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Super Mario Bros. 2 (USA).nes\": 7df0f595b074f587c6a1d8f47e031f045d540dae"
   }
  ]
 }
