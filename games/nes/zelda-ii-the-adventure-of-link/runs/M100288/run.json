@@ -36,7 +36,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -64,6 +64,15 @@
    "user": "KusogeMan",
    "date": "2026-12-28",
    "at": "2026-12-28T16:31:36Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T07:36:29Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "FCEUX 2.8.1"
   }
  ]
 }
