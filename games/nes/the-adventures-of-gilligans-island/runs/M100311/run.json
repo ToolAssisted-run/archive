@@ -1,0 +1,51 @@
+{
+ "id": "M100311",
+ "game": "nes/the-adventures-of-gilligans-island",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1538.05,
+ "movie": {
+  "file": "M100311.bk2",
+  "format": "bk2",
+  "sha1": "21bdaecb0a794d380c88f1c89e5f804a37356013",
+  "frames": 92435,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Adventures of Gilligan's Island, The (USA).nes",
+    "sha1": "e010e3edf5601235010ffbe7975dd8d255153872"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Ov0vAixoSFw"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-30",
+ "submitted": "2026-12-30T20:14:03Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2476,
+  "url": "https://forum.toolassisted.run/t/2476"
+ }
+}
