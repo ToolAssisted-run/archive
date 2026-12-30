@@ -14855,6 +14855,28 @@
    "date": "2026-12-30",
    "at": "2026-12-30T18:12:52Z",
    "reason": "better goal"
+  },
+  {
+   "kind": "run",
+   "key": "M100291",
+   "field": "goal",
+   "from": "fastest-completion",
+   "to": "unclassified",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:42:00Z",
+   "reason": "changed category"
+  },
+  {
+   "kind": "run",
+   "key": "M100291",
+   "field": "goalDescription",
+   "from": "",
+   "to": "Glitchfest",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:42:00Z",
+   "reason": "changed category"
   }
  ]
 }

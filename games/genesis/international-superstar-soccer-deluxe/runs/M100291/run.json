@@ -2,7 +2,7 @@
  "id": "M100291",
  "game": "genesis/international-superstar-soccer-deluxe",
  "category": {
-  "goal": "fastest-completion"
+  "goal": "unclassified"
  },
  "authors": [
   {
@@ -48,5 +48,6 @@
    "date": "2026-12-28",
    "at": "2026-12-28T17:22:13Z"
   }
- ]
+ ],
+ "goalDescription": "Glitchfest"
 }
