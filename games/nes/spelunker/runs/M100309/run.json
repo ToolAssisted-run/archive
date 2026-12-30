@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -61,6 +61,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:10:18Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:10:19Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "FCEUX 2.8.1",
+   "notes": "SHA1 hash of \"Spelunker (Japan).nes\": dfd3eebd6b330b54829a62318ad8c0c1ea2a1fb0"
   }
  ]
 }
