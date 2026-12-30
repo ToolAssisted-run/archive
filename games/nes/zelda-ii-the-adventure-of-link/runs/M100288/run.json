@@ -37,7 +37,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -73,6 +73,13 @@
    "at": "2026-12-30T07:36:29Z",
    "screenshot": "reproductions/1-PASRC.png",
    "emulator": "FCEUX 2.8.1"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T07:36:34Z"
   }
  ]
 }
