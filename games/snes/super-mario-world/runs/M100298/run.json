@@ -39,7 +39,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -56,5 +56,14 @@
  "forum": {
   "topicId": 2454,
   "url": "https://forum.toolassisted.run/t/2454"
- }
+ },
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T08:01:28Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "BizHawk Commit 0ac0b82/BSNESv115+"
+  }
+ ]
 }
