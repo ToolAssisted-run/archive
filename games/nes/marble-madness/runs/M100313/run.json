@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:21:22Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:21:23Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Marble Madness (USA).nes\": db009866ecf20cfdce93dca861f5be1f9dfaaf2b"
   }
  ]
 }
