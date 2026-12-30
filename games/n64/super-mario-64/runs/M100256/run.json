@@ -29,7 +29,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -55,5 +55,14 @@
    "post": 2
   }
  ],
- "derivedFrom": "This movie is based on a previous work from (1) https://youtu.be/fXT7Wyt94Ek by Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Dabs, Gaehne D, Eru, sm64expert, dar gos, Superdavo0001 & IsaacA; (2) https://youtu.be/tHFw6A-tdpU by frKieran, mkdasher, SilentSlayers, snark, Krithalith, Crackhex, Manama, FeijoadaMolhada, ChouxZi3, Alexpalix1, Superdavo0001, tesserakt & IsaacA, and; (3) https://youtu.be/mVwQD1jTERA by Alexpalix1, DyllonStej, Frame, frKieran, MICKEY_Vis11189, Plush, roblox8192, RSw, SammerZ, snark, ToT, Xander, atmpas, Bretaigne, ChouxZi3, circumark, Crackhex, elbertito, Eru, FeijoadaMolhada, fifdspence, Krithalith, Manama, sm64expert, Superdavo0001, tesserakt & tjk. Finally, also 3 frame improvement from Alexpalix1 in Bowser 3."
+ "derivedFrom": "This movie is based on a previous work from (1) https://youtu.be/fXT7Wyt94Ek by Tyler_Kehne, mkdasher, sonicpacker, snark, SilentSlayers, ToT, Plush, Dabs, Gaehne D, Eru, sm64expert, dar gos, Superdavo0001 & IsaacA; (2) https://youtu.be/tHFw6A-tdpU by frKieran, mkdasher, SilentSlayers, snark, Krithalith, Crackhex, Manama, FeijoadaMolhada, ChouxZi3, Alexpalix1, Superdavo0001, tesserakt & IsaacA, and; (3) https://youtu.be/mVwQD1jTERA by Alexpalix1, DyllonStej, Frame, frKieran, MICKEY_Vis11189, Plush, roblox8192, RSw, SammerZ, snark, ToT, Xander, atmpas, Bretaigne, ChouxZi3, circumark, Crackhex, elbertito, Eru, FeijoadaMolhada, fifdspence, Krithalith, Manama, sm64expert, Superdavo0001, tesserakt & tjk. Finally, also 3 frame improvement from Alexpalix1 in Bowser 3.",
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T08:14:51Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "BizHawk Commit 0ac0b82/Ares64"
+  }
+ ]
 }
