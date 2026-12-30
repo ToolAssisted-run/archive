@@ -1,0 +1,15 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "mongol-conquest",
+     "label": "Mongol Conquest",
+     "rule": "Start Mongol Conquest on any game level and conquer all 14 countries as fast as possible, until the victory picture. Timing ends at the last input."
+    }
+   ]
+  }
+ ]
+}
