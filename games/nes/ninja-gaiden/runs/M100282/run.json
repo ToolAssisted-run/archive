@@ -40,7 +40,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -57,5 +57,15 @@
  "forum": {
   "topicId": 2430,
   "url": "https://forum.toolassisted.run/t/2430"
- }
+ },
+ "reproductions": [
+  {
+   "user": "danielx",
+   "date": "2026-12-30",
+   "at": "2026-12-30T00:09:55Z",
+   "screenshot": "reproductions/1-danielx.png",
+   "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+   "notes": "Reproduced from power-on in BizHawk 2.11.1 (NesHawk) on Ninja Gaiden (USA): 5,919 frames, reaches the ending and plays cleanly through the credits to \"THE END\"."
+  }
+ ]
 }
