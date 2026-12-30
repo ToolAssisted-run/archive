@@ -1,0 +1,51 @@
+{
+ "id": "M100310",
+ "game": "nes/dick-tracy",
+ "category": {
+  "goal": "any"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1011.002,
+ "movie": {
+  "file": "M100310.bk2",
+  "format": "bk2",
+  "sha1": "53d25ae56efa5edbc4866e68482919e567db6284",
+  "frames": 60760,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Dick Tracy (USA).nes",
+    "sha1": "0c0a057970f671210c4d3eb99b34e52ade42f892"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/FKfFgh_2lEM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-30",
+ "submitted": "2026-12-30T20:11:27Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2474,
+  "url": "https://forum.toolassisted.run/t/2474"
+ }
+}
