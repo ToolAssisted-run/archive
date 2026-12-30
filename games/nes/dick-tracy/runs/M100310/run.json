@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -61,6 +61,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:22:17Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:22:18Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Dick Tracy (USA).nes\": 66a1dd97389ba92ac2cbb956858ecf48be32cd18"
   }
  ]
 }
