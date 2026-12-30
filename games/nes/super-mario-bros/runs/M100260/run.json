@@ -2,7 +2,7 @@
  "id": "M100260",
  "game": "nes/super-mario-bros",
  "category": {
-  "goal": "ace"
+  "goal": "unclassified"
  },
  "authors": [
   {
@@ -104,5 +104,6 @@
    "emulator": "BizHawk 2.11.1 (Core: SubNESHawk)",
    "notes": "The movie plays through in BizHawk 2.11.1 (SubNESHawk) on Super Mario Bros. (World). As in the author's video, World B-A starts from 1-2 and Mario stays alive through the whole animation, to the black screen with the timer at 000."
   }
- ]
+ ],
+ "goalDescription": "ACE (Bad Apple but it's a fully playable level)"
 }
