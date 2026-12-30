@@ -37,7 +37,7 @@
  },
  "status": {
   "reproduced": "community",
-  "verified": "none"
+  "verified": "provisional"
  },
  "encodes": [
   {
@@ -84,6 +84,13 @@
    "user": "KusogeMan",
    "date": "2026-12-28",
    "at": "2026-12-28T10:42:26Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-30",
+   "at": "2026-12-30T09:06:30Z"
   }
  ]
 }
