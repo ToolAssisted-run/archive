@@ -14899,6 +14899,17 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:42:49Z",
    "reason": "changed category"
+  },
+  {
+   "kind": "category",
+   "key": "psx/international-superstar-soccer-deluxe:2-players",
+   "field": "removed",
+   "from": "2 Players",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-30",
+   "at": "2026-12-30T22:43:17Z",
+   "reason": ".."
   }
  ]
 }
