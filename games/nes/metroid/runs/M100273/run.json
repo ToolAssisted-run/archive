@@ -2,7 +2,8 @@
  "id": "M100273",
  "game": "nes/metroid",
  "category": {
-  "goal": "credits-warp"
+  "goal": "credits-warp",
+  "sub": "fastest-completion"
  },
  "authors": [
   {
