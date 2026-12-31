@@ -231,7 +231,8 @@
       "none",
       "provisional",
       "confirmed",
-      "imported"
+      "imported",
+      "unverified"
      ]
     }
    }
@@ -424,6 +425,10 @@
      "expert": {
       "type": "boolean",
       "description": "the verifier covered this game when they verified: this verification confirms the run"
+     },
+     "failed": {
+      "const": true,
+      "description": "a covering expert judged the run failed verification (marks the run unverified; requires expert: true and a public reason in notes)"
      },
      "at": {
       "type": "string",

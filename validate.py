@@ -716,6 +716,11 @@ def check_run(rdir, gdir, cats, valid_opts):
                 if u in seen_users:
                     err(f'{rdir}: duplicate {kind[:-1]} by {act["user"]!r} — one per user')
                 seen_users.add(u)
+            if kind == 'verifications' and act.get('failed'):
+                if not act.get('expert'):
+                    err(f'{rdir}: failed verification by {act["user"]!r} requires expert: true')
+                if len((act.get('notes') or '').strip()) < 2:
+                    err(f'{rdir}: failed verification by {act["user"]!r} must state a public reason in notes')
             shot = act.get('screenshot')
             if shot:
                 want_dir = 'reproductions/'
@@ -877,10 +882,16 @@ def check_run(rdir, gdir, cats, valid_opts):
                 f'roster derives {want_repro!r}')
     if st.get('verified') != 'imported':
         live_v = [a for a in r.get('verifications', []) if not a.get('invalidated')]
+        live_fail = [a for a in live_v if a.get('failed')]
+        live_pass = [a for a in live_v if not a.get('failed')]
+        if live_fail and live_pass:
+            err(f'{rdir}: live failed verification cannot coexist with live passing verifications')
         # verification gates ranking (2026-08-19): community = provisional
-        # (ranked), a covering expert's = confirmed (permanent)
-        want_ver = ('confirmed' if any(a.get('expert') for a in live_v) else
-                    'provisional' if live_v else 'none')
+        # (ranked), a covering expert's = confirmed (permanent), a covering
+        # expert's failed verification = unverified (unranked)
+        want_ver = ('unverified' if live_fail else
+                    'confirmed' if any(a.get('expert') for a in live_pass) else
+                    'provisional' if live_pass else 'none')
         if st.get('verified') != want_ver:
             err(f'{rdir}: status.verified is {st.get("verified")!r} but the '
                 f'roster derives {want_ver!r}')
