@@ -1,0 +1,38 @@
+{
+ "id": "M100318",
+ "game": "chip8/submarine",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "TASVideosParaAndroid"
+  }
+ ],
+ "tools": [],
+ "videoOnly": true,
+ "duration": 26.2,
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": ""
+ },
+ "status": {
+  "reproduced": "not-applicable",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://m.youtube.com/watch?v=8_HezOkAqeM"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-31",
+ "submitted": "2026-12-31T13:01:26Z",
+ "submittedBy": "TASVideosParaAndroid",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2488,
+  "url": "https://forum.toolassisted.run/t/2488"
+ }
+}
