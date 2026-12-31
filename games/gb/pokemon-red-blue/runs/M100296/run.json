@@ -35,7 +35,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -59,6 +59,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:44:07Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-31",
+   "at": "2026-12-31T11:00:16Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.5.2",
+   "notes": "Successfully reproduced on Zorin OS using BizHawk 2.5.2 (Gambatte) through Wine 11.0 (dedicated Wine prefix:\r\nexport WINEPREFIX=\"$HOME/.wine-bizhawk252\"\r\nwinetricks dotnet48 vcrun2019\r\nwine EmuHawk.exe\r\n)\r\nSHA1 hashes:\r\n- \"Pokemon - Blue Version (USA, Europe) (SGB Enhanced).gb\": d7037c83e1ae5b39bde3c30787637ba1d4c48ce2\r\n- \"GB_dmg.bin\" (firmware): 4ed31ec6b0b175bb109c0eb5fd3d193da823339f\r\n- \"GBC_agb.bin\" (firmware): fa5287e24b0fa533b3b5ef2b28a81245346c1a0f"
   }
  ]
 }
