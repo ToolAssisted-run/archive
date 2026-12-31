@@ -40,7 +40,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -84,6 +84,15 @@
    "user": "Dimon12321",
    "date": "2026-12-31",
    "at": "2026-12-31T14:37:12Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-31",
+   "at": "2026-12-31T14:41:20Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "Chimera Nightly 2026-12-28 (Core: QuickerNesHawk caa08140)"
   }
  ]
 }
