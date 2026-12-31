@@ -24,7 +24,7 @@
   "emulator": "Gens-rr 11"
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -49,5 +49,14 @@
    "at": "2026-12-28T17:22:13Z"
   }
  ],
- "goalDescription": "Glitchfest"
+ "goalDescription": "Glitchfest",
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-31",
+   "at": "2026-12-31T14:45:08Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "Gens-Rerecording v11b"
+  }
+ ]
 }
