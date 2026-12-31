@@ -5,22 +5,24 @@ Category: fastest completion ("Complete the game as fast as possible."). This ru
 ## Comparison
 TASVideos [1321M](https://tasvideos.org/1321M) by nesrocks (2009, FCEU 0.98.12): 70,156 input frames (19:29.27 at 60 fps; ending on frame 71,399 on NesHawk). This run is **7,290 input frames (−121.30 s) shorter**. Emulator timing accounts for virtually none of that margin (1321M replays in 70,156 input frames on both FCEUX and NesHawk, with +7 lag frames on NesHawk: 485 vs 478).
 
-| Stage (control to next) | 1321M | This run | Diff |
-|---|---:|---:|---:|
-| Stage 1 | 6,291 | 6,244 | −47 |
-| Stage 2 | 4,389 | 4,235 | −154 |
-| Stage 3 | 6,085 | 5,630 | −455 |
-| Stage 4 | 4,325 | 3,157 | −1,168 |
-| Stage 5 | 6,278 | 5,994 | −284 |
-| Stage 6 | 5,062 | 3,939 | −1,123 |
-| Stage 7 | 5,119 | 5,118 | −1 |
-| Stage 8 | 4,168 | 3,243 | −925 |
-| Stage 9 | 5,544 | 4,694 | −850 |
-| Stage 10 | 3,858 | 3,165 | −693 |
-| Stage 11 | 5,912 | 5,508 | −404 |
-| Stage 12 | 2,848 | 2,692 | −156 |
-| Stage 13 | 5,725 | 5,518 | −207 |
-| Stage 14 (to last input) | 4,487 | 3,664 | −823 |
+## Stage times
+
+| Stage (control to next) | Frames |
+|---|---:|
+| Stage 1 | 6,244 |
+| Stage 2 | 4,235 |
+| Stage 3 | 5,630 |
+| Stage 4 | 3,157 |
+| Stage 5 | 5,994 |
+| Stage 6 | 3,939 |
+| Stage 7 | 5,118 |
+| Stage 8 | 3,243 |
+| Stage 9 | 4,694 |
+| Stage 10 | 3,165 |
+| Stage 11 | 5,508 |
+| Stage 12 | 2,692 |
+| Stage 13 | 5,518 |
+| Stage 14 (to last input) | 3,664 |
 
 ## Where the time comes from
 - **Preserved speed-cap hopping:** The game only resets the speed cap (`$00A7`) while Noid stands on the ground (`07:C944`). Jumping on the exact landing frame keeps the speed power-up's `56/32` px/f cap (vs normal `40/32`) across stages, contests, and crushers from Stage 6 to the end.
