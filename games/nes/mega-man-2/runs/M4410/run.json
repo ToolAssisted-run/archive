@@ -1,0 +1,56 @@
+{
+ "id": "M4410",
+ "game": "nes/mega-man-2",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Shinryuu"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M4410.fm2",
+  "format": "fm2",
+  "sha1": "565fb300748f378e220c1be0095bf09a3c90c903",
+  "frames": 85279,
+  "rerecords": 118012,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.3.0",
+  "files": [
+   {
+    "name": "Rockman 2 - Dr. Wily no Nazo (J) [!].nes",
+    "sha1": "fb51875d1ff4b0deee97e967e6434ff514f3c2f2"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/4410M",
+  "importedBy": "Shinryuu",
+  "importedAt": "2026-12-31"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=RExJ5vgANTw"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megaman2-tasv2-shinryuu/megaman2-tasv2-shinryuu.mkv"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megaman2-tasv2-shinryuu/megaman2-tasv2-shinryuu_512kb.mp4"
+  }
+ ],
+ "submitted": "2021-03-11T15:56:43",
+ "attachments": []
+}

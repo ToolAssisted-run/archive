@@ -13,6 +13,11 @@
      "key": "game-end-glitch",
      "label": "game end glitch",
      "rule": "Trigger the end credits by glitch manipulation as soon as possible"
+    },
+    {
+     "key": "baseline",
+     "label": "fastest completion",
+     "rule": "Complete the game as fast as possible."
     }
    ]
   }

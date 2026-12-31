@@ -1,0 +1,77 @@
+{
+ "id": "M4131",
+ "game": "nes/mega-man",
+ "category": {
+  "goal": "baseline"
+ },
+ "authors": [
+  {
+   "user": "Shinryuu"
+  },
+  {
+   "user": "pirohiko"
+  },
+  {
+   "user": "Maru"
+  },
+  {
+   "user": "finalfighter"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M4131.fm2",
+  "format": "fm2",
+  "sha1": "ae7ec218496680e3c9e2a1b9ab631c506f89b063",
+  "frames": 35179,
+  "rerecords": 256326,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "FCEUX 2.2.3",
+  "files": [
+   {
+    "name": "Rockman (J).nes",
+    "sha1": "ea93f3f2fd561c1cee59ad51cfcb10f3dd83766f"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "imported",
+  "verified": "imported"
+ },
+ "imported": {
+  "source": "https://tasvideos.org/4131M",
+  "importedBy": "Shinryuu",
+  "importedAt": "2026-12-31"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=JFbSsf7kW9U"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megamanj-tas-shinryuu_pirohiko_maru_finalfighter/megamanj-tas-shinryuu_pirohiko_maru_finalfighter.mkv"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megamanj-tas-shinryuu_pirohiko_maru_finalfighter/megamanj-tas-shinryuu_pirohiko_maru_finalfighter_512kb.mp4"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megamanj-tas-shinryuu_pirohiko_maru_finalfighter/megamanj-tas-shinryuu_pirohiko_maru_finalfighter_fixedgraphics.mkv"
+  },
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=txCFtf8zoAU"
+  },
+  {
+   "kind": "archive",
+   "url": "https://archive.org/download/megamanj-tas-shinryuu_pirohiko_maru_finalfighter/megamanj-tas-shinryuu_pirohiko_maru_finalfighter_fixedgraphics_512kb.mp4"
+  }
+ ],
+ "submitted": "2020-03-14T15:18:39",
+ "attachments": []
+}
