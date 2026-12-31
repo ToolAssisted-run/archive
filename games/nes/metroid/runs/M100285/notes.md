@@ -1,8 +1,10 @@
 From power-on to the ending with a password that holds code, in **94 input frames (1.564 s)**, counted on BizHawk 2.11.1 (NesHawk) and timed to the last input. Nothing is pressed after that. The ending is on screen from frame 120, and the whole of it plays through the credits to The End.
 
-It is **2 frames (0.03 s) shorter** than our own [M100275](https://toolassisted.run/runs/M100275/), and the Samus scene, which was garbled there, is now the game's own.
+It is **2 frames (0.03 s) shorter** than our own [M100275](https://toolassisted.run/runs/M100275/), and the Samus scene, which was garbled there, is now the game's own but for a color tint.
 
-**One line of the credits comes early:** a "CONVERTED BY" stands under KIYOTAKE. The crash leaves the credits' page counter at 3, so just before the ending starts the game prints a line of page 3, and it stays there. Everything else in the message, the credits, and The End is as it should be.
+**One line of the credits comes early:** a "CONVERTED BY" stands under KIYOTAKE. The crash leaves the credits' page counter at 3, so just before the ending starts the game prints a line of page 3, and it stays there.
+
+**The colors are tinted:** the crash leaves two of the NES's color emphasis bits on (red and green) for the whole ending, so the blue credits look teal. Everything else in the message, the credits, and The End is as it should be.
 
 ## How it works
 Password: `z0XYKW nzXCPP / Oeec?W x0yxp0`
