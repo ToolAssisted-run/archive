@@ -1,0 +1,51 @@
+{
+ "id": "M100317",
+ "game": "nes/metroid",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M100317.bk2",
+  "format": "bk2",
+  "sha1": "a721271699d8665145ce6148928433a6b12f7839",
+  "frames": 117,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "Reach the game's best ending as fast as possible from power-on, by any means, with the ending shown as the game itself shows it. Timing ends at the last input.",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Metroid (USA).nes",
+    "sha1": "ecf39ec5a33e6a6f832f03e8ffc61c5d53f4f90b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/NSLNP6j7isQ"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-30",
+ "submitted": "2026-12-31T05:56:05Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2484,
+  "url": "https://forum.toolassisted.run/t/2484"
+ }
+}
