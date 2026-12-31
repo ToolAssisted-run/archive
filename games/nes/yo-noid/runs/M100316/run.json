@@ -1,0 +1,51 @@
+{
+ "id": "M100316",
+ "game": "nes/yo-noid",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1046.044,
+ "movie": {
+  "file": "M100316.bk2",
+  "format": "bk2",
+  "sha1": "a292691ef390a34b1557c2ee4494a6db7abf82bb",
+  "frames": 62866,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Yo! Noid (USA).nes",
+    "sha1": "58b861ed6f3a6b242ea156d28d0088a0c4ba0fd9"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/q9wn-qeIL0s"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-30",
+ "submitted": "2026-12-31T00:16:28Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2483,
+  "url": "https://forum.toolassisted.run/t/2483"
+ }
+}
