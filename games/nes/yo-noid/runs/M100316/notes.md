@@ -25,7 +25,7 @@ TASVideos [1321M](https://tasvideos.org/1321M) by nesrocks (2009, FCEU 0.98.12):
 | Stage 14 (to last input) | 3,664 |
 
 ## Where the time comes from
-- **Preserved speed-cap hopping:** The game only resets the speed cap (`$00A7`) while Noid stands on the ground (`07:C944`). Jumping on the exact landing frame keeps the speed power-up's `56/32` px/f cap (vs normal `40/32`) across stages, contests, and crushers from Stage 6 to the end.
+- **Preserved speed-cap hopping:** The game only resets the speed cap (`$00A7`) while Noid stands on the ground (`07:C944`). Jumping on the exact landing frame keeps the higher `56/32` px/f cap (vs normal `40/32`) from Stage 3 to the end, except early in Stage 7, where the screen scrolls by itself, and for about 150 frames in Stage 13.
 - **Ledge-drop 2-pixel push:** Releasing Left/Right on the first 1–2 frames after walking off a ledge shifts Noid 2 pixels forward (4 pixels on Stage 2 ice, `07:CE4B–CE67`), unused in 1321M.
 - **Exhaustive pizza-contest solver & score-digit steering:** Contest decks depend on timer parity, score tens/ones digits (`$04DC/$04DD`), and stage clock (`$00E2 & 15`). Steering score digits (including via yo-yo kills) and arrival frames achieves proved-floor 2-round finishes on Stages 1, 3, 11, 13, and 14.
 - **Stage 7 & 9 crushers at ROM floor:** Both crushers hit both countdown-cutting type-9 targets for the proved 2,566-frame floor (1,674 play + 892 tally/link).
