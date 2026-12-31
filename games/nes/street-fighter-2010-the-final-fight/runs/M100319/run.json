@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -54,6 +54,15 @@
    "date": "2026-12-31",
    "at": "2026-12-31T16:46:03Z",
    "post": 2
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "PASRC",
+   "date": "2026-12-31",
+   "at": "2026-12-31T20:21:38Z",
+   "screenshot": "reproductions/1-PASRC.png",
+   "emulator": "BizHawk Commit 1f54529/NesHawk"
   }
  ]
 }
