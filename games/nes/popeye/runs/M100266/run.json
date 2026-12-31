@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-30",
    "at": "2026-12-30T22:40:05Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "Dimon12321",
+   "date": "2026-12-31",
+   "at": "2026-12-31T14:37:03Z",
+   "screenshot": "reproductions/1-Dimon12321.png",
+   "emulator": "Chimera Nightly 2026-12-28 (Core: Mesen 5b00ed2a)",
+   "notes": "Rename the ROM to the expected filename"
   }
  ]
 }
