@@ -1,0 +1,51 @@
+{
+ "id": "M100320",
+ "game": "snes/puzzle-bobble",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "izumi"
+  }
+ ],
+ "tools": [],
+ "duration": 16.306,
+ "movie": {
+  "file": "M100320.chimeraproject",
+  "format": "chimeraproject",
+  "sha1": "30055b971823a042d9e24d5d9e073c3f77557950",
+  "frames": 980,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "Chimera Chimera commit fec4a8cf7198 (Core: Mesen 5b00ed2a)",
+  "files": [
+   {
+    "name": "Puzzle Bobble (Japan).sfc",
+    "sha1": "918c7b5bf263001cc4bfc53b4a42dac1fd4f897a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=9PvowmKkmos"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-31",
+ "submitted": "2026-12-31T17:32:46Z",
+ "submittedBy": "izumi",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2491,
+  "url": "https://forum.toolassisted.run/t/2491"
+ }
+}
