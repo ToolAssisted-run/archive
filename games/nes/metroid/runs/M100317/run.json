@@ -2,7 +2,8 @@
  "id": "M100317",
  "game": "nes/metroid",
  "category": {
-  "goal": "unclassified"
+  "goal": "credits-warp",
+  "sub": "best-ending"
  },
  "authors": [
   {
@@ -19,7 +20,6 @@
   "start": "power-on"
  },
  "thumbnail": "thumb.jpg",
- "goalDescription": "Reach the game's best ending as fast as possible from power-on, by any means, with the ending shown as the game itself shows it. Timing ends at the last input.",
  "contract": {
   "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
   "files": [

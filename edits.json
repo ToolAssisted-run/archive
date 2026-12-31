@@ -14987,6 +14987,28 @@
    "date": "2026-12-31",
    "at": "2026-12-31T06:34:43Z",
    "reason": "ending split for credits warp"
+  },
+  {
+   "kind": "run",
+   "key": "M100317",
+   "field": "goal",
+   "from": "unclassified",
+   "to": "credits-warp/best-ending",
+   "by": "toca",
+   "date": "2026-12-31",
+   "at": "2026-12-31T06:35:09Z",
+   "reason": "moved into new category"
+  },
+  {
+   "kind": "run",
+   "key": "M100317",
+   "field": "goalDescription",
+   "from": "Reach the game's best ending as fast as possible from power-on, by any means, with the ending shown as the game itself shows it. Timing ends at the last input.",
+   "to": "",
+   "by": "toca",
+   "date": "2026-12-31",
+   "at": "2026-12-31T06:35:09Z",
+   "reason": "moved into new category"
   }
  ]
 }
