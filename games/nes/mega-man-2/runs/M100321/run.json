@@ -1,0 +1,60 @@
+{
+ "id": "M100321",
+ "game": "nes/mega-man-2",
+ "category": {
+  "goal": "game-end-glitch"
+ },
+ "authors": [
+  {
+   "user": "Shinryuu"
+  },
+  {
+   "user": "warmCabin"
+  },
+  {
+   "user": "cattn"
+  }
+ ],
+ "tools": [],
+ "duration": 202.666,
+ "movie": {
+  "file": "M100321.bk2",
+  "format": "bk2",
+  "sha1": "f2c88a58b3a54ce43267a68224e5f9c89b7a74ba",
+  "frames": 12180,
+  "rerecords": 235,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contentWarnings": [
+  "photosensitivity"
+ ],
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Rockman 2 - Dr. Wily no Nazo (Japan).nes",
+    "sha1": "fb51875d1ff4b0deee97e967e6434ff514f3c2f2"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/YxjuD9dSbQ4"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-31",
+ "submitted": "2026-12-31T22:39:42Z",
+ "submittedBy": "Shinryuu",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2492,
+  "url": "https://forum.toolassisted.run/t/2492"
+ }
+}
