@@ -18,7 +18,7 @@
  },
  "status": {
   "reproduced": "not-applicable",
-  "verified": "none"
+  "verified": "unverified"
  },
  "encodes": [
   {
@@ -41,6 +41,16 @@
    "date": "2026-12-26",
    "at": "2026-12-26T09:05:31Z",
    "post": 2
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2026-12-31",
+   "at": "2026-12-31T11:24:08Z",
+   "expert": true,
+   "failed": true,
+   "notes": "The in-game timer jumps forward in multiple places so it seems that parts from this video have been cut, which would make this run illegitimate"
   }
  ]
 }
