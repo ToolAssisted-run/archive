@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "date": "2026-12-31",
    "at": "2026-12-31T06:45:26Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2026-12-31",
+   "at": "2026-12-31T06:45:27Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Yo! Noid (USA).nes\": b99114f75f96f0901bb7c328e07f39afa3f0ea34"
   }
  ]
 }
