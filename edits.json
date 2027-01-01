@@ -15295,6 +15295,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:33:19Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100237",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/WRXraX86PcA (How Ice Hockey's World Record Wins Without Playing)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:34:06Z",
+   "reason": "The author's own revision."
   }
  ]
 }
