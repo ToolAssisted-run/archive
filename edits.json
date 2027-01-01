@@ -15394,6 +15394,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:40:10Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100240",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/DSxfxTSwslE (Why Optimal Baseball Throws Away 24 Straight Outs)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:42:57Z",
+   "reason": "The author's own revision."
   }
  ]
 }
