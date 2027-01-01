@@ -15086,6 +15086,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T07:05:54Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:knuckles-100",
+   "field": "added",
+   "from": "",
+   "to": "Knuckles, 100%",
+   "by": "JankRusty",
+   "date": "2027-01-01",
+   "at": "2027-01-01T07:06:20Z",
+   "reason": "Created it."
   }
  ]
 }

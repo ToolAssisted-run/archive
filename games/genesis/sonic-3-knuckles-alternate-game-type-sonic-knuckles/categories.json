@@ -42,6 +42,19 @@
        "better": "lower"
       }
      ]
+    },
+    {
+     "key": "knuckles-100",
+     "label": "Knuckles, 100%",
+     "rule": "All Chaos Emeralds must be collected as Knuckles.",
+     "metrics": [
+      {
+       "key": "rta-tb",
+       "label": "RTA-TB",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
     }
    ]
   }
