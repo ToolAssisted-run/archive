@@ -15361,6 +15361,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:38:13Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100248",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/jtpXQTrC1CU (Why the Fastest NES Tetris Run Quits 6 Pieces Early. Made for an earlier version of this run, 1,990 frames.)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:38:54Z",
+   "reason": "The author's own revision."
   }
  ]
 }
