@@ -29,6 +29,19 @@
        "better": "lower"
       }
      ]
+    },
+    {
+     "key": "sonic-100",
+     "label": "Sonic, 100%",
+     "rule": "All Chaos Emeralds must be collected as Sonic.",
+     "metrics": [
+      {
+       "key": "rta-tb",
+       "label": "RTA-TB",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
     }
    ]
   }
