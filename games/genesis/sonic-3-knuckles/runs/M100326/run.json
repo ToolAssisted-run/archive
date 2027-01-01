@@ -44,7 +44,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -76,6 +76,16 @@
    "date": "2027-01-01",
    "at": "2027-01-01T11:54:36Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:54:37Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Sonic & Knuckles (World).md\": 88d6499d874dcb5721ff58d76fe1b9af811192e3"
   }
  ]
 }
