@@ -2,7 +2,8 @@
  "id": "M100326",
  "game": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles",
  "category": {
-  "goal": "100"
+  "goal": "sonic-knuckles",
+  "sub": "100"
  },
  "authors": [
   {

@@ -15196,6 +15196,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T08:22:36Z",
    "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "run",
+   "key": "M100326",
+   "field": "goal",
+   "from": "100",
+   "to": "sonic-knuckles/100",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:24:13Z",
+   "reason": "Move the run to the new category and sub-category schema"
   }
  ]
 }
