@@ -1,0 +1,52 @@
+{
+ "id": "M100326",
+ "game": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles",
+ "category": {
+  "goal": "100"
+ },
+ "authors": [
+  {
+   "user": "JankRusty"
+  }
+ ],
+ "tools": [],
+ "metrics": {
+  "rta-tb": 1413.553
+ },
+ "movie": {
+  "file": "M100326.bk2",
+  "format": "bk2",
+  "sha1": "738195183dbfcefe5971b918d5c03d275400e232",
+  "frames": 91857,
+  "rerecords": 11568,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: Genesis-Plus-GX)",
+  "files": [
+   {
+    "name": "Sonic & Knuckles (World).md"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=dEfWpSR0kf8"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-07-17",
+ "submitted": "2027-01-01T07:01:10Z",
+ "submittedBy": "JankRusty",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2498,
+  "url": "https://forum.toolassisted.run/t/2498"
+ }
+}
