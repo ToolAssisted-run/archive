@@ -15031,6 +15031,17 @@
    "date": "2026-12-31",
    "at": "2026-12-31T15:43:58Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "category",
+   "key": "nes/mega-ari:fastest-completion/any-normal-mode",
+   "field": "added",
+   "from": "",
+   "to": "any% (Normal Mode)",
+   "by": "Shinryuu",
+   "date": "2027-01-01",
+   "at": "2027-01-01T01:14:17Z",
+   "reason": "Created it."
   }
  ]
 }
