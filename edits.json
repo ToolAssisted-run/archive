@@ -15273,6 +15273,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:31:01Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100231",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/pWQymLmlW5E (One-Player Dr. Mario Is Faster With Two Controllers)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:32:28Z",
+   "reason": "The author's own revision."
   }
  ]
 }
