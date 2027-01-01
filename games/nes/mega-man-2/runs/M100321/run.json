@@ -40,7 +40,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -75,6 +75,14 @@
    "user": "HappyLee",
    "date": "2026-12-31",
    "at": "2026-12-31T23:02:47Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:47:35Z",
+   "expert": true
   }
  ]
 }
