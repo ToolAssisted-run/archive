@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -55,6 +55,16 @@
    "date": "2027-01-01",
    "at": "2027-01-01T11:48:50Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:48:51Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Metroid (USA).nes\": ecf39ec5a33e6a6f832f03e8ffc61c5d53f4f90b"
   }
  ]
 }
