@@ -15317,6 +15317,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:34:53Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100241",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/02wHdpMehtY (Why Letting Go for 52 Seconds Wins)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:35:39Z",
+   "reason": "The author's own revision."
   }
  ]
 }
