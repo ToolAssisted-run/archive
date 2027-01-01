@@ -5,19 +5,6 @@
    "name": "Category",
    "options": [
     {
-     "key": "100",
-     "label": "100%",
-     "rule": "All Chaos Emeralds must be collected.",
-     "metrics": [
-      {
-       "key": "rta-tb",
-       "label": "RTA-TB",
-       "type": "time",
-       "better": "lower"
-      }
-     ]
-    },
-    {
      "key": "sonic-knuckles",
      "label": "Sonic & Knuckles",
      "rule": "Sonic & Knuckles game type must be used.",

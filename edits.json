@@ -15207,6 +15207,28 @@
    "date": "2027-01-01",
    "at": "2027-01-01T08:24:13Z",
    "reason": "Move the run to the new category and sub-category schema"
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:100",
+   "field": "removed",
+   "from": "100%",
+   "to": "",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:25:10Z",
+   "reason": "Delete the old category. Change the sub-catalogue address"
+  },
+  {
+   "kind": "game",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles",
+   "field": "address",
+   "from": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles",
+   "to": "genesis/sonic-3-knuckles",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:25:10Z",
+   "reason": "Delete the old category. Change the sub-catalogue address"
   }
  ]
 }
