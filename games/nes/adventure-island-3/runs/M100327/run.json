@@ -1,0 +1,51 @@
+{
+ "id": "M100327",
+ "game": "nes/adventure-island-3",
+ "category": {
+  "goal": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1094.93,
+ "movie": {
+  "file": "M100327.bk2",
+  "format": "bk2",
+  "sha1": "1c11b3b450e7d761e537850edeae632197129254",
+  "frames": 65804,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Adventure Island 3 (USA).nes",
+    "sha1": "dae249756b7a511ba31bbb6f1a6c9c1f0b96a7c5"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/pvG4aAmI4lk"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-31",
+ "submitted": "2027-01-01T22:46:13Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2499,
+  "url": "https://forum.toolassisted.run/t/2499"
+ }
+}
