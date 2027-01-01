@@ -1,0 +1,52 @@
+{
+ "id": "M100325",
+ "game": "nes/metroid",
+ "category": {
+  "goal": "credits-warp",
+  "sub": "fastest-completion"
+ },
+ "authors": [
+  {
+   "user": "danielx"
+  }
+ ],
+ "tools": [],
+ "duration": 1.448,
+ "movie": {
+  "file": "M100325.bk2",
+  "format": "bk2",
+  "sha1": "f4ae118129519fca1454f1be7c1ab0877d79e3f7",
+  "frames": 87,
+  "rerecords": 0,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "Metroid (USA).nes",
+    "sha1": "ecf39ec5a33e6a6f832f03e8ffc61c5d53f4f90b"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/Iy8a5TGgcvU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2026-12-31",
+ "submitted": "2027-01-01T06:21:41Z",
+ "submittedBy": "danielx",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2496,
+  "url": "https://forum.toolassisted.run/t/2496"
+ }
+}
