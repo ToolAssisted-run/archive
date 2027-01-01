@@ -30,7 +30,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -66,6 +66,16 @@
    "date": "2027-01-01",
    "at": "2027-01-01T15:09:18Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T15:48:00Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-12-31, 3c5afcbe) + Mesen-core (Nightly 2026-12-16, 5b00ed2a)",
+   "notes": "SHA1 hash of \"Puzzle Bobble (Japan).sfc\": 918c7b5bf263001cc4bfc53b4a42dac1fd4f897a"
   }
  ]
 }
