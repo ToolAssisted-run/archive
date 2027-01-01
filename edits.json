@@ -15262,6 +15262,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T11:59:34Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100238",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/7lQSKSWWywk (Why Optimal NES Golf Never Uses the Putter)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:31:01Z",
+   "reason": "The author's own revision."
   }
  ]
 }
