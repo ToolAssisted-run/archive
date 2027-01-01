@@ -15229,6 +15229,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T08:25:10Z",
    "reason": "Delete the old category. Change the sub-catalogue address"
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles:sonic-knuckles",
+   "field": "order",
+   "from": "100, fastest-completion, sonic-100, knuckles-100",
+   "to": "fastest-completion, 100, sonic-100, knuckles-100",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:28:05Z",
+   "reason": "Re-arrange the sub-categories"
   }
  ]
 }

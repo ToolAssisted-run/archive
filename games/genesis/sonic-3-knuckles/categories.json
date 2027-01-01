@@ -18,14 +18,14 @@
      ],
      "subcategories": [
       {
-       "key": "100",
-       "label": "100%",
-       "rule": "All Chaos Emeralds must be collected."
-      },
-      {
        "key": "fastest-completion",
        "label": "Fastest completion",
        "rule": "Complete the game as fast as possible. Runs that collect all Chaos Emeralds should follow the respective sub-categories"
+      },
+      {
+       "key": "100",
+       "label": "100%",
+       "rule": "All Chaos Emeralds must be collected."
       },
       {
        "key": "sonic-100",
