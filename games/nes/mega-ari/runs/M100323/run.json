@@ -1,0 +1,52 @@
+{
+ "id": "M100323",
+ "game": "nes/mega-ari",
+ "category": {
+  "goal": "fastest-completion",
+  "sub": "any-extra-mode"
+ },
+ "authors": [
+  {
+   "user": "Shinryuu"
+  }
+ ],
+ "tools": [],
+ "duration": 141.816,
+ "movie": {
+  "file": "M100323.bk2",
+  "format": "bk2",
+  "sha1": "0438662e6f0455a123de8a3bb0a482ba58898491",
+  "frames": 8523,
+  "rerecords": 3948,
+  "start": "power-on"
+ },
+ "thumbnail": "thumb.jpg",
+ "contract": {
+  "emulator": "BizHawk 2.11.1 (Core: NESHawk)",
+  "files": [
+   {
+    "name": "megaari.nes",
+    "sha1": "d3e8b643216b94eaa82dde9df00bb86330e7ff2a"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://youtu.be/J42D8hG5JCU"
+  }
+ ],
+ "attachments": [],
+ "completed": "2027-01-01",
+ "submitted": "2027-01-01T01:34:40Z",
+ "submittedBy": "Shinryuu",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2494,
+  "url": "https://forum.toolassisted.run/t/2494"
+ }
+}
