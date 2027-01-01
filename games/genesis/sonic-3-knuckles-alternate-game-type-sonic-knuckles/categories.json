@@ -16,6 +16,19 @@
        "better": "lower"
       }
      ]
+    },
+    {
+     "key": "100",
+     "label": "100%",
+     "rule": "All Chaos Emeralds must be collected.",
+     "metrics": [
+      {
+       "key": "rta-tb",
+       "label": "RTA-TB",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
     }
    ]
   }
