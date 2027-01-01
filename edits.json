@@ -15284,6 +15284,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:32:28Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100235",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/kZRKN-hQl0Q (Why Waiting for a Frog Wins)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:33:19Z",
+   "reason": "The author's own revision."
   }
  ]
 }
