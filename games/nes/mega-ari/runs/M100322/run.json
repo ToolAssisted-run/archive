@@ -66,5 +66,12 @@
    "emulator": "BizHawk 2.11.1",
    "notes": "SHA1 hash of \"megaari.nes\" (littlelimit): d3e8b643216b94eaa82dde9df00bb86330e7ff2a"
   }
+ ],
+ "likes": [
+  {
+   "user": "CoolHandMike",
+   "date": "2027-01-01",
+   "at": "2027-01-01T12:56:27Z"
+  }
  ]
 }
