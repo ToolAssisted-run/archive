@@ -45,7 +45,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -68,6 +68,14 @@
    "date": "2027-01-01",
    "at": "2027-01-01T11:48:23Z",
    "post": 2
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:54:36Z",
+   "expert": true
   }
  ]
 }
