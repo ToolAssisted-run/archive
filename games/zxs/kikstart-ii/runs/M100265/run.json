@@ -31,7 +31,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "none"
  },
  "encodes": [
@@ -54,6 +54,16 @@
    "user": "CoolHandMike",
    "date": "2026-12-27",
    "at": "2026-12-27T15:25:24Z"
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T15:44:50Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "Chimera (Nightly 2026-10-27, e9b74216) + Fuse-core (Nightly 2026-10-13, 3e9981e5)",
+   "notes": "SHA1 hash of \"Kikstart 2.tzx\": 0d58e485a2a4fcdb0cb4be0cf072c19e8030115a"
   }
  ]
 }
