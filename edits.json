@@ -15328,6 +15328,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T17:35:39Z",
    "reason": "The author's own revision."
+  },
+  {
+   "kind": "run",
+   "key": "M100242",
+   "field": "alternates",
+   "from": "(none)",
+   "to": "Explainer https://youtu.be/o_9FAWTybc8 (Winning NES Tennis Without Touching the Controller)",
+   "by": "danielx",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:36:27Z",
+   "reason": "The author's own revision."
   }
  ]
 }
