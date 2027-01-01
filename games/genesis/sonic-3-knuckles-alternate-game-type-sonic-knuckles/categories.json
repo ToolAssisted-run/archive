@@ -1,0 +1,23 @@
+{
+ "dimensions": [
+  {
+   "key": "goal",
+   "name": "Category",
+   "options": [
+    {
+     "key": "fastest-completion-or-best-ending",
+     "label": "fastest completion or best ending",
+     "rule": "Complete the game as fast as possible. Collecting all Chaos Emeralds should be labelled as \"100%\"",
+     "metrics": [
+      {
+       "key": "rta-tb",
+       "label": "RTA-TB",
+       "type": "time",
+       "better": "lower"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
