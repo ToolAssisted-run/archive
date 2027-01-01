@@ -30,7 +30,7 @@
  },
  "status": {
   "reproduced": "none",
-  "verified": "none"
+  "verified": "confirmed"
  },
  "encodes": [
   {
@@ -57,6 +57,14 @@
    "user": "Dimon12321",
    "date": "2027-01-01",
    "at": "2027-01-01T08:29:10Z"
+  }
+ ],
+ "verifications": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:50:09Z",
+   "expert": true
   }
  ]
 }
