@@ -15097,6 +15097,105 @@
    "date": "2027-01-01",
    "at": "2027-01-01T07:06:20Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "game",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles",
+   "field": "title",
+   "from": "Sonic 3 & Knuckles alternate game type: Sonic & Knuckles",
+   "to": "Sonic 3 & Knuckles",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-knuckles",
+   "field": "added",
+   "from": "",
+   "to": "Sonic & Knuckles",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-knuckles/100",
+   "field": "added",
+   "from": "",
+   "to": "100%",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-knuckles/fastest-completion",
+   "field": "added",
+   "from": "",
+   "to": "Fastest completion",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-knuckles/sonic-100",
+   "field": "added",
+   "from": "",
+   "to": "Sonic, 100%",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-knuckles/knuckles-100",
+   "field": "added",
+   "from": "",
+   "to": "Knuckles, 100%",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:fastest-completion-or-best-ending",
+   "field": "removed",
+   "from": "fastest completion or best ending",
+   "to": "",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:sonic-100",
+   "field": "removed",
+   "from": "Sonic, 100%",
+   "to": "",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
+  },
+  {
+   "kind": "category",
+   "key": "genesis/sonic-3-knuckles-alternate-game-type-sonic-knuckles:knuckles-100",
+   "field": "removed",
+   "from": "Knuckles, 100%",
+   "to": "",
+   "by": "Dimon12321",
+   "date": "2027-01-01",
+   "at": "2027-01-01T08:22:36Z",
+   "reason": "\"Sonic & Knuckles\" is a category, not the game title. Categories are moved to sub-categories."
   }
  ]
 }

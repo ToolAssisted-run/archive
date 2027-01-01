@@ -5,19 +5,6 @@
    "name": "Category",
    "options": [
     {
-     "key": "fastest-completion-or-best-ending",
-     "label": "fastest completion or best ending",
-     "rule": "Complete the game as fast as possible. Collecting all Chaos Emeralds should be labelled as \"100%\"",
-     "metrics": [
-      {
-       "key": "rta-tb",
-       "label": "RTA-TB",
-       "type": "time",
-       "better": "lower"
-      }
-     ]
-    },
-    {
      "key": "100",
      "label": "100%",
      "rule": "All Chaos Emeralds must be collected.",
@@ -31,9 +18,9 @@
      ]
     },
     {
-     "key": "sonic-100",
-     "label": "Sonic, 100%",
-     "rule": "All Chaos Emeralds must be collected as Sonic.",
+     "key": "sonic-knuckles",
+     "label": "Sonic & Knuckles",
+     "rule": "Sonic & Knuckles game type must be used.",
      "metrics": [
       {
        "key": "rta-tb",
@@ -41,18 +28,27 @@
        "type": "time",
        "better": "lower"
       }
-     ]
-    },
-    {
-     "key": "knuckles-100",
-     "label": "Knuckles, 100%",
-     "rule": "All Chaos Emeralds must be collected as Knuckles.",
-     "metrics": [
+     ],
+     "subcategories": [
       {
-       "key": "rta-tb",
-       "label": "RTA-TB",
-       "type": "time",
-       "better": "lower"
+       "key": "100",
+       "label": "100%",
+       "rule": "All Chaos Emeralds must be collected."
+      },
+      {
+       "key": "fastest-completion",
+       "label": "Fastest completion",
+       "rule": "Complete the game as fast as possible. Runs that collect all Chaos Emeralds should follow the respective sub-categories"
+      },
+      {
+       "key": "sonic-100",
+       "label": "Sonic, 100%",
+       "rule": "All Chaos Emeralds must be collected as Sonic."
+      },
+      {
+       "key": "knuckles-100",
+       "label": "Knuckles, 100%",
+       "rule": "All Chaos Emeralds must be collected as Knuckles."
       }
      ]
     }
