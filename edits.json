@@ -15042,6 +15042,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T01:14:17Z",
    "reason": "Created it."
+  },
+  {
+   "kind": "category",
+   "key": "nes/mega-ari:fastest-completion/any-extra-mode",
+   "field": "added",
+   "from": "",
+   "to": "any% (Extra Mode)",
+   "by": "Shinryuu",
+   "date": "2027-01-01",
+   "at": "2027-01-01T01:31:43Z",
+   "reason": "Created it."
   }
  ]
 }

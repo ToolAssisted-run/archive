@@ -13,6 +13,11 @@
        "key": "any-normal-mode",
        "label": "any% (Normal Mode)",
        "rule": "Finish the Normal Mode"
+      },
+      {
+       "key": "any-extra-mode",
+       "label": "any% (Extra Mode)",
+       "rule": "Finish Extra Mode"
       }
      ]
     }
