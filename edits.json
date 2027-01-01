@@ -15240,6 +15240,17 @@
    "date": "2027-01-01",
    "at": "2027-01-01T08:28:05Z",
    "reason": "Re-arrange the sub-categories"
+  },
+  {
+   "kind": "run",
+   "key": "M100326",
+   "field": "authors",
+   "from": "JankRusty",
+   "to": "JankRusty, BenInSweden, Chrezm, eandis, kaan55",
+   "by": "JankRusty",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:53:46Z",
+   "reason": "The author's own revision."
   }
  ]
 }
