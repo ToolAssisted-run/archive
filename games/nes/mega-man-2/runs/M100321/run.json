@@ -39,7 +39,7 @@
   ]
  },
  "status": {
-  "reproduced": "none",
+  "reproduced": "community",
   "verified": "confirmed"
  },
  "encodes": [
@@ -83,6 +83,16 @@
    "date": "2027-01-01",
    "at": "2027-01-01T11:47:35Z",
    "expert": true
+  }
+ ],
+ "reproductions": [
+  {
+   "user": "toca",
+   "date": "2027-01-01",
+   "at": "2027-01-01T11:47:35Z",
+   "screenshot": "reproductions/1-toca.jpg",
+   "emulator": "BizHawk 2.11.1",
+   "notes": "SHA1 hash of \"Rockman 2 - Dr. Wily no Nazo (Japan).nes\": fb51875d1ff4b0deee97e967e6434ff514f3c2f2"
   }
  ]
 }
