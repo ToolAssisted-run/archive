@@ -1,0 +1,52 @@
+{
+ "id": "M100328",
+ "game": "snes/super-mario-world",
+ "category": {
+  "goal": "unclassified"
+ },
+ "authors": [
+  {
+   "user": "png"
+  }
+ ],
+ "tools": [],
+ "movie": {
+  "file": "M100328.bk2",
+  "format": "bk2",
+  "sha1": "f58e3b1058fd01018a3353972ce03fc0cba493e4",
+  "frames": 86323,
+  "rerecords": 397,
+  "start": "power-on",
+  "fps": 446.69993034267543
+ },
+ "thumbnail": "thumb.jpg",
+ "goalDescription": "Arbitrary Code Execution showcase",
+ "contract": {
+  "emulator": "BizHawk 2.11 (Core: SubBSNESv115+)",
+  "files": [
+   {
+    "name": "Super Mario World (USA).sfc",
+    "sha1": "6b47bb75d16514b6a476aa0c73a683a2a4c18765"
+   }
+  ]
+ },
+ "status": {
+  "reproduced": "none",
+  "verified": "none"
+ },
+ "encodes": [
+  {
+   "kind": "youtube",
+   "url": "https://www.youtube.com/watch?v=Pc8i5oZIS24"
+  }
+ ],
+ "attachments": [],
+ "completed": "2027-01-01",
+ "submitted": "2027-01-02T02:56:22Z",
+ "submittedBy": "png",
+ "notesFormat": "markdown",
+ "forum": {
+  "topicId": 2500,
+  "url": "https://forum.toolassisted.run/t/2500"
+ }
+}
